@@ -1,0 +1,167 @@
+{
+  "schema_valid": false,
+  "schema_errors": [
+    "$.articles[1].clauses[0].related_table_ids: trường không được phép",
+    "$.articles[1].clauses[1].related_table_ids: trường không được phép",
+    "$.articles[2].clauses[0].related_table_ids: trường không được phép",
+    "$.articles[2].clauses[1].related_table_ids: trường không được phép",
+    "$.articles[3].clauses[0].related_table_ids: trường không được phép",
+    "$.articles[3].clauses[1].related_table_ids: trường không được phép",
+    "$.articles[3].clauses[2].related_table_ids: trường không được phép",
+    "$.articles[3].clauses[4].related_table_ids: trường không được phép"
+  ],
+  "scoring_version": "2.1",
+  "scalar_accuracy": 1,
+  "article_headings": {
+    "expected": 5,
+    "actual": 5,
+    "matches": 5,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1
+  },
+  "legal_bases": {
+    "expected": 7,
+    "actual": 6,
+    "matches": 6,
+    "precision": 1,
+    "recall": 0.8571428571428571,
+    "f1": 0.923076923076923
+  },
+  "clauses": {
+    "expected": 26,
+    "actual": 26,
+    "matches": 26,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1
+  },
+  "recipients": {
+    "expected": 0,
+    "actual": 0,
+    "matches": 0,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1
+  },
+  "attachments": {
+    "expected": 0,
+    "actual": 0,
+    "matches": 0,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1
+  },
+  "overall_score": 0.9871794871794872,
+  "strict_evaluation": {
+    "scalar_accuracy": 1,
+    "article_headings": {
+      "expected": 5,
+      "actual": 5,
+      "matches": 5,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "legal_bases": {
+      "expected": 7,
+      "actual": 6,
+      "matches": 6,
+      "precision": 1,
+      "recall": 0.8571428571428571,
+      "f1": 0.923076923076923
+    },
+    "clauses": {
+      "expected": 26,
+      "actual": 26,
+      "matches": 26,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "recipients": {
+      "expected": 0,
+      "actual": 0,
+      "matches": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "attachments": {
+      "expected": 0,
+      "actual": 0,
+      "matches": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "overall_score": 0.9871794871794872
+  },
+  "tolerant_evaluation": {
+    "scalar_accuracy": 1,
+    "article_headings": {
+      "expected": 5,
+      "actual": 5,
+      "matches": 5,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "legal_bases": {
+      "expected": 7,
+      "actual": 6,
+      "matches": 6,
+      "precision": 1,
+      "recall": 0.8571428571428571,
+      "f1": 0.923076923076923
+    },
+    "clauses": {
+      "expected": 26,
+      "actual": 26,
+      "matches": 26,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "recipients": {
+      "expected": 0,
+      "actual": 0,
+      "matches": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "attachments": {
+      "expected": 0,
+      "actual": 0,
+      "matches": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "overall_score": 0.9871794871794872
+  },
+  "diagnostics": {
+    "clause_count": {
+      "expected": 26,
+      "actual": 26,
+      "difference": 0
+    },
+    "heading_duplicated_as_clause": [],
+    "clause_number_mismatches": [],
+    "legal_basis_issues": [
+      {
+        "key": "expected_7",
+        "status": "missing",
+        "similarity": 0
+      }
+    ]
+  },
+  "warnings": [
+    {
+      "code": "legal_bases_incomplete_or_changed",
+      "count": 1,
+      "message": "Có căn cứ pháp lý bị thiếu, rút ngắn hoặc thay đổi nội dung."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Bảng điểm TexMind
 
-Tạo lúc: 2026-11-20T07:20:22.513Z
+Tạo lúc: 2026-12-06T06:14:25.260Z
 
 Điểm = so `normalized.json` của mỗi lần chạy với `dataset/samples/<mã>/gold.json` (gold do người duyệt).
 Output AI không phải gold. `strict` chấm chặt câu chữ; `tolerant` bỏ qua khác biệt định dạng nhỏ.
@@ -13,6 +13,8 @@ Mỗi mẫu chỉ tính lần chạy MỚI NHẤT của model đó; không tính
 | Model | Số lần chạy tính | Số mẫu | Strict TB | Tolerant TB |
 |---|---:|---:|---:|---:|
 | gpt-6.1-sol | 5 | 5 | 1.0000 | 1.0000 |
+| qwen2.5-3b-lora | 5 | 5 | 0.9141 | 0.9166 |
+| qwen2.5-1.5b-lora | 5 | 5 | 0.5215 | 0.5215 |
 
 ## Điểm trung bình theo model (tập dev – chỉ để theo dõi)
 
@@ -70,3 +72,13 @@ Mỗi mẫu chỉ tính lần chạy MỚI NHẤT của model đó; không tính
 | 2026-11-19_1040_replay_qd_040 | qd_040 | train | replay | saved_raw | TM-QD-002 | completed | hợp lệ | 2.1 | AI | 1.0000 | 1.0000 |
 | 2026-11-19_1040_replay_qd_068 | qd_068 | train | replay | saved_raw | TM-QD-002 | completed | hợp lệ | 2.1 | AI | 1.0000 | 1.0000 |
 | 2026-11-19_1040_replay_qd_081 | qd_081 | train | replay | saved_raw | TM-QD-002 | completed | hợp lệ | 2.1 | AI | 0.9167 | 0.9167 |
+| 2026-12-06_0445_qwen2.5-1.5b-lora_qd_022 | qd_022 | test | qwen2.5-1.5b-lora | external_model | – | completed | LỖI | 2.1 | AI | 0.6679 | 0.6679 |
+| 2026-12-06_0445_qwen2.5-1.5b-lora_qd_035 | qd_035 | test | qwen2.5-1.5b-lora | external_model | – | completed | LỖI | 2.1 | AI | 0.9872 | 0.9872 |
+| 2026-12-06_0445_qwen2.5-1.5b-lora_qd_042 | qd_042 | test | qwen2.5-1.5b-lora | external_model | – | failed_parse | LỖI | – | AI | 0.0000 | 0.0000 |
+| 2026-12-06_0445_qwen2.5-1.5b-lora_qd_072 | qd_072 | test | qwen2.5-1.5b-lora | external_model | – | completed | hợp lệ | 2.1 | AI | 0.9524 | 0.9524 |
+| 2026-12-06_0445_qwen2.5-1.5b-lora_qd_096 | qd_096 | test | qwen2.5-1.5b-lora | external_model | – | failed_parse | LỖI | – | AI | 0.0000 | 0.0000 |
+| 2026-12-06_0613_qwen2.5-3b-lora_qd_022 | qd_022 | test | qwen2.5-3b-lora | external_model | – | completed | LỖI | 2.1 | AI | 0.8467 | 0.8467 |
+| 2026-12-06_0613_qwen2.5-3b-lora_qd_035 | qd_035 | test | qwen2.5-3b-lora | external_model | – | completed | hợp lệ | 2.1 | AI | 0.8681 | 0.8681 |
+| 2026-12-06_0613_qwen2.5-3b-lora_qd_042 | qd_042 | test | qwen2.5-3b-lora | external_model | – | completed | hợp lệ | 2.1 | AI | 0.8772 | 0.8772 |
+| 2026-12-06_0613_qwen2.5-3b-lora_qd_072 | qd_072 | test | qwen2.5-3b-lora | external_model | – | completed | hợp lệ | 2.1 | AI | 1.0000 | 1.0000 |
+| 2026-12-06_0613_qwen2.5-3b-lora_qd_096 | qd_096 | test | qwen2.5-3b-lora | external_model | – | completed | hợp lệ | 2.1 | AI | 0.9788 | 0.9909 |

@@ -13,7 +13,21 @@ File này ghi trạng thái để phiên Claude Code tiếp quản. Đọc hết
 - Xem DOCX: LibreOffice headless (`C:\Program Files\LibreOffice\program\soffice.exe --headless --convert-to pdf`) chạy tốt. Word COM (automation) bị treo do hộp thoại ẩn → không dùng.
 - Template: `TM-QD-001` (có bảng, mẫu qd_066, nay cả qd_082 nháp), `TM-QD-002` (không bảng; qd_021, qd_014, qd_067).
 
-## 000000. CẬP NHẬT MỚI NHẤT – 05/12/2026 (silver 251 mẫu đạt; CHƯA commit, CHƯA push, CHƯA train)
+## 0000000. CẬP NHẬT MỚI NHẤT – 06/12/2026 (đã push 2b9c5a2; train LoRA 1.5B lần 1 xong; kết quả chưa commit)
+
+1. 06/12 người dùng cho phép commit + push: commit `2b9c5a2` lên `feature-texmind-codex-samples` (không commit `dataset/hf_quyet_dinh_2`, `_3`: dữ liệu tải thô, tải lại được).
+2. Chạy `notebooks/TexMind_LoRA.ipynb` bằng extension Colab trong VS Code (GPU T4, runtime Latest). Unsloth tự ghép mẫu (packing): 259 mẫu → 94 dòng, 282 bước, **train 19 phút**. Loss 0,93 → khoảng 0,05 (giảm đều, không 0/nan).
+3. Điểm test Qwen2.5-1.5B LoRA (bộ chấm 2.1, gold do AI duyệt): qd_035 0,987 · qd_072 0,952 · qd_022 0,668 · qd_042 0 · qd_096 0 → **TB 0,5215** (gpt-6.1-sol: 1,0, nhưng gold làm từ output gpt nên không công bằng).
+4. qd_042 và qd_096 `failed_parse`: chạm đủ 6144 token vì **lặp vô hạn** (gold chỉ khoảng 9.000 ký tự, output 19–23 nghìn): qd_042 bịa 98 mục `source_anomalies` "khoảng trắng thừa"; qd_096 bịa bảng với header "Nguồn","Nguồn",… Tăng MAX_NEW_TOKENS sẽ KHÔNG chữa được. 97/259 đáp án train có ghi chú "khoảng trắng". qd_022 cấu trúc hỏng (điều lồng sai, khoản recall 5%), 19 lỗi schema; điểm 0,67 đánh giá cao hơn thực tế.
+5. `files.download` không chạy trong VS Code. Đã lấy kết quả nhỏ bằng cách in base64 trong notebook rồi giải nén: `runs/2026-12-06_0445_qwen2.5-1.5b-lora_*` + `runs/2026-12-06_0445_predictions_qwen2.5-1.5b-lora.jsonl`; `npm run scoreboard` đã cập nhật. **Adapter LoRA chỉ còn trên Colab** (mất khi tắt runtime; train lại 19 phút).
+6. Notebook trên máy đang chứa output của lần chạy (và 1 ô thêm để in base64) → xóa output trước khi commit. `.vscode/settings.json` (gitignore) bật tự lưu 30s để Claude đọc output.
+7. Lưu ý quy tắc: không chỉnh prompt/normalizer/dữ liệu chỉ dựa trên lỗi 5 mẫu test; muốn chỉnh cách sinh (vd. repetition_penalty) thì nên thử trên dev trước.
+8. Người dùng chọn hướng 1 (thử 3B, KHÔNG đổi dữ liệu): `unsloth/Qwen2.5-3B-Instruct-bnb-4bit`, cùng 259 mẫu, cùng tham số. T4 đủ bộ nhớ; **train 40 phút** (2412 giây), loss 0,91 → khoảng 0,03–0,07. Sinh mỗi mẫu 30–70 giây, **không còn lặp**: độ dài output gần bằng gold.
+9. **Điểm test 3B LoRA: qd_072 1,000 · qd_096 0,979 (tolerant 0,991) · qd_042 0,877 · qd_035 0,868 · qd_022 0,847 → TB strict 0,914, tolerant 0,917** (1.5B: 0,52). 0 lỗi schema, trừ qd_022 (2 lỗi). Điểm yếu còn lại là **cấu trúc khoản**: F1 khoản qd_022 0,08 · qd_035 0,54 · qd_042 0,72 · qd_096 0,87; tiêu đề điều qd_042 0,55 · qd_035 0,67. Các trường đầu/cuối văn bản (scalar, căn cứ, nơi nhận) đều đúng.
+10. Kết quả 3B: `runs/2026-12-06_0613_qwen2.5-3b-lora_*` + `runs/2026-12-06_0613_predictions_qwen2.5-3b-lora.jsonl`; scoreboard đã cập nhật. **Adapter 3B chỉ còn trên Colab** (`/content/texmind/lora_adapter`); chưa lưu về được (files.download không chạy trong VS Code).
+11. Vì `runs/` bị gitignore, bản lưu để commit nằm ở `reports/lora/`: 2 file dự đoán thô (1.5B, 3B) + `score.json` của 10 lần chạy. Notebook: sửa trong `src/build_colab_lora.mjs` rồi `npm run build:colab:lora` (test so notebook với script). Mặc định giờ là **3B**; thêm ô "Bước 12b" in base64 cho người chạy trong VS Code. Bản notebook còn output lần chạy: scratchpad của phiên (không commit). Đã commit + push theo yêu cầu "a" của người dùng 06/12.
+
+## 000000. CẬP NHẬT – 05/12/2026 (silver 251 mẫu đạt; CHƯA commit, CHƯA push, CHƯA train)
 
 Ghi đè số liệu ở mọi mục bên dưới.
 
