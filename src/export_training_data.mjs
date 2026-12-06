@@ -54,6 +54,14 @@ export function buildTrainingRecords({ root = process.cwd(), splits, schema } = 
       skipped.push({ sampleId, reason: "silver chưa có silver.json (AI lỗi hoặc sai schema)" });
       continue;
     }
+    // Chỉ dùng silver đã qua kiểm chất lượng tự động (node src/silver.mjs --quality).
+    const status = existsSync(join(dir, "metadata.json"))
+      ? JSON.parse(readFileSync(join(dir, "metadata.json"), "utf8")).silver_status
+      : null;
+    if (status !== "accepted") {
+      skipped.push({ sampleId, reason: `silver_status = ${status ?? "chưa kiểm"} (chỉ lấy accepted)` });
+      continue;
+    }
     records.push({ sampleId, origin: "silver", source: readFileSync(join(dir, "source.txt"), "utf8"), target: readJson(silverPath) });
   }
   const valid = [];

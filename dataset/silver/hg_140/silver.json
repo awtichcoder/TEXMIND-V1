@@ -1,0 +1,221 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [
+            {
+              "children": [],
+              "number": null,
+              "text": "Quyết định này Quy định thời hạn gửi báo cáo quyết toán ngân sách năm và thời gian xét duyệt, thẩm định quyết toán ngân sách năm của các đơn vị dự toán trên địa bàn tỉnh Cao Bằng."
+            }
+          ],
+          "number": "1",
+          "text": "Phạm vi điều chỉnh."
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "number": "a",
+              "text": "Các cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội, đơn vị sự nghiệp công lập, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội, tổ chức xã hội - nghề nghiệp và các tổ chức khác có sử dụng kinh phí ngân sách nhà nước."
+            },
+            {
+              "children": [],
+              "number": "b",
+              "text": "Các tổ chức, cá nhân khác có liên quan đến ngân sách nhà nước."
+            }
+          ],
+          "number": "2",
+          "text": "Đối tượng áp dụng."
+        }
+      ],
+      "heading": "Phạm vi điều chỉnh và đối tượng áp dụng",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [
+            {
+              "children": [],
+              "number": "a",
+              "text": "Đơn vị dự toán cấp I thuộc ngân sách huyện không có đơn vị dự toán trực thuộc gửi về Phòng Tài chính - Kế hoạch thuộc Ủy ban nhân dân cấp huyện trước ngày 15 tháng 3 năm sau."
+            },
+            {
+              "children": [],
+              "number": "b",
+              "text": "Đơn vị dự toán cấp I thuộc ngân sách huyện có đơn vị dự toán trực thuộc gửi về Phòng Tài chính - Kế hoạch thuộc Ủy ban nhân dân cấp huyện trước ngày 20 tháng 3 năm sau."
+            },
+            {
+              "children": [],
+              "number": "c",
+              "text": "Đơn vị dự toán cấp I thuộc ngân sách cấp tỉnh không có đơn vị dự toán trực thuộc gửi về Sở Tài chính trước ngày 31 tháng 3 năm sau."
+            },
+            {
+              "children": [],
+              "number": "d",
+              "text": "Đơn vị dự toán cấp I thuộc ngân sách cấp tỉnh có đơn vị dự toán trực thuộc gửi về Sở Tài chính trước ngày 30 tháng 4 năm sau (Riêng đối với Tỉnh ủy Cao Bằng gửi về Sở Tài chính trước ngày 31 tháng 5 năm sau, Sở Giáo dục và đào tạo, Sở Y tế gửi về Sở Tài chính trước ngày 30 tháng 6 năm sau)."
+            }
+          ],
+          "number": "1",
+          "text": "Thời hạn gửi báo cáo quyết toán ngân sách năm đối với đơn vị dự toán cấp I."
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "number": "a",
+              "text": "Bộ phận tài chính, kế toán cấp xã gửi về Ủy ban nhân dân cấp xã trước ngày 25 tháng 3 năm sau."
+            },
+            {
+              "children": [],
+              "number": "b",
+              "text": "Phòng Tài chính - Kế hoạch gửi về Ủy ban nhân dân cấp huyện trước ngày 25 tháng 4 năm sau."
+            },
+            {
+              "children": [],
+              "number": "c",
+              "text": "Sở Tài chính gửi về Ủy ban nhân dân tỉnh trước ngày 20 tháng 9 năm sau."
+            }
+          ],
+          "number": "2",
+          "text": "Thời hạn gửi báo cáo quyết toán ngân sách năm đối với cơ quan tài chính các cấp."
+        },
+        {
+          "children": [],
+          "number": "3",
+          "text": "Trường hợp thanh tra, kiểm toán thì đơn vị dự toán cấp I, cơ quan tài chính các cấp vẫn gửi báo cáo quyết toán ngân sách năm theo quy định tại khoản 1, khoản 2 Điều này."
+        },
+        {
+          "children": [],
+          "number": "4",
+          "text": "Trường hợp sửa đổi, bổ sung báo cáo quyết toán ngân sách năm, đơn vị dự toán cấp I thuộc ngân sách cấp tỉnh gửi số liệu quyết toán ngân sách năm có sửa đổi, bổ sung về Sở Tài chính trước ngày 01 tháng 9 năm sau."
+        }
+      ],
+      "heading": "Thời hạn gửi báo cáo quyết toán ngân sách năm",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": "1",
+          "text": "Đơn vị dự toán cấp I có trách nhiệm xét duyệt và thông báo kết quả xét duyệt quyết toán ngân sách năm cho đơn vị dự toán cấp dưới trực thuộc trong thời gian 30 ngày kể từ ngày nhận báo cáo quyết toán ngân sách năm."
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "Phòng Tài chính - Kế hoạch, Sở Tài chính có trách nhiệm xét duyệt và thông báo kết quả xét duyệt quyết toán ngân sách năm đối với đơn vị dự toán cấp I cùng cấp đồng thời là đơn vị sử dụng ngân sách trong thời gian 30 ngày kể từ ngày nhận báo cáo quyết toán của đơn vị."
+        },
+        {
+          "children": [],
+          "number": "3",
+          "text": "Phòng Tài chính - Kế hoạch, Sở Tài chính có trách nhiệm thẩm định và thông báo kết quả thẩm định quyết toán ngân sách năm của các đơn vị dự toán cấp I cùng cấp (trừ trường hợp đơn vị dự toán cấp I đồng thời là đơn vị sử dụng ngân sách) trong thời gian 30 ngày kể từ ngày nhận báo cáo quyết toán của đơn vị."
+        }
+      ],
+      "heading": "Thời gian xét duyệt, thẩm định quyết toán ngân sách năm.",
+      "number": 3,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": "1",
+          "text": "Quyết định này có hiệu lực thi hành kể từ ngày 10 tháng 01 năm 2023."
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "Chánh Văn phòng Ủy ban nhân dân tỉnh, Giám đốc Sở Tài chính, giám đốc Kho bạc Nhà nước Cao Bằng, thủ trưởng các Sở, ban, ngành, đoàn thể tỉnh; Chủ tịch Ủy ban nhân dân các huyện, thành phố; Chủ tịch Ủy ban nhân dân xã, phường, thị trấn và thủ trưởng các đơn vị có liên quan chịu trách nhiệm thi hành Quyết định này./."
+        }
+      ],
+      "heading": "Điều khoản thi hành",
+      "number": 4,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "38/2022/QĐ-UBND",
+    "issue_date": "2022-12-30",
+    "issue_date_text": "Cao Bằng, ngày 30 tháng 12 năm 2022",
+    "issue_place": "Cao Bằng",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH CAO BẰNG",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015 và Luật Sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật ngày 18 tháng 6 năm 2020;",
+    "Căn cứ Luật Ngân sách nhà nước ngày 25 tháng 6 năm 2015;",
+    "Căn cứ Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật ban hành văn bản quy phạm pháp luật và Nghị định số 154/2020/NĐ-CP ngày 31 tháng 12 năm 2020 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 34/2016/NĐ-CP;",
+    "Căn cứ Nghị định số 163/2016/NĐ-CP ngày 21 tháng 12 năm 2016 của Chính phủ quy định chi tiết thi hành một số điều của Luật Ngân sách Nhà nước;",
+    "Căn cứ Thông tư số 342/2016/TT-BTC ngày 30 tháng 12 năm 2016 của Bộ Tài chính quy định chi tiết và hướng dẫn thi hành một số điều của Nghị định sô 163/2016/NĐ-CP ngày 21 tháng 12 năm 2016 của Chính phủ;",
+    "Căn cứ Thông tư số 137/2017/TT-BTC ngày 25 tháng 12 năm 2017 của Bộ Tài chính quy định xét duyệt, thẩm định, thông báo và tổng hợp quyết toán năm;",
+    "Theo đề nghị của Giám đốc Sở Tài chính."
+  ],
+  "legal_effect": {
+    "effective_from": "2023-01-10",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2022-12-30",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601.",
+        "source_text": "ngày 30 tháng 12 năm 2022"
+      },
+      {
+        "normalized_text": "2023-01-10",
+        "reason": "Chuyển ngày có hiệu lực sang định dạng ISO 8601.",
+        "source_text": "ngày 10 tháng 01 năm 2023"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Nghi lỗi gõ ở từ 'sô'; giữ nguyên văn nguồn.",
+        "source_text": "Nghị định sô 163/2016/NĐ-CP"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn ghi 'Nghị định sô 163/2016/NĐ-CP'; đã giữ nguyên lỗi nghi ngờ."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_140",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Hoàng Xuân Ánh"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "164404"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Quy định thời hạn gửi báo cáo quyết toán ngân sách năm và thời gian xét duyệt, thẩm định quyết toán ngân sách năm của các đơn vị dự toán trên địa bàn tỉnh Cao Bằng"
+  }
+}

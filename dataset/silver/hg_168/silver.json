@@ -1,0 +1,248 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": "a",
+          "text": "Đối tượng: Là người trực tiếp trông coi di tích, được Ban Quản lý di tích cấp xã lựa chọn, được Chủ tịch UBND cấp xã công nhận bằng văn bản."
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "number": "-",
+              "text": "Trường hợp Ban quản lý di tích do UBND cấp huyện thành lập, người trực tiếp trông coi di tích do Chủ tịch UBND cấp huyện công nhận bằng văn bản."
+            },
+            {
+              "children": [],
+              "number": "-",
+              "text": "Trường hợp di tích là chùa có Sư trụ trì thì người trực tiếp trông coi di tích là nhà Sư được bổ nhiệm trụ trì theo Quyết định của Ban trị sự Giáo hội Phật giáo tỉnh."
+            },
+            {
+              "children": [],
+              "number": "-",
+              "text": "Trường hợp Sư trụ trì một chùa nhưng kiêm nhiệm nhiều chùa chỉ được hưởng một suất hỗ trợ kinh phí theo quy định."
+            }
+          ],
+          "number": "b",
+          "text": "Phạm vi điều chỉnh:"
+        }
+      ],
+      "heading": "Đối tượng, phạm vi điều chỉnh:",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [
+            {
+              "children": [],
+              "number": "-",
+              "text": "Là người có hộ khẩu thường trú tại địa phương nơi có di tích (trừ trường hợp di tích có Sư trụ trì)."
+            },
+            {
+              "children": [],
+              "number": "-",
+              "text": "Là người có uy tín trong cộng đồng, trung thực, nhiệt tình, có tinh thần trách nhiệm, có kiến thức, biết giao tiếp, hiểu biết tính chất, nhiệm vụ, đặc thù công việc."
+            },
+            {
+              "children": [],
+              "number": "-",
+              "text": "Bản thân và gia đình nghiêm chỉnh chấp hành pháp luật của nhà nước."
+            },
+            {
+              "children": [],
+              "number": "-",
+              "text": "Có đủ sức khỏe và độ tuổi không quá 75 tuổi (trừ trường hợp là Sư trụ trì)."
+            }
+          ],
+          "number": "a",
+          "text": "Tiêu chuẩn:"
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "number": "-",
+              "text": "Trông coi, vệ sinh sạch sẽ di tích; đóng, mở cửa đón khách tham quan, giới thiệu về di tích."
+            },
+            {
+              "children": [],
+              "number": "-",
+              "text": "Bảo đảm an toàn di tích (đất đai, kiến trúc, cổ vật, di vật, các đồ thờ khác…). Thường xuyên tuần tra, canh gác, phát hiện và ngăn chặn kịp thời các hành vi xâm phạm di tích."
+            },
+            {
+              "children": [],
+              "number": "-",
+              "text": "Giữ nguyên hiện trạng cách bài trí đồ thờ trong di tích."
+            },
+            {
+              "children": [],
+              "number": "-",
+              "text": "Phát hiện, báo cáo kịp thời với Ban Quản lý di tích và chính quyền địa phương khi di tích xảy ra hỏa hoạn, sập đổ, mất cắp di vật, cổ vật… hoặc có nguy cơ bị xâm phạm về đất đai, tài sản, xây dựng trái phép…"
+            }
+          ],
+          "number": "b",
+          "text": "Nhiệm vụ:"
+        }
+      ],
+      "heading": "Tiêu chuẩn, nhiệm vụ của người trực tiếp trông coi di tích:",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [
+            {
+              "children": [],
+              "number": "-",
+              "text": "Đối với di tích xếp hạng cấp Quốc gia: 0,2 mức lương cơ sở/tháng/người/di tích."
+            },
+            {
+              "children": [],
+              "number": "-",
+              "text": "Đối với di tích xếp hạng cấp tỉnh: 0,1 mức lương cơ sở/tháng/người/di tích."
+            }
+          ],
+          "number": "a",
+          "text": "Mức hỗ trợ:"
+        },
+        {
+          "children": [],
+          "number": "b",
+          "text": "Kinh phí thực hiện: Được trích từ ngân sách cấp tỉnh và được cân đối trong dự toán ngân sách cấp xã hàng năm."
+        },
+        {
+          "children": [],
+          "number": "c",
+          "text": "Cơ chế cấp phát: Cấp cho người trực tiếp trông coi di tích do UBND cấp xã chi trả."
+        },
+        {
+          "children": [],
+          "number": "d",
+          "text": "Thời gian thực hiện: Chế độ hỗ trợ này bắt đầu thực hiện từ ngày 01/01/2014."
+        }
+      ],
+      "heading": "Chế độ hỗ trợ người trực tiếp trông coi di tích:",
+      "number": 3,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": "1",
+          "text": "UBND các huyện, thành phố, thị xã chịu trách nhiệm thống kê số lượng di tích được xếp hạng trên địa bàn quản lý, tổng hợp danh sách đối tượng được hưởng chính sách hỗ trợ, lập dự toán kinh phí hỗ trợ cho người trực tiếp trông coi các di tích báo cáo Sở Văn hoá, Thể thao và Du lịch."
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "Sở Văn hoá, Thể thao và Du lịch chịu trách nhiệm tổng hợp số lượng di tích được xếp hạng trên toàn tỉnh; dự toán kinh phí hỗ trợ cho người trực tiếp trông coi di tích do UBND các huyện, thành phố, thị xã gửi lên và trình Sở Tài chính thẩm định; hướng dẫn, kiểm tra việc thực hiện cấp kinh phí hỗ trợ cho người trực tiếp trông coi di tích; tiến hành sơ kết, tổng kết hàng năm."
+        },
+        {
+          "children": [],
+          "number": "3",
+          "text": "Sở Tài chính thẩm định dự toán kinh phí hỗ trợ cho người trực tiếp trông coi di tích đã xếp hạng trên địa bàn tỉnh và bố trí kinh phí cân đối vào ngân sách cấp xã hàng năm. Trong quá trình thực hiện Quyết định này, nhà nước có sự thay đổi hoặc điều chỉnh mức lương tối thiểu thì được tính và áp dụng theo mức lương điều chỉnh quy định."
+        }
+      ],
+      "heading": "Tổ chức thực hiện:",
+      "number": 4,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Chánh Văn phòng UBND tỉnh; Giám đốc các Sở: Văn hóa, Thể thao và Du lịch, Tài chính; Thủ trưởng các Sở, ban, ngành, đoàn thể; Chủ tịch UBND các huyện, thành, thị; Chủ tịch UBND các xã, phường, thị trấn và các đơn vị, cá nhân có liên quan căn cứ Quyết định thực hiện./."
+        }
+      ],
+      "heading": "Quyết định này có hiệu lực sau 10 ngày kể từ ngày ký và thay thế một số nội dung tương ứng tại Quy định Quản lý di tích, di vật, cổ vật, bảo vật quốc gia trên địa bàn tỉnh Vĩnh Phúc (Ban hành kèm theo Quyết định số 17/2012/QĐ-UBND ).",
+      "number": 5,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "17/2014/QĐ-UBND",
+    "issue_date": "2014-04-18",
+    "issue_date_text": "Vĩnh Phúc, ngày 18 tháng 4 năm 2014",
+    "issue_place": "Vĩnh Phúc",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH VĨNH PHÚC",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức HĐND và UBND ngày 26/11/ 2003;",
+    "Căn cứ Luật Ngân sách Nhà nước ngày 16/12/2003;",
+    "Căn cứ Nghị định số 60/2003/NĐ-CP ngày 06/6/2003 của Chính phủ quy định chi tiết và hướng dẫn thi hành luật Ngân sách;",
+    "Căn cứ Luật ban hành văn bản Quy phạm Pháp luật của HĐND, UBND ngày 13/12/2014;",
+    "Căn cứ Nghị quyết số 114/2013/NQ-HĐND ngày 20/12/2013 của HĐND tỉnh về việc hỗ trợ kinh phí cho người trực tiếp trông coi di tích đã xếp hạng trên địa bàn tỉnh;",
+    "Theo đề nghị của Giám đốc Sở Văn hóa, Thể thao và Du lịch tại Tờ trình số 15/TTr-SVHTT&DL ngày 03/4/2014,"
+  ],
+  "legal_effect": {
+    "effective_from": "2014-04-28",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý. Ngày hiệu lực được tính từ quy định sau 10 ngày kể từ ngày ký; Điều 3 quy định chế độ hỗ trợ bắt đầu thực hiện từ ngày 01/01/2014. Điều 5 chỉ thay thế một số nội dung tương ứng của Quy định được dẫn chiếu.",
+    "supersedes": [
+      "Một số nội dung tương ứng tại Quy định Quản lý di tích, di vật, cổ vật, bảo vật quốc gia trên địa bàn tỉnh Vĩnh Phúc (Ban hành kèm theo Quyết định số 17/2012/QĐ-UBND )."
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2014-04-18",
+        "reason": "Chuyển ngày ký sang định dạng ISO 8601.",
+        "source_text": "ngày 18 tháng 4 năm 2014"
+      },
+      {
+        "normalized_text": "2014-04-28",
+        "reason": "Tính ngày hiệu lực sau 10 ngày kể từ ngày ký 18/4/2014.",
+        "source_text": "Quyết định này có hiệu lực sau 10 ngày kể từ ngày ký"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Ngày của luật được viện dẫn muộn hơn ngày ký quyết định 18/4/2014; giữ nguyên nguồn, chưa xác minh.",
+        "source_text": "Căn cứ Luật ban hành văn bản Quy phạm Pháp luật của HĐND, UBND ngày 13/12/2014;"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn viện dẫn Luật ban hành văn bản Quy phạm Pháp luật của HĐND, UBND ngày 13/12/2014, muộn hơn ngày ký quyết định 18/4/2014; giữ nguyên nguồn, chưa xác minh."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_168",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Phùng Quang Hùng"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "83655"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc thực hiện chính sách hỗ trợ kinh phí cho người trực tiếp trông coi di tích đã xếp hạng trên địa bàn tỉnh"
+  }
+}

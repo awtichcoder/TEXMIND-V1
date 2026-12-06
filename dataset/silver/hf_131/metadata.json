@@ -1,0 +1,38 @@
+{
+  "sample_id": "hf_131",
+  "source_id": "50268",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1259,
+  "source_features": {
+    "table": true,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND tỉnh Quảng Nam"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 14/2012/QĐ-UBND Sửa đổi, bổ sung quyết định số 38/2004/QĐ-UB ngày 04/6/2004 của UBND tỉnh về mức thu, nộp, quản lý và sử dụng phí qua đò trên địa bàn tỉnh Quảng Nam",
+    "document_number": "14/2012/QĐ-UBND",
+    "issuing_date": "27/06/2012",
+    "issuer": "UBND tỉnh Quảng Nam"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_2/clean_text/hf_131.txt"
+  },
+  "extracted_by": "claude-opus-5-5 (Claude Code)",
+  "extracted_on": "2026-11-24",
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 3305
+}

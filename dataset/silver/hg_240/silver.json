@@ -1,0 +1,103 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Ban hành kèm theo Quyết định này Quy định về quản lý sử dụng xe thô sơ, xe gắn máy, xe mô tô hai bánh, xe mô tô ba bánh và các loại xe tương tự hoạt động vận chuyển hành khách, hàng hóa trên địa bàn tỉnh Bình Phước.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành sau 10 ngày, kể từ ngày ký và thay thế Quyết định số 70/2006/QĐ-UBND ngày 12/7/2006 của UBND tỉnh.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Các ông (bà): Chánh Văn phòng UBND tỉnh; Giám đốc: Sở Tư pháp, Sở Giao thông vận tải, Công an tỉnh; Trưởng Ban An toàn giao thông tỉnh, Chủ tịch UBND các huyện, thị xã; Thủ trưởng các cơ quan, đơn vị, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "hg_240_attachment_1",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "Quy định về quản lý sử dụng xe thô sơ, xe gắn máy, xe mô tô hai bánh, xe mô tô ba bánh và các loại xe tương tự hoạt động vận chuyển hành khách, hàng hóa trên địa bàn tỉnh Bình Phước"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "54/2009/QĐ-UBND",
+    "issue_date": "2009-11-20",
+    "issue_date_text": "Bình Phước, ngày 20 tháng 11 năm 2009",
+    "issue_place": "Bình Phước",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH BÌNH PHƯỚC",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức HĐND và UBND ngày 26/11/2003;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật của HĐND và UBND ngày 03/12/2004;",
+    "Căn cứ Luật Giao thông đường bộ ngày 13/11/2008;",
+    "Căn cứ Thông tư số 08/2009/TT-BGTVT ngày 23/6/2009 của Bộ trưởng Bộ Giao thông vận tải về việc hướng dẫn việc sử dụng xe thô sơ, xe gắn máy, xe mô tô hai bánh, xe mô tô ba bánh và các loại xe tương tự hoạt động vận chuyển hành khách, hàng hóa;",
+    "Theo đề nghị Giám đốc Sở Giao thông vận tải tại Tờ trình số 114/TTr-SGTVT ngày 02/11/2009,"
+  ],
+  "legal_effect": {
+    "effective_from": "2009-11-30",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý. Ngày hiệu lực được tính từ quy định tại Điều 2 và ngày ký.",
+    "supersedes": [
+      "Quyết định số 70/2006/QĐ-UBND ngày 12/7/2006 của UBND tỉnh"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2009-11-20",
+        "reason": "Biểu diễn ngày ký theo định dạng ISO 8601.",
+        "source_text": "ngày 20 tháng 11 năm 2009"
+      },
+      {
+        "normalized_text": "2009-11-30",
+        "reason": "Tính ngày hiệu lực sau 10 ngày kể từ ngày ký 20/11/2009.",
+        "source_text": "Quyết định này có hiệu lực thi hành sau 10 ngày, kể từ ngày ký"
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Quy định ban hành kèm theo được nhắc tại Điều 1 nhưng không có nội dung trong nguồn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_240",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Trương Tấn Thiệu"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "61686"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Ban hành Quy định về quản lý sử dụng xe thô sơ, xe gắn máy, xe mô tô hai bánh, xe mô tô ba bánh và các loại xe tương tự hoạt động vận chuyển hành khách, hàng hóa trên địa bàn tỉnh Bình Phước"
+  }
+}

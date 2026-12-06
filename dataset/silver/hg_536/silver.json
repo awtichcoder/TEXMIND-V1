@@ -1,0 +1,156 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Công bố danh mục văn bản quy phạm pháp luật do HĐND, UBND tỉnh Kon Tum ban hành hết hiệu lực, ngưng hiệu lực toàn bộ hoặc một phần trong năm 2016; văn bản quy phạm pháp luật hết hiệu lực, ngưng hiệu lực toàn bộ hoặc một phần trước ngày 01/01/2016 nhưng chưa được công bố (chi tiết tại Danh mục kèm theo).",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": "1",
+          "text": "Quyết định này được công bố công khai trên Công thông tin điện tử tỉnh, trang thông tin điện tử Sở Tư pháp, trang thông tin điện tử UBND các huyện, thành phố và đăng trên Công báo tỉnh Kon Tum."
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "Thủ trưởng các cơ quan, đơn vị có liên quan căn cứ danh mục văn bản do HĐND, UBND tỉnh ban hành hết hiệu lực, ngưng hiệu lực năm 2016 tiến hành rà soát để sửa đổi, bổ sung, thay thế, bãi bỏ theo thẩm quyền hoặc đề nghị cấp có thẩm quyền sửa đổi, bổ sung, thay thế, bãi bỏ hoặc đình chỉ các văn bản quy định chi tiết, hướng dẫn thi hành (nếu có)."
+        },
+        {
+          "children": [],
+          "number": "3",
+          "text": "Sở Tư pháp có trách nhiệm cập nhật danh mục văn bản tại Điều 1 Quyết định này vào Hệ cơ sở dữ liệu làm cơ sở pháp lý phục vụ cho việc kiểm tra, xử lý văn bản theo quy định tại Nghị định số 34/2016/NĐ-CP ngày 14/5/2016 của Chính phủ."
+        }
+      ],
+      "heading": "Tổ chức thực hiện",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Quyết định này có hiệu lực kể từ ngày ký,"
+        }
+      ],
+      "heading": "Chánh Văn phòng UBND tỉnh, Giám đốc Sở Tư pháp, Thủ trưởng các cơ quan, đơn vị có liên quan; Chủ tịch HĐND, UBND các huyện, thành phố và các cá nhân, tổ chức có liên quan chịu trách nhiệm thi hành Quyết định này.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "danh_muc_1",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "DANH MỤC\nVĂN BẢN QUY PHẠM PHÁP LUẬT CỦA HĐND, UBND TỈNH KON TUM\nHẾT HIỆU LỰC MỘT PHẦN NĂM 2016"
+    },
+    {
+      "id": "danh_muc_2",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "DANH MỤC\nVĂN BẢN QUY PHẠM PHÁP LUẬT, VĂN BẢN PHÁP LUẬT CỦA HDND, UBND TỈNH\nHẾT HIỆU LỰC TOÀN BỘ TRONG NĂM 2016"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "62/QĐ-UBND",
+    "issue_date": "2017-01-25",
+    "issue_date_text": "Kon Tum, ngày 25 tháng 01 năm 2017",
+    "issue_place": "Kon Tum",
+    "issuer": "UỶ BAN NHÂN DÂN TỈNH KON TUM",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật tổ chức chính quyền địa phương ngày 19/6/2015,",
+    "Căn cứ Luật ban hành văn bản quy phạm pháp luật ngày 22/6/2015;",
+    "Căn cứ Nghị định số 34/2016/NĐ-CP ngày 14/5/2016 quy định chi tiết một số điều và biện pháp thi hành Luật ban hành văn bản quy phạm pháp luật;",
+    "Xét đề nghị của Giám đốc Sở Tư pháp,"
+  ],
+  "legal_effect": {
+    "effective_from": "2017-01-25",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2017-01-25",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO; ngày có hiệu lực được xác định theo quy định có hiệu lực kể từ ngày ký.",
+        "source_text": "Kon Tum, ngày 25 tháng 01 năm 2017"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Dòng xuất hiện giữa các tiêu đề danh mục, có nội dung và ngày tháng không phù hợp với quyết định ngày 25 tháng 01 năm 2017; giữ nguyên để đối chiếu.",
+        "source_text": "Ban hành Kế hoạch Chiến dịch số 600-CTĐ-2017 ngày 25 tháng 11 năm 2017"
+      },
+      {
+        "note": "Dòng nghi bị lỗi OCR hoặc lẫn nội dung, không có dữ liệu danh mục đầy đủ.",
+        "source_text": "A. MỤN BÁN HẠT HƯƠNG LƯU NGƯỜNG HỮU CỰC TOÀN BỘ NĂM 2016"
+      },
+      {
+        "note": "Dòng tiếng Anh nghi lẫn nội dung không liên quan ở cuối nguồn.",
+        "source_text": "SAY THE LORD IS MY MERCY THOUGH I'M OLD AND SICK I KNOW THAT HE'S ALWAYS BEEN THERE NOW I'M OLD"
+      },
+      {
+        "note": "Nghi lỗi gõ ở cụm 'Công thông tin điện tử'; giữ nguyên.",
+        "source_text": "Quyết định này được công bố công khai trên Công thông tin điện tử tỉnh"
+      },
+      {
+        "note": "Ký hiệu 'HDND' trong tiêu đề danh mục khác với 'HĐND' ở phần chính; giữ nguyên.",
+        "source_text": "VĂN BẢN QUY PHẠM PHÁP LUẬT, VĂN BẢN PHÁP LUẬT CỦA HDND, UBND TỈNH"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn chỉ có tiêu đề hai danh mục, không có nội dung đầy đủ; included_in_source=false.",
+      "Dòng 'Ban hành Kế hoạch Chiến dịch số 600-CTĐ-2017 ngày 25 tháng 11 năm 2017' không phù hợp với nội dung và ngày ban hành quyết định.",
+      "Cuối nguồn có dòng nghi lỗi OCR 'A. MỤN BÁN HẠT HƯƠNG LƯU NGƯỜNG HỮU CỰC TOÀN BỘ NĂM 2016' và một dòng tiếng Anh nghi lẫn nội dung.",
+      "Giữ nguyên các cụm nghi lỗi nguồn 'Công thông tin điện tử' và 'HDND'."
+    ]
+  },
+  "recipients": [
+    "Bộ Tư pháp (b/c):",
+    "Thường trực Tỉnh ủy (b/c):",
+    "Thường trực HĐND tỉnh (b/c):",
+    "Đoàn Đại biểu Quốc hội tỉnh;",
+    "Chủ tịch và các PCT UBND tỉnh;",
+    "Như Điều 3 (t/h):",
+    "Công báo tỉnh; Công TTĐT tỉnh;",
+    "Lưu VT-NC 2"
+  ],
+  "sample_id": "hg_536",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "ỦY BAN NHÂN DÂN TỈNH KON TUM",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Lại Xuân Lâm"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "128094"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Công bố danh mục văn bản quy phạm pháp luật do HĐND, UBND tỉnh ban hành hết hiệu lực, ngừng hiệu lực toàn bộ hoặc một phần năm 2016; Văn bản QPPL hết hiệu lực, ngừng hiệu lực toàn bộ hoặc một phần trước ngày 01/01/2016 nhưng chưa được công bố"
+  }
+}

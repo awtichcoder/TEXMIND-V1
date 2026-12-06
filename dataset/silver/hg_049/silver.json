@@ -1,0 +1,123 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Bãi bỏ Quyết định số 24/2012/QĐ-UBND ngày 19/9/2012 của Ủy ban nhân dân tỉnh Lai Châu về việc ban hành quy định chế độ chi tiêu tài chính đối với các giải thi đấu thể thao và chế độ dinh dưỡng đặc thù đối với vận động viên, huấn luyện viên thể thao thành tích cao trên địa bàn tỉnh Lai Châu.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": "1",
+          "text": "Quyết định này có hiệu lực thi hành từ ngày 25 tháng 9 năm 2019."
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "Mức chi đối với các giải thi đấu thể thao và chế độ dinh dưỡng đối với huấn luyện viên, vận động viên thể thao thành tích cao trên địa bàn tỉnh thực hiện theo Nghị quyết số 10/2019/NQ-HĐND ngày 23 tháng 7 năm 2019 của Hội đồng nhân dân tỉnh Lai Châu."
+        },
+        {
+          "children": [],
+          "number": "3",
+          "text": "Mức chi tiền lương, tiền hỗ trợ tập huấn, thi đấu cho huấn luyện viên, vận động viên tham gia đội tuyển tỉnh, đội tuyển trẻ tỉnh, đội tuyển năng khiếu tỉnh thi đấu các giải thể thao khu vực và toàn quốc: Thực hiện theo Nghị định số 152/2018/NĐ-CP ngày 07 tháng 11 năm 2018 của Chính phủ quy định một số chế độ đối với huấn luyện viên, vận động viên thể thao trong thời gian tập trung tập huấn, thi đấu và các văn bản hướng dẫn thi hành."
+        }
+      ],
+      "heading": "Hiệu lực thi hành",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc Sở Văn hóa, Thể thao và Du lịch; Thủ trưởng các sở, ban, ngành, đoàn thể tỉnh; Chủ tịch Ủy ban nhân dân các huyện, thành phố Lai Châu và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "21/2019/QĐ-UBND",
+    "issue_date": "2019-09-11",
+    "issue_date_text": "Lai Châu, ngày 11 tháng 9 năm 2019",
+    "issue_place": "Lai Châu",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH LAI CHÂU",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Chính quyền địa phương ngày 1 9/6/201 5;",
+    "Căn cứ Luật Ban hành vă n bản quy phạm pháp luật ngày 22/6/2015;",
+    "Căn cứ Nghị định số 1 52/2018/NĐ-CP ngày 07/11/2018 của Chính phủ quy định một số chế độ đối với huấn luyện viên, vận động viên thể thao trong thời gian tập trung tập huấ n, thi đấ u;",
+    "Căn cứ Thông tư số 61 /2018/TT-BTC ngày 26/7/2018 của Bộ Tài chí nh quy định nội dung và mức chi để thực hiện chế độ dinh dưỡng đố i với huấn luyện viên, vận động viên thể thao thành tích cao;",
+    "Căn cứ Nghị quyết số 1 0/2019/NQ-HĐND ngày 23/7/2019 của Hội đồng nhân dân tỉnh Lai Châu về việc quy định mức chi đối với các giải thi đấ u thể thao và chế độ dinh dưỡng đối với huấn luyện viên, vận động viên thể thao thành tích cao trên địa bàn tỉnh;",
+    "Theo đề nghị của Giá m đốc Sở Vă n hóa, Thể thao và Du lịch"
+  ],
+  "legal_effect": {
+    "effective_from": "2019-09-25",
+    "review_note": "Kết quả trích xuất chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 24/2012/QĐ-UBND ngày 19/9/2012 của Ủy ban nhân dân tỉnh Lai Châu"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2019-09-11",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "ngày 11 tháng 9 năm 2019"
+      },
+      {
+        "normalized_text": "2019-09-25",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "ngày 25 tháng 9 năm 2019"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Nghi lỗi gõ hoặc OCR: tiêu đề dùng 'chỉ tiêu', trong khi Điều 1 dùng 'chi tiêu'; giữ nguyên nguồn.",
+        "source_text": "Quy định chế độ chỉ tiêu tài chính"
+      },
+      {
+        "note": "Các căn cứ có khoảng trắng bất thường trong ngày, số hiệu và từ ngữ; giữ nguyên nguồn.",
+        "source_text": "1 9/6/201 5; vă n; 1 52/2018/NĐ-CP; tập huấ n; thi đấ u; 61 /2018/TT-BTC; chí nh; đố i; 1 0/2019/NQ-HĐND; Giá m; Vă n"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Tiêu đề dùng 'chỉ tiêu tài chính', còn Điều 1 dùng 'chi tiêu tài chính'; giữ nguyên nguồn.",
+      "Các căn cứ có khoảng trắng nghi lỗi gõ hoặc OCR trong ngày, số hiệu và từ ngữ; giữ nguyên nguồn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_049",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Tống Thanh Hải"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "137841"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Bãi bỏ Quyết định số 24/2012/QĐ-UBND ngày 19/9/2012 của Ủy ban nhân dân tỉnh Lai Châu về việc ban hành Quy định chế độ chỉ tiêu tài chính đối với các giải thi đấu thể thao và chế độ dinh dưỡng đặc thù đối với vận động viên, huấn luyện viên thể thao thành tích cao trên địa bàn tỉnh Lai Châu"
+  }
+}

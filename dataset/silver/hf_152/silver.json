@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_152",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "53035",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN THÀNH PHỐ ĐÀ NẴNG",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "25/2013/QĐ-UBND",
+    "issue_place": "Đà Nẵng",
+    "issue_date": "2013-08-21",
+    "issue_date_text": "Đà Nẵng, ngày 21 tháng 8 năm 2013"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Quy định mức chi bảo đảm hoạt động kiểm soát thủ tục hành chính trên địa bàn thành phố Đà Nẵng"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Hội đồng nhân dân và Ủy ban nhân dân ngày 26 tháng 11 năm 2003;",
+    "Căn cứ Luật Ngân sách Nhà nước ngày 16 tháng 12 năm 2002;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật của Hội đồng nhân dân và Ủy ban nhân dân ngày 03 tháng 12 năm 2004;",
+    "Căn cứ Thông tư số 167/2012/TT-BTC ngày 10 tháng 10 năm 2012 của Bộ Tài chính quy định việc lập dự toán, quản lý, sử dụng kinh phí thực hiện các hoạt động kiểm soát thủ tục hành chính;",
+    "Căn cứ Nghị quyết số 43/2013/NQ-HĐND ngày 11 tháng 7 năm 2013 của Hội đồng nhân dân thành phố Đà Nẵng khóa VIII, nhiệm kỳ 2011-2016, kỳ họp thứ 7 về nhiệm vụ 6 tháng cuối năm 2013;",
+    "Theo đề nghị của Giám đốc Sở Tài chính thành phố Đà Nẵng tại Tờ trình số 855/TTr-STC ngày 15 tháng 8 năm 2013,"
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Quy định mức chi bảo đảm cho hoạt động kiểm soát thủ tục hành chính trên địa bàn thành phố Đà Nẵng theo phụ lục đính kèm.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Đối tượng áp dụng",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Các cơ quan kiểm soát thủ tục hành chính, bao gồm:",
+          "children": [
+            {
+              "number": "-",
+              "text": "Sở Tư pháp thành phố;"
+            },
+            {
+              "number": "-",
+              "text": "Sở Nội vụ thành phố;"
+            },
+            {
+              "number": "-",
+              "text": "Các cơ quan, đơn vị khác được giao nhiệm vụ kiểm soát thủ tục hành chính (nếu có);"
+            },
+            {
+              "number": "-",
+              "text": "Ủy ban nhân dân các quận, huyện;"
+            },
+            {
+              "number": "-",
+              "text": "Ủy ban nhân dân các xã, phường."
+            }
+          ]
+        },
+        {
+          "number": "2",
+          "text": "Các trường hợp không thuộc phạm vi áp dụng mức chi kiểm soát thủ tục hành chính:",
+          "children": [
+            {
+              "number": "-",
+              "text": "Hoạt động kiểm soát thủ tục hành chính trong nội bộ của từng cơ quan hành chính nhà nước, giữa cơ quan hành chính nhà nước với nhau không liên quan đến việc giải quyết thủ tục hành chính cho cá nhân, tổ chức;"
+            },
+            {
+              "number": "-",
+              "text": "Hoạt động kiểm soát thủ tục xử lý vi phạm hành chính; thủ tục thanh tra và thủ tục hành chính có nội dung bí mật nhà nước."
+            }
+          ]
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Nguồn kinh phí thực hiện",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Nguồn ngân sách được bố trí trong dự toán chi thường xuyên hằng năm của các cơ quan, đơn vị theo phân cấp và nguồn thu hợp pháp khác được để lại theo quy định của các cơ quan, đơn vị."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 4,
+      "heading": "Sở Tài chính có trách nhiệm chủ trì phối hợp với Sở Tư pháp và các cơ quan, đơn vị có liên quan hướng dẫn, kiểm tra việc thực hiện Quyết định này.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 5,
+      "heading": "Quyết định này có hiệu lực sau 10 ngày kể từ ngày ký, áp dụng từ ngày 01 tháng 7 năm 2013 và thay thế Quyết định số 7883/QĐ-UBND ngày 12 tháng 9 năm 2011 của UBND thành phố Đà Nẵng về việc quy định nội dung chi và mức chi đối với hoạt động kiểm soát thủ tục hành chính trên địa bàn thành phố Đà Nẵng.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 6,
+      "heading": "Chánh Văn phòng Ủy ban nhân dân thành phố Đà Nẵng; Giám đốc các Sở: Tài chính, Tư pháp, Nội vụ; Giám đốc Kho bạc Nhà nước Đà Nẵng; Chủ tịch Ủy ban nhân dân các quận, huyện và Thủ trưởng các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "clauses": [],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [
+    {
+      "id": "att_1",
+      "title": "Phụ lục mức chi bảo đảm cho hoạt động kiểm soát thủ tục hành chính trên địa bàn thành phố Đà Nẵng",
+      "source_reference": "Điều 1",
+      "included_in_source": false
+    }
+  ],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Võ Duy Khương"
+  },
+  "legal_effect": {
+    "effective_from": "2013-08-31",
+    "supersedes": [
+      "Quyết định số 7883/QĐ-UBND ngày 12 tháng 9 năm 2011 của UBND thành phố Đà Nẵng"
+    ],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 21 tháng 8 năm 2013",
+        "normalized_text": "2013-08-21",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      },
+      {
+        "source_text": "sau 10 ngày kể từ ngày ký",
+        "normalized_text": "2013-08-31",
+        "reason": "Chuẩn hóa ngày có hiệu lực sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Phụ lục mức chi đính kèm không có nội dung trong nguồn.",
+      "Ngày có hiệu lực tính bằng ngày ký cộng 10 ngày; Điều 5 còn ghi áp dụng từ ngày 01 tháng 7 năm 2013 (trước ngày ký)."
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hg_351",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "133487",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH ĐỒNG NAI",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "511/QĐ-UBND",
+    "issue_place": "Đồng Nai",
+    "issue_date": "2015-03-04",
+    "issue_date_text": "Đồng Nai, ngày 4 tháng 3 năm 2015"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc công bố Danh mục văn bản quy phạm pháp luật của Hội đồng nhân dân, Ủy ban nhân dân tỉnh Đồng Nai hết hiệu lực toàn bộ hoặc một phần năm 2014"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Hội đồng nhân dân và Ủy ban nhân dân được Quốc hội thông qua ngày 26/11/2003;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật của Hội đồng nhân dân, Ủy ban nhân dân được Quốc hội thông qua ngày 03/12/2004;",
+    "Căn cứ Nghị định số 16/2013/NĐ-CP ngày 06/02/2013 của Chính phủ về rà soát, hệ thống hóa văn bản quy phạm pháp luật;",
+    "Căn cứ Thông tư số 09/2013/TT-BTP ngày 15/6/2013 của Bộ trưởng Bộ Tư pháp quy định chi tiết thi hành Nghị định số 16/2013/NĐ-CP ngày 06/02/2013 của Chính phủ;",
+    "Căn cứ Quyết định số 43/2011/QĐ-UBND ngày 12/7/2011 của Ủy ban nhân dân tỉnh Đồng Nai ban hành Quy định về kiểm tra, rà soát và xử lý văn bản pháp luật trên địa bàn tỉnh;",
+    "Xét đề nghị của Giám đốc Sở Tư pháp tại Tờ trình số 12/TTr-STP ngày 29/01/2015,"
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Công bố Danh mục văn bản quy phạm pháp luật của Hội đồng nhân dân, Ủy ban nhân dân tỉnh Đồng Nai hết hiệu lực toàn bộ hoặc một phần năm 2014 (Danh mục kèm theo).",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Quyết định này có hiệu lực kể từ ngày ký.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Chánh Văn phòng Ủy ban nhân dân tỉnh, Giám đốc các sở, ban, ngành, Thủ trưởng các đơn vị, tổ chức, cá nhân có liên quan, Chủ tịch Ủy ban nhân dân các huyện, thị xã Long Khánh và thành phố Biên Hòa chịu trách nhiệm thi hành Quyết định này ./.",
+      "clauses": [],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [
+    {
+      "id": "attachment_1",
+      "title": "Danh mục văn bản quy phạm pháp luật của Hội đồng nhân dân, Ủy ban nhân dân tỉnh Đồng Nai hết hiệu lực toàn bộ hoặc một phần năm 2014",
+      "source_reference": "Điều 1",
+      "included_in_source": false
+    }
+  ],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Đinh Quốc Thái"
+  },
+  "legal_effect": {
+    "effective_from": "2015-03-04",
+    "supersedes": [],
+    "review_note": "Kết quả trích xuất chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 4 tháng 3 năm 2015",
+        "normalized_text": "2015-03-04",
+        "reason": "Chuyển ngày ban hành sang định dạng YYYY-MM-DD theo schema."
+      },
+      {
+        "source_text": "Quyết định này có hiệu lực kể từ ngày ký.",
+        "normalized_text": "2015-03-04",
+        "reason": "Xác định ngày có hiệu lực theo ngày ký thể hiện ở phần đầu văn bản."
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "passed",
+    "warnings": [
+      "Danh mục kèm theo được tham chiếu tại Điều 1 nhưng không có nội dung trong nguồn."
+    ]
+  }
+}

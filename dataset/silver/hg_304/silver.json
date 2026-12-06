@@ -1,0 +1,159 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": "1",
+          "text": "TCVN 6998: 2002\nPhương tiện giao thông đường bộ - Vận tốc thiết kế lớn nhất, mô men soắn lớn nhất và công suất hữu ích lớn nhất của động cơ mô tô, xe máy hai bánh hoặc ba bánh - Phương pháp thử trong phê duyệt kiểu"
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "TCVN 6999: 2002\nPhương tiện giao thông đường bộ - Phần nhô ra ngoài của môtô, xe máy hai bánh hoặc ba bánh - yêu cầu và phương pháp thử trong phê duyệt kiểu"
+        },
+        {
+          "children": [],
+          "number": "3",
+          "text": "TCVN 7000: 2002\nPhương tiện giao thông đường bộ - Tương thích điện từ của mô tô, xe máy và các bộ phận kỹ thuật điện hoặc điện tử sử dụng riêng - Yêu cầu phương pháp thử trong phê duyệt kiểu"
+        },
+        {
+          "children": [],
+          "number": "4",
+          "text": "TCVN 7001: 2002\nPhương tiện giao thông đường bộ - Đai an toàn và hệ thống ghế - Đai an toàn cho người lớn - Yêu cầu và phương pháp thử trong phê duyệt kiểu"
+        },
+        {
+          "children": [],
+          "number": "5",
+          "text": "TCVN 7002: 2002\nPhương tiện giao thông đường bộ - Đèn biển số sau của phương tiện cơ giới (trừ mô tô) và moóc - Yêu cầu và phương pháp thử trong phê duyệt kiểu"
+        },
+        {
+          "children": [],
+          "number": "6",
+          "text": "TCVN 7003: 2002\nPhương tiện giao thông đường bộ - Thiết bị bảo vệ chống sử dụng không được phép mô tô, xe máy hai bánh hoặc ba bánh - Yêu cầu và phương pháp thử trong phê duyệt kiểu"
+        }
+      ],
+      "heading": "Nay ban hành kèm theo Quyết định này 06 Tiêu chuẩn Việt Nam sau đây:",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày ký.",
+      "number": 2,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "tcvn_6998_2002",
+      "included_in_source": false,
+      "source_reference": "Điều 1, khoản 1",
+      "title": "TCVN 6998: 2002\nPhương tiện giao thông đường bộ - Vận tốc thiết kế lớn nhất, mô men soắn lớn nhất và công suất hữu ích lớn nhất của động cơ mô tô, xe máy hai bánh hoặc ba bánh - Phương pháp thử trong phê duyệt kiểu"
+    },
+    {
+      "id": "tcvn_6999_2002",
+      "included_in_source": false,
+      "source_reference": "Điều 1, khoản 2",
+      "title": "TCVN 6999: 2002\nPhương tiện giao thông đường bộ - Phần nhô ra ngoài của môtô, xe máy hai bánh hoặc ba bánh - yêu cầu và phương pháp thử trong phê duyệt kiểu"
+    },
+    {
+      "id": "tcvn_7000_2002",
+      "included_in_source": false,
+      "source_reference": "Điều 1, khoản 3",
+      "title": "TCVN 7000: 2002\nPhương tiện giao thông đường bộ - Tương thích điện từ của mô tô, xe máy và các bộ phận kỹ thuật điện hoặc điện tử sử dụng riêng - Yêu cầu phương pháp thử trong phê duyệt kiểu"
+    },
+    {
+      "id": "tcvn_7001_2002",
+      "included_in_source": false,
+      "source_reference": "Điều 1, khoản 4",
+      "title": "TCVN 7001: 2002\nPhương tiện giao thông đường bộ - Đai an toàn và hệ thống ghế - Đai an toàn cho người lớn - Yêu cầu và phương pháp thử trong phê duyệt kiểu"
+    },
+    {
+      "id": "tcvn_7002_2002",
+      "included_in_source": false,
+      "source_reference": "Điều 1, khoản 5",
+      "title": "TCVN 7002: 2002\nPhương tiện giao thông đường bộ - Đèn biển số sau của phương tiện cơ giới (trừ mô tô) và moóc - Yêu cầu và phương pháp thử trong phê duyệt kiểu"
+    },
+    {
+      "id": "tcvn_7003_2002",
+      "included_in_source": false,
+      "source_reference": "Điều 1, khoản 6",
+      "title": "TCVN 7003: 2002\nPhương tiện giao thông đường bộ - Thiết bị bảo vệ chống sử dụng không được phép mô tô, xe máy hai bánh hoặc ba bánh - Yêu cầu và phương pháp thử trong phê duyệt kiểu"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "36/2002/QĐ-BKHCNMT",
+    "issue_date": "2002-07-05",
+    "issue_date_text": "Hà Nội, ngày 05 tháng 7 năm 2002",
+    "issue_place": "Hà Nội",
+    "issuer": "BỘ KHOA HỌC, CÔNG NGHỆ VÀ MÔI TRƯỜNG",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Nghị định số 22/CP ngày 22/5/1993 của Chính phủ về nhiệm vụ, quyền hạn và tổ chức bộ máy của Bộ khoa học, Công nghệ và Môi trường;",
+    "Căn cứ Pháp lệnh Chất lượng hàng hoá ngày 24 tháng 12 năm 1999;",
+    "Theo đề nghị của Tổng cục trưởng Tổng cục Tiêu chuẩn Đo lường Chất lượng,"
+  ],
+  "legal_effect": {
+    "effective_from": "2002-07-05",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2002-07-05",
+        "reason": "Biểu diễn ngày ban hành và ngày có hiệu lực kể từ ngày ký theo định dạng ISO 8601.",
+        "source_text": "Hà Nội, ngày 05 tháng 7 năm 2002"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Nguồn lặp lại tên cơ quan tại vị trí tên văn bản trước trích yếu; giữ nguyên tại document_name.",
+        "source_text": "BỘ KHOA HỌC, CÔNG NGHỆ VÀ MÔI TRƯỜNG"
+      },
+      {
+        "note": "Nghi lỗi gõ ở từ 'soắn'; giữ nguyên văn.",
+        "source_text": "mô men soắn lớn nhất"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn lặp tên cơ quan tại vị trí tên văn bản trước trích yếu; document_name giữ nguyên dòng nguồn.",
+      "Nghi lỗi gõ 'mô men soắn lớn nhất'; đã giữ nguyên văn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_304",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "BỘ KHOA HỌC CÔNG NGHỆ VÀ MÔI TRƯỜNG",
+    "delegation": "KT. BỘ TRƯỞNG",
+    "position": "THỨ TRƯỞNG",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Bùi Mạnh Hải"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "22365"
+  },
+  "template": null,
+  "title": {
+    "document_name": "BỘ KHOA HỌC, CÔNG NGHỆ VÀ MÔI TRƯỜNG",
+    "subject": "Về việc ban hành Tiêu chuẩn Việt Nam"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Bãi bỏ toàn bộ Quyết định số 40/2023/QĐ-UBND ngày 20/12/2023 của UBND tỉnh Sơn La quy định hệ số điều chỉnh giá đất năm 2024 trên địa bàn tỉnh Sơn La."
+        }
+      ],
+      "heading": "Bãi bỏ toàn bộ Quyết định số 40/2023/QĐ-UBND ngày 20/12/2023 của UBND tỉnh Sơn La quy định hệ số điều chỉnh giá đất năm 2024 trên địa bàn tỉnh Sơn La",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Quyết định này có hiệu lực thi hành kể từ ngày 21 tháng 9 năm 2024./."
+        }
+      ],
+      "heading": "Hiệu lực thi hành",
+      "number": 2,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "33/2024/QĐ-UBND",
+    "issue_date": "2024-09-21",
+    "issue_date_text": "Sơn La, ngày 21 tháng 9 năm 2024",
+    "issue_place": "Sơn La",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH SƠN LA",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật ngày 18 tháng 6 năm 2020;",
+    "Căn cứ Luật Đất đai ngày 18 tháng 01 năm 2024; Luật sửa đổi, bổ sung một số điều của Luật Đất đai số 31/2024/QH15 , Luật Nhà ở số 27/2023/QH15 , Luật Kinh doanh bất động sản số 29/2023/QH15 , Luật các tổ chức tín dụng số 32/2024/QH15 ;",
+    "Căn cứ Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật; Nghị định số 154/2020/NĐ-CP ngày 31 tháng 12 năm 2020 của Chính phủ sửa đổi, bổ sung Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật;",
+    "Căn cứ Nghị định số 71/2024/NĐ-CP ngày 27 tháng 6 năm 2024 của Chính phủ quy định về giá đất;",
+    "Theo đề nghị của Sở Tài chính tại Tờ trình số 263 /TTr- STC ngày 30/8/2024."
+  ],
+  "legal_effect": {
+    "effective_from": "2024-09-21",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 40/2023/QĐ-UBND ngày 20/12/2023 của UBND tỉnh Sơn La quy định hệ số điều chỉnh giá đất năm 2024 trên địa bàn tỉnh Sơn La"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2024-09-21",
+        "reason": "Biểu diễn ngày ban hành và ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "ngày 21 tháng 9 năm 2024"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Số hiệu trong trích yếu có khoảng trắng trước /QĐ-UBND, khác cách ghi tại Điều 1; giữ nguyên.",
+        "source_text": "40/2023 /QĐ-UBND"
+      },
+      {
+        "note": "Có khoảng trắng bất thường trong số hiệu tờ trình; giữ nguyên.",
+        "source_text": "263 /TTr- STC"
+      },
+      {
+        "note": "Có khoảng trắng trước dấu phẩy và dấu chấm phẩy trong căn cứ; giữ nguyên.",
+        "source_text": "31/2024/QH15 , Luật Nhà ở số 27/2023/QH15 , Luật Kinh doanh bất động sản số 29/2023/QH15 , Luật các tổ chức tín dụng số 32/2024/QH15 ;"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Trích yếu ghi '40/2023 /QĐ-UBND' với khoảng trắng khác cách ghi tại Điều 1; đã giữ nguyên.",
+      "Số hiệu '263 /TTr- STC' có khoảng trắng bất thường; đã giữ nguyên.",
+      "Căn cứ về các luật có khoảng trắng trước dấu phẩy và dấu chấm phẩy; đã giữ nguyên."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hf_009",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Đặng Ngọc Hậu"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "170050"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc bãi bỏ Quyết định số 40/2023 /QĐ-UBND ngày 20/12/2023 của UBND tỉnh quy định hệ số điều chỉnh giá đất năm 2024  trên địa bàn tỉnh Sơn La"
+  }
+}

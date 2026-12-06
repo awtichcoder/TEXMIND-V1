@@ -19,5 +19,8 @@
   },
   "hf_files": {
     "clean_text": "dataset/hf_quyet_dinh/clean_text/qd_029.txt"
-  }
+  },
+  "silver_status": "accepted",
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 3419
 }

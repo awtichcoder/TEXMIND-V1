@@ -1,0 +1,112 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Ban hành kèm theo Quyết định này Định mức chi tiết kinh tế - kỹ thuật - lao động áp dụng cho vận tải hành khách công cộng bằng xe buýt trên địa bàn tỉnh Quảng Ngãi.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành sau 10 ngày, kể từ ngày ký.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc các Sở: Giao thông vận tải, Lao động - Thương binh và Xã hội, Tài chính, Kế hoạch và Đầu tư; Giám đốc Kho bạc Nhà nước Quảng Ngãi; Cục trưởng Cục thuế tỉnh; Thủ trưởng các cơ quan, đơn vị và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "attachment_1",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "Định mức chi tiết kinh tế - kỹ thuật - lao động áp dụng cho vận tải hành khách công cộng bằng xe buýt trên địa bàn tỉnh Quảng Ngãi"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "06/2016/QĐ-UBND",
+    "issue_date": "2016-02-16",
+    "issue_date_text": "Quảng Ngãi, ngày 16 tháng 02 năm 2016",
+    "issue_place": "Quảng Ngãi",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH QUẢNG NGÃI",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19/6/2015;",
+    "Căn cứ Luật Giao thông đường bộ ngày 13/11/2008;",
+    "Căn cứ Nghị định số 49/2013/NĐ-CP ngày 14/5/2013 của Chính phủ quy định chi tiết thi hành một số điều của Bộ Luật lao động về tiền lương;",
+    "Căn cứ Nghị định số 130/2013/NĐ-CP ngày 16/10/2013 của Chính phủ về sản xuất và cung ứng sản phẩm, dịch vụ công ích;",
+    "Căn cứ Nghị định số 86/2014/NĐ-CP ngày 10/9/2014 của Chính phủ về kinh doanh và điều kiện kinh doanh vận tải bằng ô tô;",
+    "Căn cứ Thông tư số 45/2013/TT-BTC ngày 25/4/2013 của Bộ trưởng Bộ Tài chính hướng dẫn chế độ quản lý, sử dụng và trích khấu hao tài sản cố định;",
+    "Căn cứ Thông tư số 53/2014/TT-BGTVT ngày 20/10/2014 của Bộ Giao thông vận tải quy định về bảo dưỡng kỹ thuật, sửa chữa phương tiện giao thông cơ giới đường bộ;",
+    "Căn cứ Thông tư số 63/2014/TT-BGTVT ngày 07/11/2014 của Bộ trưởng Bộ Giao thông vận tải quy định về tổ chức, quản lý hoạt động vận tải bằng xe ô tô và dịch vụ hỗ trợ vận tải đường bộ;",
+    "Căn cứ Thông tư số 65/2014/TT-BGTVT ngày 10/11/2014 của Bộ trưởng Bộ Giao thông vận tải ban hành Định mức khung kinh tế - kỹ thuật áp dụng cho vận tải hành khách công cộng bằng xe buýt;",
+    "Theo đề nghị của Giám đốc Sở Giao thông vận tải tại Tờ trình số 12/TTr-SGTVT ngày 26/01/2016 và Giám đốc Sở Tư pháp tại Báo cáo thẩm định so 192/BC-STP ngày 22/9/2015,"
+  ],
+  "legal_effect": {
+    "effective_from": "2016-02-26",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2016-02-16",
+        "reason": "Chuyển ngày ký sang định dạng ISO 8601.",
+        "source_text": "ngày 16 tháng 02 năm 2016"
+      },
+      {
+        "normalized_text": "2016-02-26",
+        "reason": "Tính ngày hiệu lực sau 10 ngày kể từ ngày ký 16/02/2016 theo Điều 2.",
+        "source_text": "Quyết định này có hiệu lực thi hành sau 10 ngày, kể từ ngày ký."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Từ 'so' nghi là lỗi gõ; giữ nguyên văn nguồn.",
+        "source_text": "Báo cáo thẩm định so 192/BC-STP"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn ghi 'Báo cáo thẩm định so 192/BC-STP'; nghi lỗi gõ và đã giữ nguyên.",
+      "Định mức ban hành kèm theo được tham chiếu tại Điều 1 nhưng không có nội dung trong nguồn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_554",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Trần Ngọc Căng"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "97253"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Ban hành Định mức chi tiết kinh tế - kỹ thuật - lao động áp dụng cho vận tải hành khách công cộng bằng xe buýt trên địa bàn tỉnh Quảng Ngãi"
+  }
+}

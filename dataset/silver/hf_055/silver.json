@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_055",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "23210",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "48/2001/QĐ-BNN/KHCN",
+    "issue_place": "Hà Nội",
+    "issue_date": "2001-04-26",
+    "issue_date_text": "Hà Nội, ngày 26 tháng 4 năm 2001"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc ban hành tiêu chuẩn ngành"
+  },
+  "legal_bases": [
+    "Căn cứ Nghị định số 73/CP ngày 01-11-1995 của chính phủ quy định về chức năng, nhiệm vụ , quyền hạn và tổ chức bộ máy của Bộ Nông nghiệp và Phát triển nông thôn;",
+    "Căn cứ Nghị định 86/CP ngày 08 tháng 12 năm 1995 của Chính phủ quy định phân công trách nhiệm quản lý Nhà nước về chất lượng hàng hoá;",
+    "Xét đề nghị của ông Vụ trưởng Vụ Khoa học Công nghệ và Chất lượng sản phẩm,"
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Nay ban hành các tiêu chuẩn ngành về \"Phương pháp phân tích cây trồng sau:",
+      "clauses": [
+        {
+          "number": "-",
+          "text": "10TCN 449-2001 : Nguyên tắc chung về lấy mẫu và chuẩn bị mẫu để xác định một số nguyên tố"
+        },
+        {
+          "number": "-",
+          "text": "10TCN 450-2001 : Phương pháp phân hủy mẫu để xác định một số nguyên tố"
+        },
+        {
+          "number": "-",
+          "text": "10TCN 451-2001 : Phương pháp xác định Nitơ tổng số"
+        },
+        {
+          "number": "-",
+          "text": "10TCN 452-2001 : Phương pháp xác định Nitrat, Nitrit"
+        },
+        {
+          "number": "-",
+          "text": "10TCN 453-2001 : Phương pháp xác định Photpho tổng số"
+        },
+        {
+          "number": "-",
+          "text": "10TCN 454-2001 : Phương pháp xác định Kali, Natri tổng số"
+        },
+        {
+          "number": "-",
+          "text": "10TCN 455-2001 : Phương pháp xác định Canxi, Magiê tổng số"
+        },
+        {
+          "number": "-",
+          "text": "10TCN 456-2001 : Phương pháp xác định lưu huỳnh tổng số"
+        },
+        {
+          "number": "-",
+          "text": "10TCN 457-2001 : Phương pháp xác định sắt tổng số"
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Quyết định có hiệu lực sau 15 ngày kể từ ngày ký.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Các ông Chánh Văn phòng, Vụ trưởng Vụ Khoa học Công nghệ và Chất lượng sản phẩm, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành quyết định này.",
+      "clauses": [],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "delegation": "KT. BỘ TRƯỞNG",
+    "position": "THỨ TRƯỞNG",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Ngô Thế Dân"
+  },
+  "legal_effect": {
+    "effective_from": "2001-05-11",
+    "supersedes": [],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 26 tháng 4 năm 2001",
+        "normalized_text": "2001-04-26",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      },
+      {
+        "source_text": "sau 15 ngày kể từ ngày ký",
+        "normalized_text": "2001-05-11",
+        "reason": "Chuẩn hóa ngày có hiệu lực sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "các tiêu chuẩn ngành về \"Phương pháp phân tích cây trồng sau:",
+        "note": "Dấu ngoặc kép mở nhưng không đóng; giữ nguyên theo nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Điều 1 có dấu ngoặc kép không đóng.",
+      "Nội dung các tiêu chuẩn ngành không có trong nguồn (chỉ có tên).",
+      "Ngày có hiệu lực tính bằng ngày ký cộng 15 ngày."
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Bãi bỏ Quyết định số 35/2010/QĐ-UBND ngày 16 tháng 9 năm 2010 của Ủy ban nhân dân tỉnh Thừa Thiên Huế quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định cấp phép sử dụng vật liệu nổ công nghiệp.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực kể từ ngày 25 tháng 02 năm 2018.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng Ủy ban nhân dân tỉnh, Giám đốc Sở Tài chính, Giám đốc Sở Công Thương, Giám đốc Sở Tư pháp; Chủ tịch Ủy ban nhân dân các huyện, các thị xã, thành phố Huế và Thủ trưởng các cơ quan, đơn vị, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "12/2018/QĐ-UBND",
+    "issue_date": "2018-02-09",
+    "issue_date_text": "Thừa Thiên Huế, ngày 09 tháng 02 năm 2018",
+    "issue_place": "Thừa Thiên Huế",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH THỪA THIÊN HUẾ",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật tổ chức chính quyền địa phương số 77/2015/QH13 ngày 19 tháng 6 năm 2015;",
+    "Căn cứ Luật ban hành văn bản quy phạm pháp luật số 80/2015/QH13 ngày 22 tháng 6 năm 2015;",
+    "Căn cứ Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật ban hành văn bản quy phạm pháp luật;",
+    "Theo đề nghị của Giám đốc Sở Công Thương tại Tờ trình số 250/TTr-SCT ngày 07 tháng 02 năm 2018."
+  ],
+  "legal_effect": {
+    "effective_from": "2018-02-25",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 35/2010/QĐ-UBND ngày 16 tháng 9 năm 2010 của Ủy ban nhân dân tỉnh Thừa Thiên Huế quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định cấp phép sử dụng vật liệu nổ công nghiệp"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2018-02-09",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "ngày 09 tháng 02 năm 2018"
+      },
+      {
+        "normalized_text": "2018-02-25",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "ngày 25 tháng 02 năm 2018"
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": []
+  },
+  "recipients": [],
+  "sample_id": "hf_135",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Nguyễn Văn Cao"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "127693"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc bãi bỏ Quyết định số 35/2010/QĐ-UBND ngày 16/9/2010 của Ủy ban nhân dân tỉnh Thừa Thiên Huế quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định cấp phép sử dụng vật liệu nổ công nghiệp"
+  }
+}

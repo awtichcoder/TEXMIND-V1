@@ -1,0 +1,88 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Nay ban hành kèm theo Quyết định này Quy chế tổ chức và hoạt động của Ban Quản lý đầu tư - xây dựng Khu đô thị Tây Bắc thành phố.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành sau 10 ngày, kể từ ngày ký.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng Hội đồng nhân dân và Ủy ban nhân dân thành phố, Giám đốc Sở Nội vụ, Giám đốc các Sở - ngành có liên quan, Chủ tịch Ủy ban nhân dân huyện Củ Chi, Chủ tịch Ủy ban nhân dân huyện Hóc Môn và Trưởng Ban Quản lý đầu tư - xây dựng Khu đô thị Tây Bắc thành phố chịu trách hiệm thi hành Quyết định này./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "attachment_quy_che_to_chuc_va_hoat_dong_ban_quan_ly_tay_bac",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "Quy chế tổ chức và hoạt động của Ban Quản lý đầu tư - xây dựng Khu đô thị Tây Bắc thành phố"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "175/2006/QĐ-UBND",
+    "issue_date": "2006-12-05",
+    "issue_date_text": "Thành phố Hồ Chí Minh, ngày 05 tháng 12 năm 2006",
+    "issue_place": "Thành phố Hồ Chí Minh",
+    "issuer": "ỦY BAN NHÂN DÂN THÀNH PHỐ HỒ CHÍ MINH",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Hội đồng nhân dân và Ủy ban nhân dân ngày 26 tháng 11 năm 2003 ;",
+    "Căn cứ Luật Xây dựng ngày 26 tháng 11 năm 2003; Luật Đất đai ngày 26 tháng 11 năm 2003;",
+    "Căn cứ Nghị định số 93/2001/NĐ-CP , ngày 12 tháng 12 năm 2001 của Chính phủ về phân cấp quản lý một số lĩnh vực cho thành phố Hồ Chí Minh và Nghị định số 16/2005/NĐ-CP, ngày 07 tháng 02 năm 2005 của Chính phủ về quản lý dự án đầu tư xây dựng công trình;",
+    "Căn cứ Quyết định số 3982/QĐ-UB, ngày 16 tháng 8 năm 2004 của Chủ tịch Ủy ban nhân dân thành phố về thành lập Ban Quản lý đầu tư - xây dựng Khu đô thị Tây Bắc thành phố, trực thuộc Ủy ban nhân dân thành phố;",
+    "Xét đề nghị của Trưởng Ban Quản lý đầu tư - xây dựng Khu đô thị Tây Bắc thành phố tại Công văn số 44/BQL, ngày 25 tháng 5 năm 2006 và của Giám đốc Sở Nội vụ tại Tờ trình số 330/TTr-SNV, ngày 13 tháng 6 năm 2006,"
+  ],
+  "legal_effect": {
+    "effective_from": "2006-12-15",
+    "review_note": "Kết quả trích xuất chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "passed",
+    "warnings": []
+  },
+  "recipients": [],
+  "sample_id": "hg_211",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(đã ký)",
+    "signer_name": "Lê Hoàng Quân"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "168847"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về ban hành Quy chế tổ chức và hoạt động của Ban Quản lý đầu tư - xây dựng Khu đô thị Tây Bắc thành phố"
+  }
+}

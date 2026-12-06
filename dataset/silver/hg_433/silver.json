@@ -1,0 +1,151 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [
+            {
+              "children": [],
+              "number": null,
+              "text": "Đối với chăn nuôi tập trung (trang trại, gia trại, tổ hợp tác, hợp tác xã) được hỗ trợ khi có lợn buộc phải tiêu hủy do bệnh lở mồm long móng, tai xanh, dịch tả lợn châu Phi không nhất thiết phải đáp ứng điều kiện đăng ký kê khai ban đầu được Ủy ban nhân dân cấp xã xác nhận khi bắt đầu nuôi lợn."
+            }
+          ],
+          "number": "1",
+          "text": "Bổ sung khoản 2, Điều 3, Quy định kèm theo Quyết định số 1568/2017/QĐ-UBND ngày 18/5/2017 của UBND tỉnh về điều kiện hỗ trợ như sau:"
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "Bổ sung số thứ tự thứ 4, mục 2, Phụ lục số VI kèm theo Quyết định số 1568/2017/QĐ-UBND ngày 18/5/2017 của UBND tỉnh hỗ trợ thiệt hại do dịch bệnh như sau:"
+        }
+      ],
+      "heading": "Bổ sung một số điều tại Quyết định số 1568/2017/QĐ-UBND ngày 18/5/2017 của Ủy ban nhân dân tỉnh về việc ban hành Quy định mức hỗ trợ để khôi phục sản xuất nông nghiệp vùng bị thiệt hại do thiên tai, dịch bệnh trên địa bàn tỉnh Quảng Ninh theo Nghị định số 02/2017/NĐ-CP ngày 09/01/2017 của Chính phủ, như sau:",
+      "number": 1,
+      "related_table_ids": [
+        "table_1"
+      ]
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Các nội dung khác thực hiện theo Quyết định số 1568/2017/QĐ-UBND ngày 18/5/2017 của Ủy ban nhân dân tỉnh về việc ban hành Quy định mức hỗ trợ để khôi phục sản xuất nông nghiệp vùng bị thiệt hại do thiên tai, dịch bệnh trên địa bàn tỉnh Quảng Ninh theo Nghị định số 02/2017/NĐ-CP ngày 09/01/2017 của Chính phủ."
+        }
+      ],
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày 01/4/2019.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Các Ông (bà): Chánh Văn phòng Đoàn Đại biểu Quốc hội, Hội đồng nhân dân và Ủy ban nhân dân tỉnh; Giám đốc các Sở: Nông nghiệp và Phát triển nông thôn, Kế hoạch và Đầu tư, Tài chính; Giám đốc Kho bạc Nhà nước Quảng Ninh; Ban Chỉ đạo phòng chống thiên tai và tìm kiếm cứu nạn, phòng cháy, chữa cháy tỉnh; Chủ tịch Ủy ban nhân dân các huyện, thị xã, thành phố; Thủ trưởng các cơ quan có liên quan căn cứ Quyết định thi hành./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [
+    {
+      "header_rows": [
+        [
+          "TT",
+          "Loài vật nuôi",
+          "Đơn vị tính",
+          "Mức hỗ trợ (1.000 đồng)"
+        ]
+      ],
+      "rows": [
+        [
+          "4",
+          "Lợn nái và lợn đực giống đang khai thác (đối với bệnh lở mồm long móng, tai xanh, dịch tả lợn châu Phi)",
+          "kg hơi",
+          "76"
+        ]
+      ],
+      "table_id": "table_1",
+      "title": "Bổ sung số thứ tự thứ 4, mục 2, Phụ lục số VI kèm theo Quyết định số 1568/2017/QĐ-UBND ngày 18/5/2017 của UBND tỉnh hỗ trợ thiệt hại do dịch bệnh như sau:",
+      "unit": null
+    }
+  ],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "12/2019/QĐ-UBND",
+    "issue_date": "2019-03-20",
+    "issue_date_text": "Quảng Ninh, ngày 20 tháng 3 năm 2019",
+    "issue_place": "Quảng Ninh",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH QUẢNG NINH",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19/6/2015;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22/6/2015;",
+    "Căn cứ Nghị định số 02/2017/NĐ-CP ngày 09/01/2017 của Chính phủ Quy định về cơ chế, chính sách hỗ trợ sản xuất nông nghiệp để khôi phục sản xuất vùng bị thiệt hại do thiên tai dịch bệnh;",
+    "Căn cứ Thông tư Liên tịch số 43/2015/TTLT-BNNPTNT-BKHĐT ngày 23/11/2015 của Bộ Nông nghiệp và Phát triển nông thôn và Bộ Kế hoạch và Đầu tư hướng dẫn thống kê, đánh giá thiệt hại do thiên tai, dịch bệnh gây ra;",
+    "Căn cứ Nghị quyết số 16/NQ-CP ngày 07/3/2019 của Chính phủ tại phiên họp thường kỳ tháng 02 năm 2019;",
+    "Xét đề nghị của Sở Nông nghiệp và Phát triển nông thôn tại Tờ trình số 810/TTr-SNNPTNT ngày 18/3/2019 và Báo cáo thẩm định số 42/BC-STP ngày 15/3/2019 của Sở Tư pháp,"
+  ],
+  "legal_effect": {
+    "effective_from": "2019-04-01",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2019-03-20",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "ngày 20 tháng 3 năm 2019"
+      },
+      {
+        "normalized_text": "2019-04-01",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "01/4/2019"
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": []
+  },
+  "recipients": [
+    "Như Điều 3 (thực hiện);",
+    "Bộ Nông nghiệp PTNT (b/c);",
+    "TT Tỉnh ủy, TT HĐND tỉnh (b/c);",
+    "Đoàn Đại biểu QH tỉnh (b/c);",
+    "CT, các PCT UBND tỉnh;",
+    "Các sở, ban, ngành thuộc tỉnh;",
+    "CQ Khối MTTQ và các TC CT-XH;",
+    "Trung tâm Truyền thông tỉnh;",
+    "V0-4, NLN1,3, TM, TH4;",
+    "Lưu: VT, NLN3 (15b, QĐ17)."
+  ],
+  "sample_id": "hg_433",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Đặng Huy Hậu"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "134645"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Bổ sung một số điều tại quyết định số 1568/2017/QĐ-UBND ngày 18/5/2017 của Ủy ban nhân dân tỉnh về việc ban hành quy định mức hỗ trợ để khôi phục sản xuất nông nghiệp vùng bị thiệt hại do thiên tai, dịch bệnh trên địa bàn tỉnh Quảng Ninh theo Nghị định số 02/2017/NĐ-CP ngày 09/01/2017 của Chính phủ"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hg_520",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "164623",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH ĐỒNG NAI",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "58/2023/QĐ-UBND",
+    "issue_place": "Đồng Nai",
+    "issue_date": "2023-12-28",
+    "issue_date_text": "Đồng Nai, ngày 28 tháng 12 năm 2023"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Bãi bỏ các Q uyết định quy phạm pháp luật của Ủy ban nhân dân tỉnh Đồng Nai ban hành"
+  },
+  "legal_bases": [
+    "Căn cứ Luật T ổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015;",
+    "Căn cứ Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015 ;",
+    "Căn cứ Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật ngày 18 tháng 6 năm 2020;",
+    "Căn cứ Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật;",
+    "Căn cứ Nghị định số 154/2020/NĐ-CP ngày 31 tháng 12 năm 2020 sửa đổi, bổ sung một số điều của Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật;",
+    "Theo đề nghị của Giám đốc Sở Tư pháp tỉnh Đồng Nai tại Tờ trình số 188 /TTr-STP ngày 20 tháng 12 năm 20 23."
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Bãi bỏ toàn bộ các Quyết định",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Bãi bỏ toàn bộ các Quyết định sau đây:"
+        },
+        {
+          "number": "1",
+          "text": "Quyết định số 47/2011/QĐ-UBND ngày 27 tháng 7 năm 2011 của Ủy ban nhân dân tỉnh về việc ban hành Quy định tiêu chí lựa chọn và chính sách khuyến khích doanh nghiệp đầu tư vào Trung tâm Ứng dụng Công nghệ sinh học tỉnh Đồng Nai."
+        },
+        {
+          "number": "2",
+          "text": "Quyết định số 31/2013/QĐ-UBND ngày 24 tháng 5 năm 2013 của Ủy ban nhân dân tỉnh sửa đổi, bổ sung khoản 5, Điều 12 và Điều 19 quy định tiêu chí lựa chọn và chính sách khuyến khích doanh nghiệp đầu tư vào Trung tâm Ứng dụng Công nghệ sinh học tỉnh Đồng Nai ban hành kèm theo Quyết định số 47/2011/QĐ-UBND ngày 27 tháng 7 năm 2011 của Ủy ban nhân dân tỉnh Đồng Nai."
+        },
+        {
+          "number": "3",
+          "text": "Quyết định số 07/2016/QĐ-UBND ngày 04 tháng 02 năm 2016 của Ủy ban nhân dân tỉnh ban hành Quy định quản lý tạm trú tại các doanh nghiệp đối với lao động nước ngoài làm việc tại các doanh nghiệp trong các khu công nghiệp trên địa bàn tỉnh Đồng Nai."
+        },
+        {
+          "number": "4",
+          "text": "Quyết định số 50/2017/QĐ-UBND ngày 29 tháng 12 năm 2017 của Ủy ban nhân dân tỉnh ban hành Quy chế về xét, cho phép sử dụng thẻ đi lại của doanh nhân APEC thuộc tỉnh Đồng Nai."
+        },
+        {
+          "number": "5",
+          "text": "Quyết định số 18/2018/QĐ-UBND ngày 26 tháng 3 năm 2018 của Ủy ban nhân dân tỉnh ban hành Quy chế phối hợp trong công tác bảo vệ môi trường trên địa bàn tỉnh Đồng Nai."
+        },
+        {
+          "number": "6",
+          "text": "Quyết định số 32/2018/QĐ-UBND ngày 31 tháng 7 năm 2018 của Ủy ban nhân dân tỉnh ban hành Quy định giá cước vận chuyển hàng hóa bằng xe ô tô trên địa bàn tỉnh Đồng Nai."
+        },
+        {
+          "number": "7",
+          "text": "Quyết định số 56/2018/QĐ-UBND ngày 18 tháng 12 năm 2018 của Ủy ban nhân dân tỉnh ban hành Quy định về một số mức chi cụ thể và việc lập dự toán, sử dụng, quyết toán kinh phí tổ chức thực hiện công tác bồi thường, hỗ trợ và tái định cư khi Nhà nước thu hồi đất trên địa bàn tỉnh Đồng Nai."
+        },
+        {
+          "number": "8",
+          "text": "Quyết định số 63/2020/QĐ-UBND ngày 31 tháng 12 năm 2020 của Ủy ban nhân dân tỉnh sửa đổi, bổ sung một số điều của quy chế về xét, cho phép sử dụng thẻ đi lại của doanh nhân APEC thuộc tỉnh Đồng Nai ban hành kèm theo Quyết định số 50/2017/QĐ-UBND ngày 29 tháng 12 năm 2017 của Ủy ban nhân dân tỉnh Đồng Nai."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Điều khoản thi hành",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Quyết định này có hiệu lực thi hành kể từ ngày 07 tháng 01 năm 2024."
+        },
+        {
+          "number": "2",
+          "text": "Chánh Văn phòng Ủy ban nhân dân tỉnh, Giám đốc Sở Tư pháp, Giám đốc các sở, ban, ngành, Chủ tịch Ủy ban nhân dân các huyện, thành phố Long Khánh, thành phố Biên Hòa, Thủ trưởng các đơn vị, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này."
+        }
+      ],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "Q. CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Võ Tấn Đức"
+  },
+  "legal_effect": {
+    "effective_from": "2024-01-07",
+    "supersedes": [
+      "Quyết định số 47/2011/QĐ-UBND",
+      "Quyết định số 31/2013/QĐ-UBND",
+      "Quyết định số 07/2016/QĐ-UBND",
+      "Quyết định số 50/2017/QĐ-UBND",
+      "Quyết định số 18/2018/QĐ-UBND",
+      "Quyết định số 32/2018/QĐ-UBND",
+      "Quyết định số 56/2018/QĐ-UBND",
+      "Quyết định số 63/2020/QĐ-UBND"
+    ],
+    "review_note": "Kết quả trích xuất chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 28 tháng 12 năm 2023",
+        "normalized_text": "2023-12-28",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601 trong trường issue_date."
+      },
+      {
+        "source_text": "ngày 07 tháng 01 năm 2024",
+        "normalized_text": "2024-01-07",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601 trong trường effective_from."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "Q uyết định",
+        "note": "Nghi có khoảng trắng thừa trong từ; giữ nguyên văn nguồn."
+      },
+      {
+        "source_text": "T ổ chức",
+        "note": "Nghi có khoảng trắng thừa trong từ; giữ nguyên văn nguồn."
+      },
+      {
+        "source_text": "2015 ;",
+        "note": "Có khoảng trắng trước dấu chấm phẩy; giữ nguyên văn nguồn."
+      },
+      {
+        "source_text": "188 /TTr-STP",
+        "note": "Nghi có khoảng trắng thừa trong số hiệu; giữ nguyên văn nguồn."
+      },
+      {
+        "source_text": "20 23",
+        "note": "Nghi có khoảng trắng thừa trong năm; giữ nguyên văn nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "source_id sử dụng mã hg_520 theo ngữ cảnh công việc.",
+      "Nguồn có các chuỗi nghi lỗi khoảng trắng: 'Q uyết định', 'T ổ chức', '2015 ;', '188 /TTr-STP' và '20 23'; đã giữ nguyên."
+    ]
+  }
+}

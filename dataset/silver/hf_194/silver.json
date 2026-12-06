@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_194",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "135574",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH THÁI NGUYÊN",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "07/2019/QĐ-UBND",
+    "issue_place": "Thái Nguyên",
+    "issue_date": "2019-04-19",
+    "issue_date_text": "Thái Nguyên, ngày 19 tháng 4 năm 2019"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Bãi bỏ các văn bản quy phạm pháp luật do Ủy ban nhân dân tỉnh ban hành thuộc lĩnh vực xây dựng trên địa bàn tỉnh Thái Nguyên"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015;",
+    "Căn cứ Luật Đất đai ngày 29 tháng 11 năm 2013;",
+    "Căn cứ Luật Xây dựng ngày 19 tháng 6 năm 2014;",
+    "Căn cứ Luật Kinh doanh bất động sản ngày 25 tháng 11 năm 2014;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015;",
+    "Căn cứ Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật;",
+    "Căn cứ Nghị định số 76/2014/NĐ-CP ngày 10 tháng 9 năm 2015 của Chính phủ quy định chi tiết thi hành một số điều của Luật Kinh doanh bất động sản;",
+    "Căn cứ Nghị định số 32/2015/NĐ-CP ngày 25 tháng 3 năm 2015 của Chính phủ về quản lý chi phí đầu tư xây dựng;",
+    "Căn cứ Nghị định số 46/2015/NĐ-CP ngày 12 tháng 5 năm 2015 của Chính phủ về quản lý chất lượng công trình xây dựng;",
+    "Căn cứ Nghị định số 59/2015/NĐ-CP ngày 18 tháng 6 năm 2015 của Chính phủ về quản lý dự án đầu tư xây dựng;",
+    "Căn cứ Nghị định số 24a/2016/NĐ-CP ngày 05 tháng 4 năm 2016 của Chính phủ về Quản lý vật liệu xây dựng;",
+    "Theo đề nghị của Sở Xây dựng tại Tờ trình số 384/SXD-TTr ngày 04 tháng 3 năm 2019 và Báo cáo thẩm định của Sở Tư pháp số 333/BC-STP ngày 20 tháng 11 năm 2018."
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Bãi bỏ 09 quyết định thuộc lĩnh vực xây dựng do Ủy ban nhân dân tỉnh ban hành trên địa bàn tỉnh Thái Nguyên (Có danh danh sách các quyết định bãi bỏ kèm theo Quyết định này).",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày 01 tháng 5 năm 2019.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc Sở Xây dựng; Thủ trưởng các sở, ban, ngành; Chủ tịch Ủy ban nhân dân các huyện, thành phố, thị xã và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "clauses": [],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [
+    {
+      "id": "att_1",
+      "title": "Danh sách các quyết định bãi bỏ",
+      "source_reference": "Điều 1",
+      "included_in_source": false
+    }
+  ],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Vũ Hồng Bắc"
+  },
+  "legal_effect": {
+    "effective_from": "2019-05-01",
+    "supersedes": [],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 19 tháng 4 năm 2019",
+        "normalized_text": "2019-04-19",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      },
+      {
+        "source_text": "ngày 01 tháng 5 năm 2019",
+        "normalized_text": "2019-05-01",
+        "reason": "Chuẩn hóa ngày có hiệu lực sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "Có danh danh sách các quyết định bãi bỏ",
+        "note": "Lặp chữ 'danh danh sách'; giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "Nghị định số 76/2014/NĐ-CP ngày 10 tháng 9 năm 2015",
+        "note": "Số hiệu ghi năm 2014 nhưng ngày ban hành ghi năm 2015; giữ nguyên theo nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Danh sách 09 quyết định bị bãi bỏ không có trong nguồn nên supersedes để trống.",
+      "Căn cứ Nghị định số 76/2014/NĐ-CP ghi năm ban hành không khớp số hiệu."
+    ]
+  }
+}

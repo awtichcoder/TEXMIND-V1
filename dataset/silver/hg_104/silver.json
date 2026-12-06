@@ -1,0 +1,135 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Lý do: Nội dung các văn bản nêu trên không còn phù hợp với các quy định của pháp luật hiện hành."
+        }
+      ],
+      "heading": "Bãi bỏ Quyết định số 28/2011/QĐ-UBND ngày 05/8/2011 của UBND tỉnh ban hành quy chế vận động đóng góp Quỹ quốc phòng-an ninh trên địa bàn tỉnh Long An; Quyết định số 23/2012/QĐ-UBND ngày 29/5/2012 và Quyết định số 13/2014/QĐ-UBND ngày 28/02/2014 của UBND tỉnh về việc bổ sung Quyết định số 28/2011/QĐ-UBND .",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày 15 tháng 12 năm 2017. Thời gian áp dụng kể từ ngày 15 tháng 11 năm 2017.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Quyết định này thay thế Quyết định số 61/2017/QĐ-UBND ngày 29/11/2017 của UBND tỉnh./."
+        }
+      ],
+      "heading": "Chánh Văn phòng UBND tỉnh, Thủ trưởng các sở, ban ngành, đoàn thể tỉnh; Chỉ huy trưởng Bộ Chỉ huy Quân sự tỉnh; Chủ tịch UBND các huyện, thị xã, thành phố, UBND xã, phường, thị trấn thi hành quyết định này.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "64/2017/QĐ-UBND",
+    "issue_date": "2017-12-04",
+    "issue_date_text": "Long An, ngày 04 tháng 12 năm 2017",
+    "issue_place": "Long An",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH LONG AN",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19/6/2015;",
+    "Căn cứ Luật Dân quân tự vệ ngày 23/11/2009;",
+    "Căn cứ Nghị định số 03/2016/NĐ-CP ngày 05/01/2016 của Chính phủ quy định chi tiết và biện pháp thi hành một số điều của Luật Dân quân tự vệ;",
+    "Căn cứ Nghị quyết số 45/2017/NQ-HĐND ngày 26/10/2017 của HĐND tỉnh về việc bãi bỏ Nghị quyết số 20/2011/NQ-HĐND ngày 18/7/2011 của HĐND tỉnh về mức vận động đóng góp Quỹ quốc phòng-an ninh trên địa bàn tỉnh Long An;",
+    "Theo đề nghị của Giám đốc Sở Tài chính tại Tờ trình số 3721/TTr-STC ngày 09/11/2017,"
+  ],
+  "legal_effect": {
+    "effective_from": "2017-12-15",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý. Điều 2 quy định thời gian áp dụng kể từ ngày 15 tháng 11 năm 2017.",
+    "supersedes": [
+      "Quyết định số 28/2011/QĐ-UBND ngày 05/8/2011",
+      "Quyết định số 23/2012/QĐ-UBND ngày 29/5/2012",
+      "Quyết định số 13/2014/QĐ-UBND ngày 28/02/2014",
+      "Quyết định số 61/2017/QĐ-UBND ngày 29/11/2017"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2017-12-04",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "ngày 04 tháng 12 năm 2017"
+      },
+      {
+        "normalized_text": "2017-12-15",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "ngày 15 tháng 12 năm 2017"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Nguồn có khoảng trắng trước dấu chấm trong ký hiệu điều.",
+        "source_text": "Điều 1 ."
+      },
+      {
+        "note": "Nguồn có khoảng trắng trước dấu chấm cuối câu; giữ nguyên trong heading Điều 1.",
+        "source_text": "Quyết định số 28/2011/QĐ-UBND ."
+      },
+      {
+        "note": "Dòng riêng sau danh sách nơi nhận, không xác định được vai trò trong cấu trúc văn bản; bảo lưu tại đây.",
+        "source_text": "QD-THAY THE QD 61-QUY QPAN"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn ghi 'Điều 1 .' với khoảng trắng trước dấu chấm.",
+      "Nguồn ghi 'Quyết định số 28/2011/QĐ-UBND .' với khoảng trắng trước dấu chấm; đã giữ nguyên.",
+      "Dòng 'QD-THAY THE QD 61-QUY QPAN' chưa xác định được vai trò, được bảo lưu trong provenance.source_anomalies."
+    ]
+  },
+  "recipients": [
+    "Như Điều 3;",
+    "Bộ Tài chính (b/c);",
+    "Bộ Quốc phòng;",
+    "Cục KTVB-Bộ Tư pháp;",
+    "TT TU, TT HĐND tỉnh;",
+    "CT, các PCT UBND tỉnh;",
+    "Cổng TTĐT tỉnh;",
+    "Lưu: VT, KT1, An."
+  ],
+  "sample_id": "hg_104",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Trần Văn Cần"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "127094"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "VỀ VIỆC BÃI BỎ QUYẾT ĐỊNH SỐ 28/2011/QĐ-UBND NGÀY 05/8/2011 CỦA UBND TỈNH BAN HÀNH QUY CHẾ VẬN ĐỘNG ĐÓNG GÓP QUỸ QUỐC PHÒNG-AN NINH TRÊN ĐỊA BÀN TỈNH LONG AN; QUYẾT ĐỊNH SỐ 23/2012/QĐ-UBND NGÀY 29/5/2012 VÀ QUYẾT ĐỊNH SỐ 13/2014/QĐ-UBND NGÀY 28/02/2014 CỦA UBND TỈNH VỀ VIỆC BỔ SUNG QUYẾT ĐỊNH SỐ 28/2011/QĐ-UBND"
+  }
+}

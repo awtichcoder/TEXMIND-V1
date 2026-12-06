@@ -1,0 +1,144 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Nay ban hành kèm theo quyết định này bảng quy định giá các loại đất để làm cơ sở tính thuế chuyển quyền sử dụng đất, thu lệ phí trước bạ, thu tiền khi giao đất, cho thuê đất, tính giá trị tài sản khi giao đất, bồi thường thiệt hại về đất khi thu hồi; được áp dụng thống nhất trong toàn tỉnh."
+        }
+      ],
+      "heading": null,
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": "1/-",
+          "text": "Trường hợp giao đất theo hình thức đấu giá, giá đất sẽ do Ủy ban nhân dân tỉnh quyết định cho từng trường hợp cụ thể theo kết quả đấu giá;"
+        },
+        {
+          "children": [],
+          "number": "2/ -",
+          "text": "Các trường hợp áp dụng giá đất phát sinh sau ngày 15/10/1993 trở đi nếu chưa giải quyết, nay được áp dụng giá các loại đất theo quyết định này;"
+        },
+        {
+          "children": [],
+          "number": "3/-",
+          "text": "Giá cho thuê đất đối với các tổ chức, cá nhân nước ngoài hoặc xí nghiệp có vốn đầu tư nước ngoài theo quy định riêng của Chính phủ;"
+        },
+        {
+          "children": [],
+          "number": "4/-",
+          "text": "Việc đền bù thiệt hại khi Nhà nước thu hồi đất để sử dụng vào mục đích Quốc phòng, an ninh, lợi ích Quốc gia, lợi ích công cộng sẽ được thực hiện theo quyết định riêng của Ủy ban nhân dân tỉnh cụ thể hoá Nghị định số 90/CP ngày 17/8/1994 của Chính phủ;"
+        },
+        {
+          "children": [],
+          "number": "5/-",
+          "text": "Ủy ban nhân dân tỉnh sẽ điều chỉnh lại giá đất đã quy định cho phù hợp với thực tế trong trường hợp giá đất biến động do có đầu tư xây dựng cơ sở hạ tầng, khu công nghiệp, khu thương mại, du lịch mới...;"
+        },
+        {
+          "children": [],
+          "number": "6/-",
+          "text": "Bảng giá đất các loại ban hành kèm theo quyết định này được cụ thể hoá đối với từng loại đất, hạng đất, đường phố và không được phép áp dụng bất cứ hệ số nào khác."
+        }
+      ],
+      "heading": null,
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Quyết định này có hiệu lực kể từ ngày 01/8/1995 và thay thế cho Quyết định số 421/QĐ-UB ngày 18/6/1993 của Ủy ban nhân dân tỉnh./."
+        }
+      ],
+      "heading": "Các ông: Chánh văn phòng Ủy ban nhân dân tỉnh, Thủ trưởng các sở, ban ngành cấp tỉnh, Chủ tịch Ủy ban nhân dân các huyện, thị xã và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "attachment_1",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "bảng quy định giá các loại đất"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "789/QĐ-UBND",
+    "issue_date": "1995-07-31",
+    "issue_date_text": "Bến Tre, ngày 31 tháng 7 năm 1995",
+    "issue_place": "Bến Tre",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH BẾN TRE",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Hội đồng nhân dân và Ủy ban nhân dân ngày 21 tháng 6 năm 1994;",
+    "Căn cứ Nghị định số 87/CP ngày 17/8/1994 của Chính phủ quy định khung giá các loại đất;",
+    "Theo đề nghị của ban chỉ đạo chính sách nhà ở - đất ở tỉnh."
+  ],
+  "legal_effect": {
+    "effective_from": "1995-08-01",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 421/QĐ-UB ngày 18/6/1993 của Ủy ban nhân dân tỉnh"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "1995-07-31",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "ngày 31 tháng 7 năm 1995"
+      },
+      {
+        "normalized_text": "1995-08-01",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "01/8/1995"
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Bảng quy định giá các loại đất được nhắc đến nhưng không có nội dung trong nguồn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_099",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. UỶ BAN NHÂN DÂN TỈNH",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Trần Văn Ngẩu"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "105138"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH\nCỦA ỦY BAN NHÂN DÂN TỈNH",
+    "subject": "“V/v Ban hành bảng quy định về giá các loại đất ”"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hg_134",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "95232",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH CẦN THƠ",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "document_number": "45/2001/QĐ-UBT",
+    "issue_place": "Cần Thơ",
+    "issue_date": "2001-06-07",
+    "issue_date_text": "Cần Thơ, ngày 07 tháng 6 năm 2001"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "VỀ VIỆC BAN HÀNH QUY ĐỊNH THỰC HIỆN MỘT SỐ CHÍNH SÁCH KHUYẾN KHÍCH VÀ ƯU ĐÃI ĐẦU TƯ PHÁT TRIỂN SẢN XUẤT CÔNG NGHIỆP-TIỂU THỦ CÔNG NGHIỆP TRÊN ĐỊA BÀN TỈNH CẦN THƠ."
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức HĐND và UBND ngày 21 tháng 6 năm 94;",
+    "Căn cứ Luật Khuyến khích đầu tư trong nước (sửa đổi) số 03/1998/QH 10 ngày 20/5/1998 của Quốc hội;",
+    "Căn cứ Nghị định 51/1999/NĐ-CP ngày 8/7/1999 của Chính phủ qui định chi tiết thi hành Luật Khuyến khích đầu tư trong nước (sửa đổi );",
+    "Căn cứ Nghị quyết 03/2000/NQ-HĐND của Hội đồng nhân dân tỉnh Cần Thơ về tình hình kinh tế- xã hội năm 1999 và phương hướng nhiệm vụ, kế hoạch kinh tế - xã hội năm 2000;",
+    "Căn cứ Quyết định số 35/1999/QĐ-UBT ngày 13/4/1999 của UBND tỉnh Cần Thơ về việc ban hành chương trình khuyến khích đầu tư phát triển sản xuất Công nghiệp - Tiểu thủ công nghiệp tỉnh Cần Thơ (gọi tắt là chương trình Khuyến công );",
+    "Theo đề nghị của Giám đốc Sở Công nghiệp tại Công văn số 170/SCN ngày 06/4/2001 và ý kiến của Sở Tư pháp tại Công văn số 349/STP ngày 16/5/2001,"
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Nay, ban hành kèm theo Quyết định này Quy định V/v thực hiện một số chính sách khuyến khích và ưu đãi đầu tư phát triển sản xuất công nghiệp - tiểu thủ công nghiệp trên địa bàn tỉnh Cần Thơ (gọi tắt là chương trình Khuyến công).",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Quyết định này có hiệu lực thi hành sau 15 ngày kể từ ngày ký. Giao Giám đốc Sở Công nghiệp phối hợp với các Sở, Ngành và UBND các huyện, thị, thành tổ chức hướng dẫn, kiểm tra việc thực hiện Quyết định này.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Chánh Văn phòng UBND tỉnh, Giám đốc Sở, Thủ trưởng cơ quan Ban, ngành tỉnh, Chủ tịch UBND thành phố Cần Thơ, thị xã Vị Thanh và các huyện chịu trách nhiệm thi hành Quyết định này./.",
+      "clauses": [],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [
+    {
+      "id": "attachment_1",
+      "title": "Quy định V/v thực hiện một số chính sách khuyến khích và ưu đãi đầu tư phát triển sản xuất công nghiệp - tiểu thủ công nghiệp trên địa bàn tỉnh Cần Thơ (gọi tắt là chương trình Khuyến công)",
+      "source_reference": "Điều 1",
+      "included_in_source": false
+    }
+  ],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN TỈNH CẦN THƠ",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": null,
+    "signer_name": "Huỳnh Phong Tranh"
+  },
+  "legal_effect": {
+    "effective_from": "2001-06-22",
+    "supersedes": [],
+    "review_note": "Kết quả trích xuất chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "Cần Thơ, ngày 07 tháng 6 năm 2001",
+        "normalized_text": "2001-06-07",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601."
+      },
+      {
+        "source_text": "Quyết định này có hiệu lực thi hành sau 15 ngày kể từ ngày ký.",
+        "normalized_text": "2001-06-22",
+        "reason": "Tính ngày hiệu lực bằng cách cộng 15 ngày vào ngày 07 tháng 6 năm 2001, lấy ngày ban hành làm ngày ký."
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Quy định ban hành kèm theo được tham chiếu tại Điều 1 nhưng không có nội dung trong nguồn.",
+      "Ngày hiệu lực được tính từ ngày ban hành với giả định đây cũng là ngày ký.",
+      "Nguồn không có dòng ký (kiểu \"(Đã ký)\"); signature.signed_status = null."
+    ]
+  }
+}

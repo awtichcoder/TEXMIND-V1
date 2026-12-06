@@ -1,0 +1,218 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hg_116",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "146298",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH BẮC KẠN",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "01/2021/QĐ-UBND",
+    "issue_place": "Bắc Kạn",
+    "issue_date": "2021-01-12",
+    "issue_date_text": "Bắc Kạn, ngày 12 tháng 01 năm 2021"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Sửa đổi, bổ sung một số điều của Quy định xác định và quản lý dịch vụ công ích đô thị trên địa bàn tỉnh Bắc Kạn ban hành kèm theo Quyết định số 53/2018/QĐ-UBND ngày 28/12/2018 của UBND tỉnh Bắc Kạn"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015;",
+    "Căn cứ Luật Đấu thầu ngày 26 tháng 10 năm 2013;",
+    "Căn cứ Luật Xây dựng ngày 18 tháng 6 năm 2014;",
+    "Căn cứ Luật sửa đổi, bổ sung một số điều của Luật Xây dựng ngày 17 tháng 6 năm 2020;",
+    "Căn cứ Nghị định số 63/2014/NĐ-CP ngày 2 6 tháng 6 năm 2014 của Chính phủ quy định chi tiết thi hành một số điều của Luật Đấu thầu về lựa chọn nhà thầu;",
+    "Căn cứ Nghị định số 32/2019/NĐ-CP ngày 10 tháng 4 năm 2019 của Chính phủ quy định giao nhiệm vụ, đặt hàng hoặc đấu thầu cung cấp sản phẩm, dịch vụ công sử dụng ngân sách Nhà n ước từ nguồn kinh phí chi thường xuyên;",
+    "Căn cứ Thông tư số 14/2017/TT-BXD ngày 28 tháng 12 năm 2017 của Bộ Xây dựng hướng dẫn xác định và quản lý chi phí dịch vụ công ích đô thị;",
+    "Theo đề nghị của Giám đốc Sở Xây dựng."
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Sửa đổi, bổ sung một số điều của Quy định xác định và quản lý dịch vụ công ích đô thị trên địa bàn tỉnh Bắc Kạn ban hành kèm theo Quyết định số 53/2018/QĐ-UBND ngày 28/12/2018 của UBND tỉnh Bắc Kạn (Quyết định số 53/2018/QĐ-UBND ) như sau.",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Sửa đổi cụm từ \"dịch vụ công ích đô thị\" thành \"sản phẩm, dịch vụ công\"."
+        },
+        {
+          "number": "2",
+          "text": "Sửa đổi khoản 2, Điều 7 quy định ban hành kèm theo Quyết định số 53/2018/QĐ-UBND như sau:",
+          "children": [
+            {
+              "number": "2",
+              "text": "\"Đặt hàng Đối với dịch vụ sự nghiệp công (dịch vụ thu gom vận chuyển và xử lý chất thải rắn sinh hoạt, dịch vụ duy trì cây xanh, dịch vụ duy trì hệ thống chiếu sáng...): Thực hiện theo quy định tại mục 2, chương II, Nghị định số 32/2019/NĐ-CP . Đối với sản xuất, cung ứng sản phẩm, dịch vụ công ích (dịch vụ duy trì hệ thống thoát nước...): Thực hiện theo quy định tại mục 1, chương III, Nghị định số 32/2019/NĐ-CP \"."
+            }
+          ]
+        },
+        {
+          "number": "3",
+          "text": "Sửa đổi Điều 8, quy định ban hành kèm theo Quyết định số 53/2018/QĐ-UBND như sau:",
+          "children": [
+            {
+              "number": "1",
+              "text": "\"Đơn vị được giao nhiệm vụ tổ chức thực hiện sản phẩm, dịch vụ công tổ chức ký hợp đồng với đơn vị cung ứng các sản phẩm, dịch vụ công đã được lựa chọn tại Điều 7 quy định này."
+            },
+            {
+              "number": "2",
+              "text": "Căn cứ Hợp đồng cung ứng sản phẩm, dịch vụ công đã được ký kết, các tổ chức, cá nhân có trách nhiệm thực hiện các sản phẩm, dịch vụ công đảm bảo đúng quy trình và yêu cầu theo quy định."
+            },
+            {
+              "number": "3",
+              "text": "Khi kết thúc các nhiệm vụ theo hợp đồng, đơn vị được giao nhiệm vụ tổ chức thực hiện sản phẩm, dịch vụ công có trách nhiệm tổ chức nghiệm thu các sản phẩm, dịch vụ công đã thực hiện và thanh lý hợp đồng với các tổ chức, cá nhân theo quy định\"."
+            }
+          ]
+        },
+        {
+          "number": "4",
+          "text": "Sửa đổi khoản 4, Điều 12 quy định ban hành kèm theo Quyết định số 53/2018/QĐ-UBND như sau:",
+          "children": [
+            {
+              "number": "4",
+              "text": "\"Giao nhiệm vụ cho Sở Xây dựng thực hiện thẩm định dự toán chi phí sản phẩm, dịch vụ công; dự toán các chi phí giám sát, chi phí quản lý sản phẩm, dịch vụ công trên địa bàn tỉnh.\"."
+            }
+          ]
+        },
+        {
+          "number": "5",
+          "text": "Sửa đổi tiêu đề Điều 11, quy định ban hành kèm theo Quyết định số 53/2018/QĐ-UBND như sau:",
+          "children": [
+            {
+              "number": null,
+              "text": "\"Điều 11 . Xây dựng dự toán các chi phí giám sát, chi phí quản lý sản phẩm, dịch vụ công; ủy quyền phê duyệt dự toán chi phí sản phẩm, dịch vụ công, dự toán các chi phí giám sát, chi phí quản lý sản phẩm, dịch vụ công\"."
+            }
+          ]
+        },
+        {
+          "number": "6",
+          "text": "Bổ sung khoản 4, Điều 11, quy định ban hành kèm theo Quyết định số 53/2018/QĐ-UBND như sau:",
+          "children": [
+            {
+              "number": "4",
+              "text": "\"UBND tỉnh ủy quyền cho UBND các huyện, thành phố; Ban quản lý các Khu công nghiệp tỉnh phê duyệt dự toán chi phí sản phẩm, dịch vụ công, dự toán các chi phí giám sát, chi phí quản lý sản phẩm, dịch vụ công. Thời gian ủy quyền là từ khi quyết định này có hiệu lực đến khi Bộ Xây dựng có hướng dẫn khác về việc ủy quyền phê duyệt các dự toán trên.\""
+            }
+          ]
+        },
+        {
+          "number": "7",
+          "text": "Sửa đổi Điều 15 quy định ban hành kèm theo Quyết định số 53/2018/QĐ-UBND như sau:",
+          "children": [
+            {
+              "number": null,
+              "text": "\"Điều 15. UBND các huyện, thành phố; Ban quản lý các Khu công nghiệp tỉnh."
+            },
+            {
+              "number": "1",
+              "text": "Lập, phê duyệt kế hoạch thực hiện sản phẩm, dịch vụ công thuộc phạm vi quản lý."
+            },
+            {
+              "number": "2",
+              "text": "Trình cấp có thẩm quyền giao dự toán thực hiện các sản phẩm, dịch vụ công có sử dụng nguồn ngân sách tỉnh trên địa bàn tỉnh theo quy định."
+            },
+            {
+              "number": "3",
+              "text": "Tổ chức lập dự toán và lựa chọn phương thức thực hiện sản phẩm, dịch vụ công trình cơ quan quản lý nhà nước thẩm định."
+            },
+            {
+              "number": "4",
+              "text": "Phê duyệt quyết toán thực hiện sản phẩm, dịch vụ công theo quy định."
+            },
+            {
+              "number": "5",
+              "text": "Tổ chức lựa chọn và ký hợp đồng thực hiện sản phẩm, dịch vụ công với đơn vị cung ứng sản phẩm, dịch vụ công theo quy định."
+            },
+            {
+              "number": "6",
+              "text": "Quản lý, giám sát, kiểm tra và xử lý vi phạm trong quá trình thực hiện sản phẩm, dịch vụ công trên địa bàn được giao quản lý."
+            },
+            {
+              "number": "7",
+              "text": "UBND các huyện, thành phố tổ chức tuyên truyền giáo dục nâng cao nhận thức của người dân về chấp hành và thực hiện Luật Bảo vệ môi trường, các quy định của địa phương về vệ sinh môi trường đô thị.\""
+            }
+          ]
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày 22 tháng 01 năm 2021.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Chánh Văn phòng Ủy ban nhân dân tỉnh; Thủ trưởng các sở, ban, ngành; Chủ tịch Uỷ ban nhân dân các huyện, thành phố và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành quyết định này./.",
+      "clauses": [],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Nguyễn Long Hải"
+  },
+  "legal_effect": {
+    "effective_from": "2021-01-22",
+    "supersedes": [],
+    "review_note": "Kết quả trích xuất chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 12 tháng 01 năm 2021",
+        "normalized_text": "2021-01-12",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601."
+      },
+      {
+        "source_text": "ngày 22 tháng 01 năm 2021",
+        "normalized_text": "2021-01-22",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "ngày 2 6 tháng 6 năm 2014",
+        "note": "Có khoảng trắng bất thường trong số ngày; giữ nguyên nguồn."
+      },
+      {
+        "source_text": "Nhà n ước",
+        "note": "Có khoảng trắng bất thường trong từ; giữ nguyên nguồn."
+      },
+      {
+        "source_text": "\"2. Đặt hàng Đối với dịch vụ sự nghiệp công",
+        "note": "Thiếu dấu ngăn cách rõ ràng giữa tên khoản và nội dung tiếp theo; giữ nguyên câu chữ nguồn."
+      },
+      {
+        "source_text": "\"Điều 11 .",
+        "note": "Có khoảng trắng trước dấu chấm sau số điều; giữ nguyên nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Cụm 'ngày 2 6 tháng 6 năm 2014' có khoảng trắng bất thường trong số ngày; đã giữ nguyên.",
+      "Cụm 'Nhà n ước' có khoảng trắng bất thường trong từ; đã giữ nguyên.",
+      "Cụm 'Đặt hàng Đối với dịch vụ sự nghiệp công' thiếu dấu ngăn cách rõ ràng; đã giữ nguyên.",
+      "Cụm 'Điều 11 .' có khoảng trắng trước dấu chấm; đã giữ nguyên."
+    ]
+  }
+}

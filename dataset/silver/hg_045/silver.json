@@ -1,0 +1,117 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Ban hành kèm theo Quyết định này Biểu mức thu phí, lệ phí hàng hải.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Cơ quan được giao nhiệm vụ tổ chức thu phí, lệ phí hàng hải có trách nhiệm tổ chức thu phí, lệ phí hàng hải và được trích theo tỷ lệ phần trăm (%) trên tổng số tiền phí, lệ phí thu được trước khi nộp vào ngân sách nhà nước theo quy định của Bộ Tài chính.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Các mức thu phí hàng hải quy định tại Quyết định này do các doanh nghiệp cảng biển và doanh nghiệp quản lý luồng hàng hải chuyên dùng thu đã bao gồm thuế Giá trị gia tăng.",
+      "number": 3,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành từ ngày 01/01/2005; các quy định về phí, lệ phí hàng hải tại Quyết định số 61/2003/QĐ-BTC ngày 25/4/2003; Quyết định số 62/2003/QĐ-BTC ngày 25/4/2003 và các quy định khác trái với quy định tại Quyết định này đều bãi bỏ.",
+      "number": 4,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Tổ chức, cá nhân thuộc đối tượng phải nộp phí, lệ phí hàng hải; Cơ quan, tổ chức thu phí, lệ phí hàng hải và các đơn vị có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 5,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "attachment_1",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "Biểu mức thu phí, lệ phí hàng hải"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "88/2004/QĐ-BTC",
+    "issue_date": "2004-11-19",
+    "issue_date_text": "Hà Nội, ngày 19 tháng 11 năm 2004",
+    "issue_place": "Hà Nội",
+    "issuer": "BỘ TÀI CHÍNH",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Bộ Luật Hàng hải Việt Nam;",
+    "Căn cứ Pháp lệnh phí và lệ phí số 38/2001/PL-UBTVQH10 ngày 28/8/2001;",
+    "Căn cứ Nghị định số 77/2003/NĐ-CP ngày 01/7/2003 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài chính;",
+    "Căn cứ Nghị định số 57/2002/NĐ-CP ngày 03/6/2002 của Chính phủ quy định chi tiết thi hành Pháp lệnh phí và lệ phí;",
+    "Theo đề nghị của Bộ Giao thông Vận tải tại Công văn số 5411/GTVT-VT ngày 6/10/2004,"
+  ],
+  "legal_effect": {
+    "effective_from": "2005-01-01",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 61/2003/QĐ-BTC ngày 25/4/2003",
+      "Quyết định số 62/2003/QĐ-BTC ngày 25/4/2003"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2004-11-19",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "Hà Nội, ngày 19 tháng 11 năm 2004"
+      },
+      {
+        "normalized_text": "2005-01-01",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "01/01/2005"
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Biểu mức thu phí, lệ phí hàng hải được nhắc tại Điều 1 nhưng không có nội dung trong nguồn.",
+      "Điều 4 chỉ bãi bỏ các quy định về phí, lệ phí hàng hải tại hai quyết định được liệt kê trong supersedes."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_045",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "BỘ TÀI CHÍNH",
+    "delegation": "KT. BỘ TRƯỞNG",
+    "position": "THỨ TRƯỞNG",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Trần Văn Tá"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "18704"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH CỦA BỘ TRƯỞNG BỘ TÀI CHÍNH",
+    "subject": "Về việc ban hành mức thu phí, lệ phí hàng hải"
+  }
+}

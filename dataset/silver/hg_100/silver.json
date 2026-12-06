@@ -1,0 +1,111 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Bãi bỏ Quyết định số 10/2012/QĐ-UBND ngày 12/6/2012 của Ủy ban nhân dân tỉnh Hà Nam về việc mức thu, chế độ thu, nộp, quản lý và sử dụng lệ phí cấp giấy phép kinh doanh vận tải bằng xe ô tô.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày 01/02/2017. Chánh Văn phòng Ủy ban nhân dân tỉnh, Thủ trưởng các Sở, ban ngành, Chủ tịch Ủy ban nhân dân các huyện, thành phố, các cơ quan, đơn vị, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 2,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "04/2017/QĐ-UBND",
+    "issue_date": "2017-01-18",
+    "issue_date_text": "Hà Nam, ngày 18 tháng 01 năm 2017",
+    "issue_place": "Hà Nam",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH HÀ NAM",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015;",
+    "Căn cứ Luật phí và lệ phí ngày 25/11/2015;",
+    "Căn cứ Nghị định số 120/2016/NĐ-CP ngày 23/8/2016 của Chính phủ Quy định chi tiết và hướng dẫn thi hành một số điều của Luật phí và lệ phí;",
+    "Căn cứ vào văn bản số 03/TTHĐND ngày 12/01/2017 của Thường trực Hội đồng nhân dân tỉnh Hà Nam về việc tạm dừng thu lệ phí cấp giấy phép kinh doanh vận tải bằng xe ô tô từ ngày 01/01/2017.",
+    "Theo đề nghị của Giám đốc Sở Tài chính,"
+  ],
+  "legal_effect": {
+    "effective_from": "2017-02-01",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 10/2012/QĐ-UBND ngày 12/6/2012 của Ủy ban nhân dân tỉnh Hà Nam"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2017-01-18",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "ngày 18 tháng 01 năm 2017"
+      },
+      {
+        "normalized_text": "2017-02-01",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "01/02/2017"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Nơi nhận dẫn chiếu Điều 3 nhưng văn bản nguồn chỉ có Điều 1 và Điều 2.",
+        "source_text": "- Như Điều 3;"
+      },
+      {
+        "note": "Dòng xuất hiện sau nơi nhận có số 03/2017, khác số văn bản 04/2017/QĐ-UBND; giữ nguyên tại đây vì chưa xác định được vai trò của dòng này.",
+        "source_text": "QD 03/2017"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nơi nhận ghi 'Như Điều 3;' nhưng nguồn không có Điều 3.",
+      "Dòng 'QD 03/2017' khác số văn bản 04/2017/QĐ-UBND."
+    ]
+  },
+  "recipients": [
+    "- Như Điều 3;",
+    "- Văn phòng Chính phủ (để b/cáo);",
+    "- Cục Kiểm tra văn bản QPPL - Bộ Tư pháp;",
+    "- TT Tỉnh ủy, TT HĐND tỉnh; (để b/cáo);",
+    "- Văn phòng Đoàn ĐBQH tỉnh;",
+    "- Chủ tịch, các PCT UBND tỉnh;",
+    "- VPUB: LĐVP, các CV liên quan;",
+    "- Phòng Công báo - Tin học;",
+    "- Website Hà Nam;",
+    "- Lưu: VT, KT."
+  ],
+  "sample_id": "hg_100",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN TỈNH",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Nguyễn Xuân Đông"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "118072"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "V/V BÃI BỎ QUYẾT ĐỊNH SỐ 10/2012/QĐ-UBND NGÀY 12/6/2012 CỦA ỦY BAN NHÂN DÂN TỈNH HÀ NAM"
+  }
+}

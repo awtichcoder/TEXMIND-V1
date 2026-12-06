@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_440",
+  "source_id": "150696",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 785,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND Tỉnh Sơn La"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 19/2021/QĐ-UBND Bãi bỏ các Quyết định của UBND tỉnh Sơn La",
+    "document_number": "19/2021/QĐ-UBND",
+    "issuing_date": "07/09/2021",
+    "issuer": "UBND Tỉnh Sơn La"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_440.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2205
+}

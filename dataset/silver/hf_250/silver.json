@@ -1,0 +1,103 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Ban hành kèm theo Quyết định này Quy định về trình tự, thủ tục niêm phong và mở niêm phong giếng dự phòng trên địa bàn tỉnh Đồng Nai.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực sau 10 ngày kể từ ngày ký ban hành.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng UBND tỉnh, Giám đốc các sở, Thủ trưởng các ban, ngành, Chủ tịch UBND các huyện, thị xã Long Khánh, thành phố Biên Hòa và các tổ chức, cá nhân có liên quan có trách nhiệm phối hợp thực hiện Quyết định này./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "attachment_1",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "Quy định về trình tự, thủ tục niêm phong và mở niêm phong giếng dự phòng trên địa bàn tỉnh Đồng Nai"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "69/2011/QĐ-UBND",
+    "issue_date": "2011-12-06",
+    "issue_date_text": "Đồng Nai, ngày 06 tháng 12 năm 2011",
+    "issue_place": "Đồng Nai",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH ĐỒNG NAI",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức HĐND và UBND ngày 26/11/2003;",
+    "Căn cứ Luật Tài nguyên nước ngày 20/5/1998;",
+    "Căn cứ Nghị định số 149/2004/NĐ-CP ngày 27/7/2004 của Chính phủ quy định việc cấp phép thăm dò, khai thác, sử dụng tài nguyên nước, xả nước thải vào nguồn nước;",
+    "Căn cứ Thông tư số 02/2005/TT-BTNMT ngày 24/6/2005 của Bộ Tài nguyên và Môi trường hướng dẫn thực hiện Nghị định số 149/2004/NĐ-CP ;",
+    "Căn cứ Quyết định số 15/2008/QĐ-BTNMT ngày 31/12/2008 của Bộ trưởng Bộ Tài nguyên và Môi trường ban hành Quy định bảo vệ tài nguyên nước dưới đất;",
+    "Căn cứ Quyết định số 07/2010/QĐ-UBND ngày 24/02/2010 của UBND tỉnh Đồng Nai ban hành Quy định về quản lý tài nguyên nước trên địa bàn tỉnh Đồng Nai;",
+    "Theo đề nghị của Giám đốc Sở Tài nguyên và Môi trường tại Tờ trình số 622/TTr-STNMT ngày 23 tháng 9 năm 2011,"
+  ],
+  "legal_effect": {
+    "effective_from": "2011-12-16",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2011-12-06",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "Đồng Nai, ngày 06 tháng 12 năm 2011"
+      },
+      {
+        "normalized_text": "2011-12-16",
+        "reason": "Tính ngày có hiệu lực sau 10 ngày kể từ ngày ký ban hành 06/12/2011 theo Điều 2.",
+        "source_text": "Quyết định này có hiệu lực sau 10 ngày kể từ ngày ký ban hành."
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Quy định ban hành kèm theo được tham chiếu tại Điều 1 nhưng không có nội dung trong nguồn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hf_250",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Đinh Quốc Thái"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "85510"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Ban hành Quy định về trình tự, thủ tục niêm phong và mở niêm phong giếng dự phòng trên địa bàn tỉnh Đồng Nai"
+  }
+}

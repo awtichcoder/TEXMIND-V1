@@ -1,0 +1,114 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": "1",
+          "text": "Quyết định số 17/2015/QĐ-UBND ngày 01 tháng 6 năm 2015 của UBND tỉnh về việc quy định xử lý cán bộ, công chức, viên chức vi phạm trong giải quyết khiếu nại, tố cáo, kiến nghị, phản ánh và tiếp công dân."
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "Quyết định số 29/2016/QĐ-UBND ngày 31 tháng 10 năm 2016 của UBND tỉnh quy định về việc xử lý cán bộ, công chức, viên chức, người làm việc theo chế độ hợp đồng và cán bộ, chiến sĩ lực lượng vũ trang vi phạm pháp luật về trật tự an toàn giao thông đường bộ."
+        },
+        {
+          "children": [],
+          "number": "3",
+          "text": "Quyết định số 37/2020/QĐ-UBND ngày 18 tháng 8 năm 2020 của UBND tỉnh về việc ban hành Quy định về đánh giá, xếp loại mức độ hoàn thành nhiệm vụ của các sở, ban, ngành; UBND các huyện, thành phố; các đơn vị sự nghiệp công lập trực thuộc tỉnh và các hội có tính chất đặc thù trên địa bàn tỉnh Sơn La."
+        }
+      ],
+      "heading": "Bãi bỏ toàn bộ các Quyết định sau:",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Quyết định này có hiệu lực thi hành kể từ ngày 20 tháng 9 năm 2021./."
+        }
+      ],
+      "heading": "Điều khoản thi hành",
+      "number": 2,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "19/2021/QĐ-UBND",
+    "issue_date": "2021-09-07",
+    "issue_date_text": "Sơn La, ngày 07 tháng 9 năm 2021",
+    "issue_place": "Sơn La",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH SƠN LA",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015;",
+    "Căn cứ Luật Sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật sửa đổi năm 2020;",
+    "Căn cứ Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật;",
+    "Căn cứ Nghị định số 154/2020/NĐ-CP ngày 31 tháng 12 năm 2020 của Chính phủ về sửa đổi, bổ sung một số điều của Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật;",
+    "Theo đề nghị của Giám đốc Sở Nội vụ tại Tờ trình số 753/TTr-SNV ngày 01 tháng 9 năm 2021."
+  ],
+  "legal_effect": {
+    "effective_from": "2021-09-20",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 17/2015/QĐ-UBND",
+      "Quyết định số 29/2016/QĐ-UBND",
+      "Quyết định số 37/2020/QĐ-UBND"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2021-09-07",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "ngày 07 tháng 9 năm 2021"
+      },
+      {
+        "normalized_text": "2021-09-20",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "ngày 20 tháng 9 năm 2021"
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": []
+  },
+  "recipients": [],
+  "sample_id": "hg_440",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Hoàng Quốc Khánh"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "150696"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Bãi bỏ các Quyết định của UBND tỉnh Sơn La"
+  }
+}

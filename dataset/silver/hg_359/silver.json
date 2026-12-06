@@ -1,0 +1,96 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Lý do: Không còn phù hợp với Điều 4 của Luật Ban hành văn bản quy phạm pháp luật ngày 22/6/2015."
+        }
+      ],
+      "heading": "Bãi bỏ Chỉ thị số 01/2014/CT-UBND ngày 19/5/2014 của Ủy ban nhân dân tỉnh về việc tăng cường công tác quản lý trật tự xây dựng trên địa bàn tỉnh Bình Thuận.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực kể từ ngày ký ban hành.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng Ủy ban nhân dân tỉnh, thủ trưởng các sở, ban, ngành thuộc tỉnh, Chủ tịch Ủy ban nhân dân các huyện, thị xã, thành phố, Chủ tịch Ủy ban nhân dân các xã, phường, thị trấn và các cơ quan, tổ chức có liên quan căn cứ Quyết định thi hành./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "1706/QĐ-UBND",
+    "issue_date": "2017-06-23",
+    "issue_date_text": "Bình Thuận, ngày 23 tháng 6 năm 2017",
+    "issue_place": "Bình Thuận",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH BÌNH THUẬN",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19/6/2015;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22/6/2015;",
+    "Căn cứ Nghị định số 34/2016/NĐ-CP ngày 14/5/2016 của Chính phủ Quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật;",
+    "Xét đề nghị của Sở Xây dựng tại Công văn số 1834/SXD-VP ngày 12/6/2017,"
+  ],
+  "legal_effect": {
+    "effective_from": "2017-06-23",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Chỉ thị số 01/2014/CT-UBND ngày 19/5/2014"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2017-06-23",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601; ngày có hiệu lực là ngày ký ban hành theo Điều 2.",
+        "source_text": "Bình Thuận, ngày 23 tháng 6 năm 2017"
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn không có dòng ký (kiểu \"(Đã ký)\"); signature.signed_status = null."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_359",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": null,
+    "signer_name": "Nguyễn Ngọc Hai"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "179060"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "VỀ VIỆC BÃI BỎ CHỈ THỊ SỐ 01/2014/CT-UBND NGÀY 19/5/2014 CỦA ỦY BAN NHÂN DÂN TỈNH BÌNH THUẬN"
+  }
+}

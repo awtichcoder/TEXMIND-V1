@@ -1,0 +1,114 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Tên giao dịch quốc tế của Công ty: VINABOMI. Công ty Bột mỳ Bình An là đơn vị thành viên hạch toán phụ thuộc của Tổng công ty Lương thực Miền Nam, được mở tài khoản tại ngân hàng theo quy định của Nhà nước và được dùng con dấu riêng để giao dịch; Trụ sở chính của Công ty đặt tại 2623 Phạm Thế Hiển, Quận 8, Thành phố Hồ Chí Minh."
+        }
+      ],
+      "heading": "Thành lập Công ty Bột mỳ Bình An trên cơ sở tổ chức lại Phân xưởng Xay xát bột mỳ Vinabomi;",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Chức năng, nhiệm vụ, quyề hạn, tổ chức, biên chế và ngành nghề kinh doanh của Công ty, doTổng công tyLương thực Miền Nam quy định trên nguyên tắc tổ chức gọn, nhẹ, có hiệu lực và trong phạm vi ngành nghề Tổng công ty được phép kinh doanh. Tổng công ty Lương thực Miền Nam có trách nhiệm đăng ký kinh doanh cho Công ty Bột mỳ Bình An theo đúng quy định của pháp luật."
+        }
+      ],
+      "heading": "Công ty Bột mỳ Bình An có Giám đốc và các Phó giám đốc giúp việc, do Hội đồng quản trị và Tổng giám đốc Tổng công ty Lương thực Miền Nam quyết định bổ nhiệm;",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Chánh Văn phòng Bộ, Vụ trưởng Vụ Tổ chức cán bộ, Thủ trưởng các đơn vị có liên quan thuộc Bộ, Hội đồng quản trị Tổng công ty Lương thực Miền Nam và Giám đốc Công ty Bột mỳ Bình An chịu trách nhiệm thi hành Quyết định này./."
+        }
+      ],
+      "heading": "Quyết định này có hiệu lực kể từ ngày ký.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH",
+  "header": {
+    "document_number": "46/2000/QĐ-BNNPTNT/TCCB",
+    "issue_date": "2000-04-21",
+    "issue_date_text": "Hà Nội, ngày 21 tháng 4 năm 2000",
+    "issue_place": "Hà Nội",
+    "issuer": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Nghị định số 73/CP ngày 01-11-1995 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy của Bộ Nông nghiệp và Phát triển nông thôn;",
+    "Căn cứ Công văn số 103/CP-ĐMDN ngày 15/12/1999 của Chính phủ uỷ quyền Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quyết định thành lập Công ty Bột mỳ Bình An;",
+    "Xét đề nghị của Hội đồng quản trị Tổng công ty Lương thực Miền Nam và Vụ trưởng Vụ Tổ chức cán bộ,"
+  ],
+  "legal_effect": {
+    "effective_from": "2000-04-21",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2000-04-21",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601; ngày có hiệu lực được xác định theo Điều 3.",
+        "source_text": "Hà Nội, ngày 21 tháng 4 năm 2000"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Nghi thiếu chữ trong từ 'quyề'; giữ nguyên nguồn.",
+        "source_text": "quyề hạn"
+      },
+      {
+        "note": "Nghi thiếu khoảng trắng; giữ nguyên nguồn.",
+        "source_text": "doTổng công tyLương thực Miền Nam"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Điều 2 có lỗi nghi ngờ 'quyề hạn' và 'doTổng công tyLương thực Miền Nam'; đã giữ nguyên văn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_515",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "delegation": "KT. BỘ TRƯỞNG",
+    "position": "THỨ TRƯỞNG",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Nguyễn Thiện Luân"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "6232"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc thành lập Công ty Bột mỳ Bình An."
+  }
+}

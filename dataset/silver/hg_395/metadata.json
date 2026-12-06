@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_395",
+  "source_id": "151072",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 617,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND Tỉnh Lai Châu"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 43/2021/QĐ-UBND Bãi bỏ Quyết định số 02/2012/QĐ-UBND ngày 13/01/2012 của UBND tỉnh Lai Châu về việc quy định thực hiện một số chế độ, chính sách đối với lực lượng dân quân trên địa bàn tỉnh Lai Châu",
+    "document_number": "43/2021/QĐ-UBND",
+    "issuing_date": "30/11/2021",
+    "issuer": "UBND Tỉnh Lai Châu"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_395.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 1970
+}

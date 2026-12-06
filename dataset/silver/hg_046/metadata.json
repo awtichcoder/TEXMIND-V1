@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_046",
+  "source_id": "28557",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 723,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND Tỉnh Lào Cai"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 07/2011/QĐ-UBND Về việc miễn phí xây dựng trên địa bàn tỉnh Lào Cai",
+    "document_number": "07/2011/QĐ-UBND",
+    "issuing_date": "22/02/2011",
+    "issuer": "UBND Tỉnh Lào Cai"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_046.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2393
+}

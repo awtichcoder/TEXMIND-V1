@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hg_332",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "163645",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH QUẢNG NAM",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "31/2023/QĐ-UBND",
+    "issue_place": "Quảng Nam",
+    "issue_date": "2023-12-05",
+    "issue_date_text": "Quảng Nam, ngày 05 tháng 12 năm 2023"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Quy định đ ịnh mức kinh tế - kỹ thuật về sản xuất chương trình phát thanh và chương trình truyền hình trên địa bàn tỉnh Quảng Nam"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật ngày 18 tháng 6 năm 2020;",
+    "Căn cứ Luật Ngân sách Nhà nước ngày 25 tháng 6 năm 2015;",
+    "Căn cứ Luật Báo chí ngày 05 tháng 4 năm 2016;",
+    "Căn cứ Nghị định số 32/2019/NĐ-CP ngày 10 tháng 4 năm 2019 của Chính phủ về việc quy định giao nhiệm vụ, đặt hàng hoặc đấu thầu cung cấp sản phẩm, dịch vụ công sử dụ ng ngân sách nhà nước từ nguồn kinh phí chi thường xuyên;",
+    "Căn cứ Nghị định số 60/2021/NĐ-CP ngày 21 tháng 6 năm 2021 của Chính phủ về cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập;",
+    "Căn cứ Thông tư số 03/2018/TT-BTTTT ngày 20 tháng 4 năm 2018 của Bộ trưởng Bộ Thông tin và Truyền thông ban hành định mức kinh tế - kỹ thuật về sản xuất chương trình tr uyền hình;",
+    "Căn cứ Thông tư số 09/2020/TT-BTTTT ngày 24 tháng 4 năm 2020 của Bộ trưởng Bộ Thông tin và Truyền thông ban hành định mức kinh tế - kỹ thuật về sản xuất chương trình phát thanh;",
+    "Theo đề nghị của Giám đốc Sở Thông tin và Truyền thông tại Tờ trình số 335/TTr-STTTT ngày 23/11/2023."
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Phạm vi điều chỉnh",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Quyết định này quy định Định mức kinh tế - kỹ thuật về sản xuất chương trình phát thanh và chương trình truyền hình trên địa bàn tỉnh Quảng Nam."
+        },
+        {
+          "number": "2",
+          "text": "Định mức kinh tế - kỹ thuật về sản xuất chương trình phát thanh và chương trình truyền hình trên địa bàn tỉnh Quảng Nam quy định tại Quyết định này quy định các mức hao phí tối đa trực tiếp trong sản xuất chương trình phát thanh và chương trình truyền hình, bao gồm: Hao phí về nhân công (chưa bao gồm hao phí về di chuyển ngoài phạm vi địa bàn tỉnh, thành phố trực thuộc Trung ương mà cơ quan sản xuất chương trình phát thanh và chương trình truyền hình đóng trụ sở); Hao phí về máy móc thiết bị (bao gồm máy móc, thiết bị dùng chung); Hao phí về vật liệu sử dụng trong sản xuất chương trình phát thanh và chương trình truyền hình, đảm bảo chương trình đủ điều kiện phát sóng hoặc đăng tải lên mạng Internet theo quy định của pháp luật về báo chí."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Đối tượng áp dụng",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Các cơ quan, tổ chức sử dụng ngân sách nhà nước để tổ chức sản xuất chương trình phát thanh và chương trình truyền hình."
+        },
+        {
+          "number": "2",
+          "text": "Các cơ quan báo chí được cấp phép hoạt động phát thanh, truyền hình sử dụng ngân sách nhà nước để sản xuất chương trình phát thanh và chương trình truyền hình."
+        },
+        {
+          "number": "3",
+          "text": "Các cơ quan, tổ chức khác có liên quan đến sản xuất chương trình phát thanh và chương trình truyền hình sử dụng ngân sách nhà nước."
+        },
+        {
+          "number": "4",
+          "text": "Các Trung tâm Văn hóa - Thể thao và Truyền thanh - Truyền hình cấp huyện, Đài Truyền thanh cấp xã có hoạt động sản xuất chương trình phát thanh và chương trình truyền hình (theo quy định pháp luật) sử dụng ngân sách nhà nước thì áp dụng định mức theo Quyết định này."
+        },
+        {
+          "number": "5",
+          "text": "Khuyến khích cơ quan, tổ chức không sử dụng ngân sách nhà nước để sản xuất các chương trình phát thanh và chương trình truyền hình áp dụng Định mức kinh tế - kỹ thuật ban hành kèm theo Quyết định này."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Định mức kinh tế - kỹ thuật về sản xuất Chương trình phát thanh và chương trình truyền hình",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Định mức Kinh tế - Kỹ thuật về sản xuất chương trình truyền hình trên địa bàn tỉnh Quảng Nam áp dụng bằng 80% định mức kinh tế - kỹ thuật về sản xuất chương trình truyền hình quy định tại Thông tư số 03/2018/TT-BTTTT ngày 20/4/2018 của Bộ trưởng Bộ trưởng Bộ Thông tin và Truyền thông."
+        },
+        {
+          "number": "2",
+          "text": "Định mức Kinh tế - Kỹ thuật về sản xuất chương trình phát thanh trên địa bàn tỉnh Quảng Nam áp dụng bằng 80% định mức kinh tế - kỹ thuật về sản xuất chương trình phát thanh quy định tại Thông tư số 09/2020/TT-BTTTT ngày 24/4/2020 của Bộ trưởng Bộ trưởng Bộ Thông tin và Truyền thông."
+        },
+        {
+          "number": "3",
+          "text": "Đối với các nội dung không được quy định tại Quyết định này thì thực hiện theo Thông tư số 09/2020/TT-BTTTT ngày 24/4/2020 và Thông tư số 03/2018/TT-BTTTT ngày 20/4/2018 của Bộ trưởng Bộ trưởng Bộ Thông tin và Truyền thông."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 4,
+      "heading": "Tổ chức thực hiện",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc các Sở: Thông tin và truyền thông, Tài chính; thủ trưởng các Sở, Ban, ngành; Chủ tịch Ủy ban nhân dân các huyện, thị xã, thành phố; Chủ tịch Ủy ban nhân dân các xã, phường, thị trấn và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này."
+        },
+        {
+          "number": "2",
+          "text": "Quyết định này có hiệu lực thi hành kể từ ngày 15 tháng 12 năm 2023."
+        },
+        {
+          "number": "3",
+          "text": "Trong quá trình triển khai thực hiện Quyết định này, trường hợp có khó khăn, vướng mắc, bất cập, phát sinh, cần phải sửa đổi, bổ sung; các cơ quan, đơn vị, địa phương kịp thời phản ánh bằng văn bản về Sở thông tin và Truyền thông để tổng hợp, báo cáo Ủy ban nhân dân tỉnh xem xét, sửa đổi, bổ dung cho phù hợp./."
+        }
+      ],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [
+    {
+      "id": "attachment_1",
+      "title": "Định mức kinh tế - kỹ thuật",
+      "source_reference": "Điều 2, khoản 5",
+      "included_in_source": false
+    }
+  ],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Lê Trí Thanh"
+  },
+  "legal_effect": {
+    "effective_from": "2023-12-15",
+    "supersedes": [],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 05 tháng 12 năm 2023",
+        "normalized_text": "2023-12-05",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601."
+      },
+      {
+        "source_text": "ngày 15 tháng 12 năm 2023",
+        "normalized_text": "2023-12-15",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "Quy định đ ịnh mức",
+        "note": "Nghi có khoảng trắng tách từ trong tiêu đề; giữ nguyên nguồn."
+      },
+      {
+        "source_text": "sử dụ ng",
+        "note": "Nghi có khoảng trắng tách từ trong căn cứ Nghị định số 32/2019/NĐ-CP; giữ nguyên nguồn."
+      },
+      {
+        "source_text": "tr uyền hình",
+        "note": "Nghi có khoảng trắng tách từ trong căn cứ Thông tư số 03/2018/TT-BTTTT; giữ nguyên nguồn."
+      },
+      {
+        "source_text": "Bộ trưởng Bộ trưởng Bộ Thông tin và Truyền thông",
+        "note": "Nghi lặp cụm từ 'Bộ trưởng' tại cả ba khoản của Điều 3; giữ nguyên nguồn."
+      },
+      {
+        "source_text": "bổ dung",
+        "note": "Nghi lỗi gõ tại Điều 4, khoản 3; giữ nguyên nguồn."
+      },
+      {
+        "source_text": "Định mức kinh tế - kỹ thuật ban hành kèm theo Quyết định này.",
+        "note": "Điều 2, khoản 5 nhắc tới định mức ban hành kèm theo, nhưng nguồn không cung cấp phần nội dung kèm theo riêng."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Giữ nguyên khoảng trắng nghi lỗi OCR trong các cụm 'đ ịnh', 'sử dụ ng' và 'tr uyền hình'.",
+      "Giữ nguyên cụm 'Bộ trưởng Bộ trưởng Bộ Thông tin và Truyền thông' tại Điều 3, khoản 1, khoản 2 và khoản 3.",
+      "Giữ nguyên cụm 'bổ dung' tại Điều 4, khoản 3.",
+      "Điều 2, khoản 5 nhắc tới định mức ban hành kèm theo nhưng nguồn không cung cấp phần nội dung kèm theo riêng; attachment được ghi included_in_source=false."
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_027",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "155743",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH CÀ MAU",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "2135/QĐ-UBND",
+    "issue_place": "Cà Mau",
+    "issue_date": "2022-08-19",
+    "issue_date_text": "Cà Mau, ngày 19 tháng 8 năm 2022"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Công bố Danh mục văn bản quy phạm pháp luật do Ủy ban nhân dân tỉnh Cà Mau ban hành quy định chi tiết hết hiệu lực toàn bộ"
+  },
+  "legal_bases": [
+    "Căn cứ Luật T ổ chức chính quyền địa phương ngày 19/6/2015 ;",
+    "Căn cứ Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22/11/2019;",
+    "Căn cứ Luật B an hành văn bản quy phạm pháp luật ngày 22/6/2015;",
+    "Căn cứ Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật ngày 18/6/2020;",
+    "Căn cứ Điều 38 Nghị định số 34/2016/NĐ-CP ngày 14/5/2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật;",
+    "Theo đề nghị của Giám đốc Sở Xây dựng tại Tờ trình số 2189/TTr-SXD ngày 20/7/2022, tổng hợp ý kiến Thành viên Ủy ban nhân dân tỉnh tại Công văn số 2795/VP-XD ngày 16/8/2022 của Văn phòng Ủy ban nhân dân tỉnh."
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Công bố Danh mục văn bản quy phạm pháp luật do Ủy ban nhân dân tỉnh Cà Mau ban hành quy định chi tiết hết hiệu lực toàn bộ ( kèm theo Danh mục ).",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc Sở Xây dựng; Thủ trưởng các sở, ban, ngành tỉnh; Chủ tịch Ủy ban nhân dân cấp huyện, cấp xã và các tổ chức, cá nhân có liên quan căn cứ Quyết định thi hành.",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Quyết định này có hiệu lực thi hành kể từ ngày ký./."
+        }
+      ],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [
+    {
+      "id": "att_1",
+      "title": "Danh mục văn bản quy phạm pháp luật do Ủy ban nhân dân tỉnh Cà Mau ban hành quy định chi tiết hết hiệu lực toàn bộ",
+      "source_reference": "Điều 1",
+      "included_in_source": false
+    }
+  ],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Lâm Văn Bi"
+  },
+  "legal_effect": {
+    "effective_from": "2022-08-19",
+    "supersedes": [],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 19 tháng 8 năm 2022",
+        "normalized_text": "2022-08-19",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "Luật T ổ chức chính quyền địa phương ngày 19/6/2015 ;",
+        "note": "Có khoảng trắng thừa trong chữ 'T ổ chức' và trước dấu chấm phẩy; giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "Luật B an hành văn bản quy phạm pháp luật",
+        "note": "Có khoảng trắng thừa trong chữ 'B an hành'; giữ nguyên theo nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn có khoảng trắng thừa trong chữ ('T ổ chức', 'B an hành'); đã giữ nguyên.",
+      "Danh mục kèm theo không có nội dung trong nguồn.",
+      "Câu hiệu lực nằm sau câu trách nhiệm thi hành trong Điều 2 và không có số."
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "sample_id": "hg_116",
+  "source_id": "146298",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "rejected_quality",
+  "source_tokens": 1753,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND tỉnh Bắc Kạn"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 01/2021/QĐ-UBND Sửa đổi, bổ sung một số điều của Quy định xác định và quản lý dịch vụ công ích đô thị trên địa bàn tỉnh Bắc Kạn ban hành kèm theo Quyết định số 53/2018/QĐ-UBND ngày 28/12/2018 của UBND tỉnh Bắc Kạn",
+    "document_number": "01/2021/QĐ-UBND",
+    "issuing_date": "12/01/2021",
+    "issuer": "UBND tỉnh Bắc Kạn"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_116.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 4443,
+  "rejected_reason": "không nguyên văn: Điều 1, khoản 2, khoản 2 [2] = \"\"Đặt hàng Đối với dịch vụ sự nghiệp công (dịch vụ thu gom vận chuyển v\" | không nguyên văn: Điều 1, khoản 3, khoản 1 [1] = \"\"Đơn vị được giao nhiệm vụ tổ chức thực hiện sản phẩm, dịch vụ công tổ\" | không nguyên văn: Điều 1, khoản 4, khoản 4 [4] = \"\"Giao nhiệm vụ cho Sở Xây dựng thực hiện thẩm định dự toán chi phí sản\" | không nguyên văn: Điều 1, khoản 6, khoản 4 [4] = \"\"UBND tỉnh ủy quyền cho UBND các huyện, thành phố; Ban quản lý các Khu\" | sót dòng nguồn: \"\"2. Đặt hàng Đối với dịch vụ sự nghiệp công (dịch vụ thu gom vận chuyể\" | sót dòng nguồn: \"\"1. Đơn vị được giao nhiệm vụ tổ chức thực hiện sản phẩm, dịch vụ công\" | sót dòng nguồn: \"\"4. Giao nhiệm vụ cho Sở Xây dựng thực hiện thẩm định dự toán chi phí \" | sót dòng nguồn: \"\"4. UBND tỉnh ủy quyền cho UBND các huyện, thành phố; Ban quản lý các \""
+}

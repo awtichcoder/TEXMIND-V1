@@ -1,0 +1,285 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "number": null,
+                  "text": "Vị trí Trung tâm thành phố Vinh và thị xã Cửa Lò 700.000 đ"
+                },
+                {
+                  "children": [],
+                  "number": null,
+                  "text": "Các đô thị khác và vị trí còn lại của thành phố Vinh và thị xã Cửa Lò 600.000đ."
+                },
+                {
+                  "children": [],
+                  "number": null,
+                  "text": "Ở những nơi có quy hoạch chi tiết được duyệt 500.000đ."
+                }
+              ],
+              "number": "a",
+              "text": "Khu đất quy hoạch có diện tích nhỏ hơn 1ha:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "number": null,
+                  "text": "Vị trí Trung tâm Tp. Vinh và Thị xã Cửa Lò 800.000đ."
+                },
+                {
+                  "children": [],
+                  "number": null,
+                  "text": "Các đô thị khác và vị trí còn lại của thành phố Vinh và Thị xã Cửa Lò 720.000đ."
+                },
+                {
+                  "children": [],
+                  "number": null,
+                  "text": "Ở những nơi có quy hoạch chi tiết được duyệt: 600.000đ"
+                }
+              ],
+              "number": "b",
+              "text": "Khu đất quy hoạch có diện tích từ 1ha đến dưới 2ha:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "number": null,
+                  "text": "Vị trí Trung tâm Tp. Vinh và Thị xã Cửa Lò 980.000đ."
+                },
+                {
+                  "children": [],
+                  "number": null,
+                  "text": "Các đô thị khác và vị trí còn lại của thành phố Vinh và Thị xã Cửa Lò 840.000đ."
+                },
+                {
+                  "children": [],
+                  "number": null,
+                  "text": "Ở những nơi có quy hoạch chi tiết được duyệt: 700.000đ"
+                }
+              ],
+              "number": "c",
+              "text": "Khu đất quy hoạch có diện tích 2ha trở lên:"
+            }
+          ],
+          "number": "1",
+          "text": "Mức thu lệ phí cấp chứng chỉ quy hoạch tại các đô thị:"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "number": null,
+                  "text": "Nhà ở cấp 4, nhà 1 tầng và trên 1 tầng 20.000đ."
+                },
+                {
+                  "children": [],
+                  "number": null,
+                  "text": "Nhà ở 2 tầng, đến trên 3 tầng 50.000đ."
+                },
+                {
+                  "children": [],
+                  "number": null,
+                  "text": "Nhà ở trên 6 tầng 350.000đ."
+                }
+              ],
+              "number": "a",
+              "text": "Công trình nhà ở thuộc sở hữu tư nhân:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "number": null,
+                  "text": "Có mức vốn nhỏ hơn 500 triệu đồng 200.000đ."
+                },
+                {
+                  "children": [],
+                  "number": null,
+                  "text": "Có mức vốn từ 500 triệu đến dưới 1 tỷ đồng 250.000đ."
+                },
+                {
+                  "children": [],
+                  "number": null,
+                  "text": "Có mức vốn từ 1 tỷ đến 2 tỷ đồng 300.000đ."
+                },
+                {
+                  "children": [],
+                  "number": null,
+                  "text": "Có mức vốn từ 2 tỷ đến dưới 5 tỷ đồng 500.000đ."
+                },
+                {
+                  "children": [],
+                  "number": null,
+                  "text": "Có mức vốn trên 5 tỷ đồng 700.000đ."
+                }
+              ],
+              "number": "b",
+              "text": "Công trình nhà ở thuộc sở hữu Nhà nước và các thành phần kinh tế khác:"
+            },
+            {
+              "children": [],
+              "number": null,
+              "text": "Mức lệ phí gia hạn hoặc cấp lại giấy phép thu bằng 30% lệ phí cấp giấy phép ban đầu."
+            }
+          ],
+          "number": "2",
+          "text": "Mức thu lệ phí cấp giấy phép xây dựng:"
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "number": null,
+              "text": "Trong trường hợp có yêu cầu (trường hợp thực hiện có chức năng kiểm tra thì không thu) là: 110.000đ/1 cấu kiện."
+            }
+          ],
+          "number": "3",
+          "text": "Mức thu phí bắn súng bê tông kiểm tra chất lượng công trình:"
+        },
+        {
+          "children": [],
+          "number": "4",
+          "text": "Mức thu phí đăng ký hành nghề xây dựng trên địa bàn tỉnh và các doanh nghiệp có giấy phép hành nghề do cơ quan thẩm quyền ngoài tỉnh cấp: 100.000đ."
+        }
+      ],
+      "heading": null,
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": "1",
+          "text": "Các loại phí, lệ phí quy định tại điều I do cơ quan chức năng được giao nhiệm vụ giải quyết công việc trực tiếp thu và nộp ngân sách 50%."
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "Cơ quan thu phí, lệ phí được sử dụng 50% số thu còn lại để chi phục vụ cho các hoạt động công tác liên quan nội dung giải quyết công việc như phổ biến hướng dẫn hồ sơ, thẩm tra hồ sơ, kiểm tra, xác minh thông số kỹ thuật, tham vấn của các cơ quan chức năng khác liên quan, in ấn tài liệu, quản lý lưu giữ hồ sơ tài liệu liên quan; Đơn vị phải sử dụng đúng mục đích theo chế độ tài chính hiện hành, cuối năm quyết toán nếu chưa chi hết thì phải nộp toàn bộ số còn lại vào ngân sách."
+        },
+        {
+          "children": [],
+          "number": "3",
+          "text": "Cơ quan thu phải thực hiện đúng chế độ kế toán thống kê, chứng từ thu và thanh quyết toán với cơ quan tài chính theo chế độ quy định. Điều III: Hiệu lực thi hành kể từ ngày 01/01/1998. Trong năm 1997 cơ quan được giao nhiệm vụ trực tiếp giải quyết nội dung công việc tại điều I có thu phí, lệ phí đều phải thực hiện trích nộp và sử dụng kinh phí thu được theo đúng quy định trên."
+        }
+      ],
+      "heading": "Quản lý và sử dụng nguồn thu phí.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Trong năm 1997 cơ quan được giao nhiệm vụ trực tiếp giải quyết nội dung công việc tại điều I có thu phí, lệ phí đều phải thực hiện trích nộp và sử dụng kinh phí thu được theo đúng quy định trên."
+        }
+      ],
+      "heading": "Hiệu lực thi hành kể từ ngày 01/01/1998.",
+      "number": 3,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Các ông: Chánh văn phòng UBND tỉnh, Giám đốc các Sở xây dựng, Sở Tài chính - Vật giá, Cục trưởng Cục thuế Nghệ An, Thủ trưởng các cơ quan đơn vị có liên quan chịu trách nhiệm thi hành quyết định này./.",
+      "number": 4,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "576/1998/QĐ-UB",
+    "issue_date": "1998-02-28",
+    "issue_date_text": "Nghệ An, ngày 28 tháng 02 năm 1998",
+    "issue_place": "Nghệ An",
+    "issuer": "UỶ BAN NHÂN DÂN TỈNH NGHỆ AN",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật tổ chức HĐND và UBND các cấp (sửa đổi) được Quốc hội thông qua ngày 21/6/1994,",
+    "Căn cứ điều lệ quản lý quy hoạch đô thị ban hành kèm theo Nghị định số 91/CP ngày 17/8/1994; Điều lệ quản lý đầu tư xây dựng ban hành kèm theo Nghị định số 42/CP ngày 16/7/1996 của Chính phủ;",
+    "Căn cứ Thông tư số 05/BXD-KTQH ngày 18/9/1996 của Bộ xây dựng hướng dẫn cấp giấy phép xây dựng;",
+    "Căn cứ Quyết định số 444/BXD-VKT ngày 01/8/1996 của Bộ xây dựng về giá thí nghiệm vật liệu và cấu kiện xây dựng;",
+    "Xét đề nghị của các ông: Giám đốc Sở xây dựng, Sở Tài chính - Vật giá, Cục trưởng Cục thuế Nghệ An."
+  ],
+  "legal_effect": {
+    "effective_from": "1998-01-01",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "1998-02-28",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO 8601.",
+        "source_text": "ngày 28 tháng 02 năm 1998"
+      },
+      {
+        "normalized_text": "1998-01-01",
+        "reason": "Chuẩn hóa ngày có hiệu lực sang định dạng ISO 8601.",
+        "source_text": "01/01/1998"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Nội dung Điều III xuất hiện nối trong khoản 3 Điều 2 và lặp lại ở Điều 3; giữ nguyên đoạn nối trong khoản 3 Điều 2.",
+        "source_text": "Điều III: Hiệu lực thi hành kể từ ngày 01/01/1998."
+      },
+      {
+        "note": "Cách mô tả số tầng có dấu hiệu bất thường; giữ nguyên văn.",
+        "source_text": "Nhà ở cấp 4, nhà 1 tầng và trên 1 tầng 20.000đ."
+      },
+      {
+        "note": "Cách mô tả khoảng số tầng có dấu hiệu bất thường; giữ nguyên văn.",
+        "source_text": "Nhà ở 2 tầng, đến trên 3 tầng 50.000đ."
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nội dung Điều III được nối trong khoản 3 Điều 2 và lặp lại tại Điều 3.",
+      "Mô tả số tầng tại điểm a khoản 2 Điều 1 có dấu hiệu bất thường; giữ nguyên văn nguồn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_372",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Hoàng Tất Thắng"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "5018"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH CỦA UBND TỈNH NGHỆ AN",
+    "subject": "Về việc quy định chế độ thu, sử dụng các loại lệ phí cấp chứng chỉ quy hoạch, cấp giấy phép xây dựng, bắn súng bê tông kiểm tra chất lượng công trình, đăng ký hành nghề xây dựng"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_040",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "20911",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH LÂM ĐỒNG",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "27/2001/QĐ-UB",
+    "issue_place": "Lâm Đồng",
+    "issue_date": "2001-05-10",
+    "issue_date_text": "Lâm Đồng, ngày 10 tháng 5 năm 2001"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "V/v Thành lập Ban Đại diện Hội thánh Tin lành Việt Nam (Miền Nam) tỉnh Lâm Đồng"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức HĐND và UBND (sửa đổi) ngày 21/6/1994;",
+    "Căn cứ Nghị định 26/1999/NĐ-CP ngày 19/04/1999 của Chính phủ;",
+    "Căn cứ Quyết định 15/QĐ-TGCP ngày 16/3/2001 của Ban Tôn giáo Chính phủ;",
+    "Xét Văn thư số 08/2001/TLH-BTS ngày 05/4/2001 của Ban trị sự Tổng liên hội Hội thánh Tin lành Việt Nam (miền Nam);",
+    "Theo đề nghị của Ban Tôn giáo tỉnh Lâm Đồng,"
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Cho phép thành lập Ban Đại diện Hội thánh Tin lành Việt Nam (Miền Nam) tỉnh Lâm Đồng gồm 03 thành viên có tên sau đây:",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Mục sư: Lơ Mu Ha Brông sinh năm 1922, thường trú tại thôn 4, xã N'Thol Hạ, huyện Đức Trọng làm trưởng ban."
+        },
+        {
+          "number": "2",
+          "text": "Mục sư: Ha Thanh sinh năm 1930, thường trú ở thôn Suối Thông A, xã Đạ Ròn, huyện Đơn Dương - uỷ viên."
+        },
+        {
+          "number": "3",
+          "text": "Mục sư: Lưu Tự An sinh năm 1940, thường trú tại Trạm Hành II, xã Xuân Trường, TP Đà Lạt - uỷ viên."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Ban Đại diện Hội thánh Tin lành Việt Nam (Miền Nam) tỉnh Lâm Đồng hoạt động trong khuôn khổ pháp luật của nước CHXHCN Việt Nam và theo Hiến chương của Hội Tin lành Việt Nam đã được Nhà nước phê chuẩn.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Chánh Văn phòng ủy ban Nhân dân tỉnh, Trưởng Ban Tôn giáo tỉnh, Giám đốc Sở, Ban, Ngành liên quan; Chủ tịch UBND các huyện, thành phố Đà Lạt, thị xã Bảo Lộc (nơi có chức sắc, tín đồ Tin lành) và các ông có tên tại Điều 1 chịu trách nhiệm thi hành Quyết định này.",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Quyết định này có hiệu lực kể từ ngày ký./."
+        }
+      ],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "CHỦ TỊCH ỦY BAN NHÂN DÂN TỈNH LÂM ĐỒNG",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Phan Thiên"
+  },
+  "legal_effect": {
+    "effective_from": "2001-05-10",
+    "supersedes": [],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 10 tháng 5 năm 2001",
+        "normalized_text": "2001-05-10",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "Điều 1: Cho phép thành lập",
+        "note": "Số điều dùng dấu hai chấm ('Điều 1:') và khoản dùng dạng '1-'; giữ nguyên nội dung theo nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Câu hiệu lực nằm sau câu trách nhiệm thi hành trong Điều 3 và không có số."
+    ]
+  }
+}

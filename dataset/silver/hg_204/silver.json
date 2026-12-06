@@ -1,0 +1,143 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [
+            {
+              "children": [],
+              "number": "a",
+              "text": "Danh mục công nghệ cao được ưu tiên đầu tư phát triển (Phụ lục I);"
+            },
+            {
+              "children": [],
+              "number": "b",
+              "text": "Danh mục sản phẩm công nghệ cao được khuyến khích phát triển (Phụ lục II)."
+            }
+          ],
+          "number": "1",
+          "text": "Ban hành kèm theo Quyết định này các Danh mục:"
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "Trong trường hợp công nghệ cao, sản phẩm công nghệ cao không thuộc các Danh mục tại khoản 1 Điều này nhưng đáp ứng các quy định tại khoản 3 Điều 5, khoản 1 Điều 6 Luật công nghệ cao, có tính cấp thiết, phục vụ nhu cầu phát triển kinh tế - xã hội của đất nước, Bộ Khoa học và Công nghệ chủ trì, phối hợp với các bộ, cơ quan liên quan tổng hợp, báo cáo Thủ tướng Chính phủ."
+        }
+      ],
+      "heading": "Danh mục công nghệ cao được ưu tiên đầu tư phát triển và Danh mục sản phẩm công nghệ cao được khuyến khích phát triển",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": "1",
+          "text": "Quyết định này có hiệu lực thi hành kể từ ngày 15 tháng 02 năm 2021 và thay thế Quyết định số 66/2014/QĐ-TTg ngày 25 tháng 11 năm 2014 của Thủ tướng Chính phủ về việc phê duyệt Danh mục công nghệ cao được ưu tiên đầu tư phát triển và Danh mục sản phẩm công nghệ cao được khuyến khích phát triển, Quyết định số 13/2017/QĐ-TTg ngày 28 tháng 4 năm 2017 của Thủ tướng Chính phủ về việc sửa đổi, bổ sung Danh mục công nghệ cao được ưu tiên đầu tư phát triển và Danh mục sản phẩm công nghệ cao được khuyến khích phát triển, khoản 2 Điều 1 và Điều 4 Quyết định số 34/2019/QĐ-TTg ngày 18 tháng 12 năm 2019 của Thủ tướng Chính phủ về việc quy định tiêu chí xác định dự án, phương án sản xuất kinh doanh ứng dụng công nghệ cao trong nông nghiệp và bổ sung Danh mục công nghệ cao được ưu tiên đầu tư phát triển và ban hành kèm theo Quyết định số 66/2014/QĐ-TTg ngày 25 tháng 11 năm 2014 của Thủ tướng Chính phủ."
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./."
+        }
+      ],
+      "heading": "Hiệu lực và trách nhiệm thi hành",
+      "number": 2,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "phu_luc_i",
+      "included_in_source": false,
+      "source_reference": "Điều 1, khoản 1, điểm a",
+      "title": "Danh mục công nghệ cao được ưu tiên đầu tư phát triển (Phụ lục I)"
+    },
+    {
+      "id": "phu_luc_ii",
+      "included_in_source": false,
+      "source_reference": "Điều 1, khoản 1, điểm b",
+      "title": "Danh mục sản phẩm công nghệ cao được khuyến khích phát triển (Phụ lục II)"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "Thủ tướng Chính phủ ban hành Quyết định Danh mục công nghệ cao được ưu tiên đầu tư phát triển và Danh mục sản phẩm công nghệ cao được khuyến khích phát triển.\n\nQUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "38/2020/QĐ-TTg",
+    "issue_date": "2020-12-30",
+    "issue_date_text": "Hà Nội, ngày 30 tháng 12 năm 2020",
+    "issue_place": "Hà Nội",
+    "issuer": "THỦ TƯỚNG CHÍNH PHỦ",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+    "Căn cứ Luật Công nghệ cao ngày 13 tháng 11 năm 2008;",
+    "Theo đề nghị của Bộ trưởng Bộ Khoa học và Công nghệ;"
+  ],
+  "legal_effect": {
+    "effective_from": "2021-02-15",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 66/2014/QĐ-TTg ngày 25 tháng 11 năm 2014",
+      "Quyết định số 13/2017/QĐ-TTg ngày 28 tháng 4 năm 2017",
+      "khoản 2 Điều 1 và Điều 4 Quyết định số 34/2019/QĐ-TTg ngày 18 tháng 12 năm 2019"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2020-12-30",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "ngày 30 tháng 12 năm 2020"
+      },
+      {
+        "normalized_text": "2021-02-15",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "ngày 15 tháng 02 năm 2021"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Cụm 'và ban hành kèm theo' có dấu hiệu thiếu hoặc thừa từ; giữ nguyên văn nguồn.",
+        "source_text": "bổ sung Danh mục công nghệ cao được ưu tiên đầu tư phát triển và ban hành kèm theo Quyết định số 66/2014/QĐ-TTg"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Phụ lục I và Phụ lục II được tham chiếu nhưng không có nội dung trong nguồn.",
+      "Điều 2, khoản 1 có cụm 'và ban hành kèm theo' nghi thiếu hoặc thừa từ; đã giữ nguyên văn.",
+      "authority trong signature lấy từ cơ quan ban hành ở đầu nguồn; khối chữ ký chỉ ghi 'KT. THỦ TƯỚNG' và 'PHÓ THỦ TƯỚNG'."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_204",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "THỦ TƯỚNG CHÍNH PHỦ",
+    "delegation": "KT. THỦ TƯỚNG",
+    "position": "PHÓ THỦ TƯỚNG",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Vũ Đức Đam"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "147264"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Ban hành Danh mục công nghệ cao được ưu tiên đầu tư phát triển và Danh mục sản phẩm công nghệ cao được khuyến khích phát triển"
+  }
+}

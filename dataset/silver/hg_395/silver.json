@@ -1,0 +1,112 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Bãi bỏ toàn bộ Quyết định số 02/2012/QĐ-UBND ngày 13/01/2012 của ủy ban nhân dân tỉnh Lai Châu về việc quy định thực hiện một số chế độ, chính sách đổi với lực lượng dân quân trên địa bàn tỉnh Lai Châu."
+        }
+      ],
+      "heading": "Bãi bỏ toàn bộ Quyết định",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Quyết định này có hiệu lực từ ngày 10 tháng 12 năm 2021./."
+        }
+      ],
+      "heading": "Điều khoản thi hành",
+      "number": 2,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "43/2021/QĐ-UBND",
+    "issue_date": "2021-11-30",
+    "issue_date_text": "Lai Châu, ngày 30 tháng 11 năm 2021",
+    "issue_place": "Lai Châu",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH LAI CHÂU",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+    "Căn cứ Luật ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật ngày 18 tháng 6 năm 2020;",
+    "Căn cứ Nghị định số 72/2020/NĐ-CP ngày 30 tháng 6 năm 2020 của Chính phủ quy định chi tiết một sô điêu của Luật Dân quân tự vệ vê tô chức xây dựng lực lượng và chế độ, chính sách đối với Dân quân tự vệ;",
+    "Căn cứ Nghị quyết số 45/2021/NQ-HĐND ngày 10 tháng 8 năm 2021 của Hội đồng nhân dân tỉnh quy định mức trợ cấp ngày công lao động đối với lực lượng dân quân trên địa bàn tỉnh;",
+    "Theo đề nghị của Giám đốc Sở Tài chính."
+  ],
+  "legal_effect": {
+    "effective_from": "2021-12-10",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 02/2012/QĐ-UBND ngày 13/01/2012 của ủy ban nhân dân tỉnh Lai Châu"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2021-11-30",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601.",
+        "source_text": "Lai Châu, ngày 30 tháng 11 năm 2021"
+      },
+      {
+        "normalized_text": "2021-12-10",
+        "reason": "Chuyển ngày có hiệu lực sang định dạng ISO 8601.",
+        "source_text": "ngày 10 tháng 12 năm 2021"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Nghi lỗi dấu tiếng Việt trong nguồn; giữ nguyên văn.",
+        "source_text": "một sô điêu của Luật Dân quân tự vệ vê tô chức"
+      },
+      {
+        "note": "Nghi lỗi viết hoa và lỗi gõ trong nguồn; giữ nguyên văn.",
+        "source_text": "ủy ban nhân dân tỉnh Lai Châu về việc quy định thực hiện một số chế độ, chính sách đổi với"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nghi lỗi dấu tiếng Việt tại cụm 'một sô điêu của Luật Dân quân tự vệ vê tô chức'; đã giữ nguyên văn.",
+      "Nghi lỗi viết hoa 'ủy ban' và lỗi gõ 'đổi với' tại Điều 1; đã giữ nguyên văn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_395",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Trần Tiến Dũng"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "151072"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Bãi bỏ Quyết định số 02/2012/QĐ-UBND ngày 13 tháng 01 năm 2012 của Ủy ban nhân dân tỉnh Lai Châu về việc quy định thực hiện một số chế độ, chính sách đối với lực lượng dân quân trên địa bàn tỉnh Lai Châu"
+  }
+}

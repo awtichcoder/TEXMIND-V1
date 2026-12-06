@@ -1,0 +1,37 @@
+{
+  "sample_id": "hg_364",
+  "source_id": "68084",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "rejected_quality",
+  "source_tokens": 1787,
+  "source_features": {
+    "table": true,
+    "appendix": false,
+    "recipients": false,
+    "nested": true,
+    "dashes": true,
+    "issuer": "UBND Tỉnh Lâm Đồng"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 33/2012/QĐ-UBND Về việc quy định mức thu, nộp, chế độ quản lý và sử dụng phí tham gia đấu giá quyền sử dụng đất trên địa bàn tỉnh Lâm Đồng",
+    "document_number": "33/2012/QĐ-UBND",
+    "issuing_date": "17/08/2012",
+    "issuer": "UBND Tỉnh Lâm Đồng"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_364.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 4595,
+  "rejected_reason": "không nguyên văn: source_anomalies[2].source_text = \"2. 1. 2. 2. 4. 1. 4. 2.\""
+}

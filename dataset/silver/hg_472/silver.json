@@ -1,0 +1,111 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Nguồn kinh phí thực hiện: Cân đối trong dự toán chi ngân sách cấp xã theo quy định của Luật ngân sách nhà nước và phân cấp quản lý ngân sách hiện hành."
+        }
+      ],
+      "heading": "Quy định mức kinh phí hỗ trợ hoạt động của Ban Thanh tra nhân dân xã, phường, thị trấn trên địa bàn tỉnh Thái Bình như sau: Mức hỗ trợ 06 triệu đồng/Ban/năm (Trong đó: Hỗ trợ thêm 04 triệu đồng/Ban/năm ngoài mức hỗ trợ đã được kết cấu trong định mức phân bổ chi thường xuyên hoạt động quản lý hành chính nhà nước cấp xã theo ý b1 Điểm b Khoản 10 Mục D Phần II Phụ lục kèm theo Quyết định số 3721/QĐ-UBND ngày 15 tháng 12 năm 2016 của Ủy ban nhân dân tỉnh về việc ban hành định mức phân bổ dự toán chi thường xuyên ngân sách nhà nước năm 2017 các cấp ngân sách của chính quyền địa phương).",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": "1",
+          "text": "Quyết định này có hiệu lực kể từ ngày 01 tháng 01 năm 2018."
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "Chánh Văn phòng Ủy ban nhân dân tỉnh, Giám đốc Sở Tài chính, Giám đốc Kho bạc Nhà nước tỉnh; Chủ tịch Ủy ban nhân dân các huyện, thành phố; Thủ trưởng các đơn vị có liên quan chịu trách nhiệm thi hành Quyết định này./."
+        }
+      ],
+      "heading": "Hiệu lực thi hành",
+      "number": 2,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "29/2017/QĐ-UBND",
+    "issue_date": "2017-12-20",
+    "issue_date_text": "Thái Bình, ngày 20 tháng 12 năm 2017",
+    "issue_place": "Thái Bình",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH THÁI BÌNH",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015;",
+    "Căn cứ Luật Ngân sách nhà nước ngày 25 tháng 6 năm 2015;",
+    "Căn cứ Thông tư số 63/2017/TT-BTC ngày 19 tháng 6 năm 2017 của Bộ Tài chính quy định về lập dự toán, quản lý, sử dụng và quyết toán kinh phí bảo đảm hoạt động của Ban Thanh tra nhân dân;",
+    "Căn cứ Nghị quyết số 23/2017/NQ-HĐND ngày 08 tháng 12 năm 2017 của Hội đồng nhân dân tỉnh khóa XVI, kỳ họp thứ năm quy định mức kinh phí hỗ trợ hoạt động của Ban Thanh tra nhân dân xã, phường, thị trấn;",
+    "Theo đề nghị của Giám đốc Sở Tài chính tại Tờ trình số 785/TTr-STC ngày 19 tháng 12 năm 2017."
+  ],
+  "legal_effect": {
+    "effective_from": "2018-01-01",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2017-12-20",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "ngày 20 tháng 12 năm 2017"
+      },
+      {
+        "normalized_text": "2018-01-01",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "ngày 01 tháng 01 năm 2018"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Nghi lỗi khoảng trắng trong từ; giữ nguyên văn nguồn.",
+        "source_text": "Q uy định mức kinh phí hỗ trợ hoạt động"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Tiêu đề nguồn có cụm 'Q uy định'; đã giữ nguyên khoảng trắng nghi lỗi."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_472",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Nguyễn Hồng Diên"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "127400"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Q uy định mức kinh phí hỗ trợ hoạt động của Ban Thanh tra nhân dân xã, phường, thị trấn"
+  }
+}

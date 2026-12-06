@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_357",
+  "source_id": "99276",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1328,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": true,
+    "nested": true,
+    "dashes": true,
+    "issuer": "UBND Tỉnh Đồng Tháp"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 60/2013/QĐ-UBND Về việc Quy định chế độ hỗ trợ một lần đối với cán bộ được điều động, luân chuyển trên địa bàn tỉnh Đồng Tháp",
+    "document_number": "60/2013/QĐ-UBND",
+    "issuing_date": "30/12/2013",
+    "issuer": "UBND Tỉnh Đồng Tháp"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_357.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 3559
+}

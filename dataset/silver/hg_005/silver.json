@@ -1,0 +1,150 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": "1",
+          "text": "Thành lập tổ dân phố 1, trên cơ sở hiện trạng của thôn Tiền Phong 1."
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "Thành lập tổ dân phố 2, trên cơ sở hiện trạng của thôn Tiền Phong 2."
+        },
+        {
+          "children": [],
+          "number": "3",
+          "text": "Thành lập tổ dân phố 3, trên cơ sở hiện trạng của thôn Tiền Phong 3."
+        },
+        {
+          "children": [],
+          "number": "4",
+          "text": "Thành lập tổ dân phố 4, trên cơ sở hiện trạng của thôn Quốc lộ 14."
+        },
+        {
+          "children": [],
+          "number": "5",
+          "text": "Thành lập tổ dân phố 5, trên cơ sở hiện trạng của thôn Đoàn Kết."
+        },
+        {
+          "children": [],
+          "number": "6",
+          "text": "Thành lập tổ dân phố 6, trên cơ sở hiện trạng của thôn Thống Nhất."
+        },
+        {
+          "children": [],
+          "number": "7",
+          "text": "Thành lập tổ dân phố 7, trên cơ sở hiện trạng của thôn Công Viên."
+        },
+        {
+          "children": [],
+          "number": "8",
+          "text": "Thành lập tổ dân phố 8, trên cơ sở hiện trạng của thôn Chư Phú."
+        },
+        {
+          "children": [],
+          "number": "9",
+          "text": "Thành lập tổ dân phố 9, trên cơ sở hiện trạng của thôn Thanh Quýt."
+        },
+        {
+          "children": [],
+          "number": "10",
+          "text": "Thành lập tổ dân phố 10, trên cơ sở hiện trạng của thôn Mỹ Thạch 4."
+        }
+      ],
+      "heading": "Nay thành lập 10 tổ dân phố thuộc thị trấn Chư Sê, huyện Chư Sê trên cơ sở toàn bộ diện tích, dân số của các thôn thuộc thị trấn như sau:",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Ủy ban nhân dân huyện Chư Sê có trách nhiệm hướng dẫn cho Ủy ban nhân dân thị trấn Chư Sê triển khai thực hiện.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Quyết định này có hiệu lực thi hành kể từ ngày ký./."
+        }
+      ],
+      "heading": "Chánh Văn phòng UBND tỉnh, Trưởng ban Tổ chức chính quyền tỉnh, Chủ tịch Ủy ban nhân dân huyện Chư Sê và Chủ tịch Ủy ban nhân dân thị trấn Chư Sê chịu trách nhiệm thi hành quyết định này.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH",
+  "header": {
+    "document_number": "60/1999/QĐ-UB",
+    "issue_date": "1999-07-29",
+    "issue_date_text": "Gia Lai, ngày 29 tháng 7 năm 1999",
+    "issue_place": "Gia Lai",
+    "issuer": "Ủy ban nhân dân TỈNH GIA LAI",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "- Căn cứ Điều 41, 44 Luật Tổ chức HĐND và UBND năm 1994;",
+    "- Căn cứ Pháp lệnh về nhiệm vụ, quyền hạn cụ thể của Hội đồng nhân dân, Ủy ban nhân dân ở mỗi cấp;",
+    "- Căn cứ Quyết định số 164/TCCP-CCVC ngày 29-6-1995 của Trưởng ban Ban tổ chức - Cán bộ Chính phủ về việc ban hành \"Quy chế tạm thời về tổ chức bản ở các xã miền núi; chức năng, nhiệm vụ, quyền hạn của Trưởng bản\";",
+    "- Căn cứ Quyết định số 480/QĐ-UB ngày 20-5-1997 của Ủy ban nhân dân tỉnh Gia Lai về việc \"Quy định tạm thời việc thành lập, sát nhập, chia tách và đặt tên, đổi tên thôn, tổ dân phố của các xã, phường, thị trấn trong tỉnh\";",
+    "- Xét Tờ trình số 40/TT-UB ngày 22-6-1999 của Ủy ban nhân dân huyện Chư Sê;",
+    "- Theo đề nghị của Ban tổ chức chính quyền tỉnh."
+  ],
+  "legal_effect": {
+    "effective_from": "1999-07-29",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "1999-07-29",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "Gia Lai, ngày 29 tháng 7 năm 1999"
+      },
+      {
+        "normalized_text": "1999-07-29",
+        "reason": "Xác định ngày có hiệu lực theo ngày ký được thể hiện trong văn bản.",
+        "source_text": "Quyết định này có hiệu lực thi hành kể từ ngày ký./."
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": []
+  },
+  "recipients": [],
+  "sample_id": "hg_005",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Đào Quang Phổ"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "69378"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH\nCỦA ỦY BAN NHÂN DÂN TỈNH GIA LAI",
+    "subject": "Về việc thành lập tổ dân phố thuộc thị trấn Chư Sê, huyện Chư Sê"
+  }
+}

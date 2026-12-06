@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hg_118",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "129531",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH THANH HÓA",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "15/2018/QĐ-UBND",
+    "issue_place": "Thanh Hóa",
+    "issue_date": "2018-04-27",
+    "issue_date_text": "Thanh Hóa, ngày 27 tháng 4 năm 2018"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Quy định th ờ i hạn gửi báo cáo quyết toán ngân sách năm của đ ơn vị dự toán cấp I và th ờ i gian xét duyệt, thẩm định quyết toán ngân sách của cơ quan tài chính các cấp trên địa bàn tỉnh Thanh Hóa"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19/6/2015;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22/6/2015;",
+    "Căn cứ Luật Ngân sách Nhà nước số 83/2015/QH13 ngày 25 tháng 6 năm 2015;",
+    "Căn cứ Nghị định số 163/2016/NĐ-CP ngày 21 tháng 12 năm 2016 của Chính phủ về việc: “Quy định chi tiết thi hành một số điều của Luật Ngân sách Nhà nước”;",
+    "Căn cứ Thông tư số 342/2016/TT-BTC ngày 30 tháng 12 năm 2016 của Bộ Tài chính về việc: “Quy định chi tiết và hướng dẫn thi hành một số điều của Nghị định số 163/2016/NĐ-CP ngày 21 tháng 12 năm 2016 của Chính phủ quy định chi tiết thi hành một số điều của Luật Ngân sách Nhà nước”;",
+    "Căn cứ Thông tư số 137/2017/TT-BTC ngày 25/12/2017 của Bộ Tài chính về việc: “Quy định việc xét duyệt, thẩm định, thông báo và tổng hợp quyết toán năm”;",
+    "Theo đề nghị của Sở Tài chính tỉnh Thanh Hóa tại Tờ trình số 1158/STC-TTr ngày 04/4/2018 về việc: “Đề nghị ban hành Quy định thời hạn gửi báo cáo quyết toán ngân sách năm của đơn vị dự toán cấp I và thời gian xét duyệt, thẩm định quyết toán ngân sách của cơ quan tài chính các cấp trên địa bàn tỉnh Thanh Hóa ”, kèm theo ý kiến tham gia, góp ý của UBND các huyện, thị xã, thành phố và Văn bản số 87/BCTĐ-STP ngày 09/3/2018 của Sở Tư pháp tỉnh Thanh Hóa về việc: “Báo cáo thẩm định dự thảo Quyết định Quy định thời hạn gửi báo cáo quyết toán ngân sách năm của đơn vị dự toán câp I và thời gian xét duyệt, thẩm định quyết toán ngân sách của cơ quan tài chính các cấp trên địa bàn tỉnh Thanh Hóa”."
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Quy định thời hạn gửi báo cáo quyết toán ngân sách năm của đơn vị dự toán cấp I và thời gian xét duyệt, thẩm định quyết toán ngân sách của cơ quan tài chính các cấp trên địa bàn tỉnh Thanh Hóa, cụ thể như sau:",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Thời gian đơn vị dự toán cấp I gửi báo cáo quyết toán ngân sách năm đến cơ quan tài chính cùng cấp:",
+          "children": [
+            {
+              "number": "a",
+              "text": "Đơn vị dự toán cấp I thuộc huyện: Chậm nhất vào ngày 20 tháng 02 năm sau."
+            },
+            {
+              "number": "b",
+              "text": "Đơn vị dự toán cấp I thuộc tỉnh: Chậm nhất vào ngày 15 tháng 3 năm sau."
+            }
+          ]
+        },
+        {
+          "number": "2",
+          "text": "Thời gian xét duyệt, thẩm định quyết toán ngân sách nhà nước năm của cơ quan tài chính các cấp:",
+          "children": [
+            {
+              "number": "a",
+              "text": "Đối với đơn vị dự toán cấp I thuộc huyện quản lý: Xong trước ngày 20 tháng 3 năm sau."
+            },
+            {
+              "number": "b",
+              "text": "Đối với đơn vị dự toán cấp I thuộc tỉnh quản lý: Xong trước ngày 30 tháng 4 năm sau."
+            },
+            {
+              "number": "c",
+              "text": "Đối với ngân sách các cấp: Cơ quan tài chính cấp huyện thực hiện thẩm định quyết toán năm đối với ngân sách cấp xã: Xong trước ngày 20 tháng 3 năm sau. Sở Tài chính thực hiện thẩm định quyết toán năm đối với ngân sách cấp huyện: Xong trước ngày 30 tháng 4 năm sau."
+            }
+          ]
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Quyết định này có hiệu lực thi hành từ ngày 10 tháng 5 năm 2018.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Chánh Văn phòng UBND tỉnh, Giám đốc Sở Tài chính, Cục trưởng Cục Thuế tỉnh, Giám đốc Kho bạc Nhà nước Thanh Hóa; Chủ tịch UBND các huyện, thị xã, thành phố; Chủ tịch UBND xã, phường, thị trấn và Thủ trưởng các đơn vị liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "clauses": [],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Lê Thị Thìn"
+  },
+  "legal_effect": {
+    "effective_from": "2018-05-10",
+    "supersedes": [],
+    "review_note": "Kết quả trích xuất chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "Thanh Hóa, ngày 27 tháng 4 năm 2018",
+        "normalized_text": "2018-04-27",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601 tại trường issue_date; giữ nguyên dòng nguồn tại issue_date_text."
+      },
+      {
+        "source_text": "ngày 10 tháng 5 năm 2018",
+        "normalized_text": "2018-05-10",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601 tại trường effective_from; giữ nguyên câu chữ tại Điều 2."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "Quy định th ờ i hạn gửi báo cáo quyết toán ngân sách năm của đ ơn vị dự",
+        "note": "Có khoảng trắng bất thường trong các từ “th ờ i” và “đ ơn”, nghi lỗi OCR; giữ nguyên văn."
+      },
+      {
+        "source_text": "toán cấp I và th ờ i gian xét duyệt, thẩm định quyết toán ngân sách",
+        "note": "Có khoảng trắng bất thường trong từ “th ờ i”, nghi lỗi OCR; giữ nguyên văn."
+      },
+      {
+        "source_text": "đơn vị dự toán câp I",
+        "note": "Từ “câp” nghi thiếu dấu trong căn cứ bắt đầu bằng “Theo đề nghị”; giữ nguyên văn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn có khoảng trắng bất thường tại “th ờ i” và “đ ơn” trong trích yếu; đã giữ nguyên văn.",
+      "Nguồn có từ “câp” nghi thiếu dấu trong căn cứ bắt đầu bằng “Theo đề nghị”; đã giữ nguyên văn."
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Ban hành kèm theo Quyết định này “Quy chế xây dựng, quản lý và thực hiện Chương trình xúc tiến thương mại tỉnh Bình Định”.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2017và thay thế Quyết định số 37/2011/QĐ-UBND ngày 15/11/2011 của Ủy ban nhân dân tỉnh về việc hỗ trợ các doanh nghiệp, cơ sở sản xuất kinh doanh trên địa bàn tỉnh tham gia bán hàng tại các phiên chợ hàng Việt do Sở Công Thương tổ chức nhằm thực hiện Cuộc vận động “Người Việt Nam ưu tiên dùng hàng Việt Nam” của Bộ Chính trị.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Thủ trưởng các sở, ban ngành và các đơn vị có liên quan chịu trách nhiệm thi hành Quyết định này./."
+        }
+      ],
+      "heading": "Chánh Văn phòng UBND tỉnh, Giám đốc các Sở: Công Thương, Tài chính, Kế hoạch và Đầu tư; Chủ tịch Ủy ban nhân dân các huyện, thị xã, thành phố.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "quy_che",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "Quy chế xây dựng, quản lý và thực hiện Chương trình xúc tiến thương mại tỉnh Bình Định"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "77/2016/QĐ-UBND",
+    "issue_date": "2016-12-19",
+    "issue_date_text": "Bình Định, ngày 19 tháng 12 năm 2016",
+    "issue_place": "Bình Định",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH BÌNH ĐỊNH",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 thảng 6 năm",
+    "Căn cứ Quyết định số 72/2010/QĐ-TTg ngày 15 tháng 11 năm 2010 của Thủ tướng Chính phủ về việc ban hành Quy chế xây dụng, quản lý và thực hiện Chương\ntrình xúc tiến thương mại quốc gia;",
+    "Căn cứ Thông tư số 171/2014/TT-BTC ngày 14 tháng 11 năm 2014 của Bộ Tài\nchính về việc hướng dẫn cơ chế tài chính hỗ trợ từ ngân sách nhà nước để thực hiện Chương trình xúc tiến thương mại quốc gia;",
+    "Căn cứ Nghị quyết số 36/2016/NQ-HĐND ngày 09 tháng 12 năm 2016 của Hội đồng nhân dân tỉnh Bình Định khóa XII, kỳ họp thứ 3 quy định chính sách hỗ trợ\nxúc tiến thương mại tỉnh Bình Định;",
+    "Theo đề nghị của Giám đốc Sở Công Thương."
+  ],
+  "legal_effect": {
+    "effective_from": "2017-01-01",
+    "review_note": "Kết quả trích xuất chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 37/2011/QĐ-UBND ngày 15/11/2011 của Ủy ban nhân dân tỉnh"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2016-12-19",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "ngày 19 tháng 12 năm 2016"
+      },
+      {
+        "normalized_text": "2017-01-01",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "ngày 01 tháng 01 năm 2017"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Căn cứ bị thiếu năm và dấu kết thúc; từ 'thảng' nghi lỗi nguồn. Giữ nguyên văn.",
+        "source_text": "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 thảng 6 năm"
+      },
+      {
+        "note": "Từ 'chể' nghi lỗi nguồn; giữ nguyên văn.",
+        "source_text": "Ban hành Quy chể xây dựng, quản lý và thực hiện Chương trình xúc tiến thương mại tỉnh Bình Định"
+      },
+      {
+        "note": "Cụm 'xây dụng' nghi lỗi nguồn; giữ nguyên văn.",
+        "source_text": "Quy chế xây dụng"
+      },
+      {
+        "note": "Thiếu khoảng trắng giữa năm và từ 'và'; giữ nguyên văn.",
+        "source_text": "2017và"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Căn cứ Luật Ban hành văn bản quy phạm pháp luật bị thiếu năm, thiếu dấu kết thúc và có từ 'thảng' nghi lỗi nguồn.",
+      "Nguồn có các cụm nghi lỗi 'Quy chể', 'xây dụng' và '2017và'; đã giữ nguyên văn.",
+      "Quy chế ban hành kèm theo được tham chiếu tại Điều 1 nhưng không có nội dung trong nguồn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_455",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. UỶ BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Hồ Quốc Dũng"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "118351"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Ban hành Quy chể xây dựng, quản lý và thực hiện Chương trình xúc tiến thương mại tỉnh Bình Định"
+  }
+}

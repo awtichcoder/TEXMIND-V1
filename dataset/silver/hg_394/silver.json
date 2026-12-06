@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hg_394",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "5852",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "BỘ CÔNG NGHIỆP",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "71/2000/QĐ-BCN",
+    "issue_place": "Hà Nội",
+    "issue_date": "2000-12-18",
+    "issue_date_text": "Hà Nội, ngày 18 tháng 12 năm 2000"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc chuyển Xí nghiệp Kinh doanh dịch vụ và xếp dỡvật tư thành Công ty cổ phần sản xuất và kinh doanh kim khí"
+  },
+  "legal_bases": [
+    "Căn cứ Nghị định số 74/CP ngày 01 tháng 11 năm 1995 của Chính phủ về chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy Bộ Công nghiệp;",
+    "Căn cứ Nghị định số 44/1998/NĐ-CP ngày 29 tháng 6 năm 1998 của Chính phủ về việc chuyển doanh nghiệp Nhà nước thành công ty cổ phần;",
+    "Xét Phương án chuyển Xí nghiệp Kinh doanh dịch vụ và xếp dỡ vật tư (đơn vị hạch toán phụ thuộc Công ty Kim khí Hải Phòng, thành viên Tổng công tyThép Việt Nam) thành Công ty cổ phần sản xuất và kinh doanh kim khí và Biên bản thẩm định ngày 08 tháng 12 năm 2000 của Ban Đổi mới quản lý doanh nghiệp Bộ Công nghiệp đối với Phương án;",
+    "Xét đề nghị của Chủ tịch Hội đồng quản trị Tổng công ty Thép Việt Nam (tờ trình số 2041/T-TC ngày 30 tháng 11 năm 2000);",
+    "Theo đề nghị của Ban Đổi mới quản lý doanh nghiệp Bộ Công nghiệp vàVụ trưởng Vụ Tổ chức - Cán bộ,"
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Phê duyệt Phương án cổ phần hoá Xí nghiệp Kinh doanh dịch vụ và xếp dỡ vật tư (đơn vị hạch toán phụ thuộc Công ty Kim khí Hải Phòng, thành viên Tổng Công ty Thép Việt Nam), gồm những điểm chính như sau.",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Cơ cấu vốn điều lệ",
+          "children": [
+            {
+              "number": null,
+              "text": "Vốn điều lệ Công ty cổ phần là: 5.500.000.000 đồng (năm tỷ năm trăm triệu đồng).Trong đó,"
+            },
+            {
+              "number": "-",
+              "text": "Tỷ lệ cổ phần bán cho người lao động trong Xí nghiệp: 80,95%;"
+            },
+            {
+              "number": "-",
+              "text": "Tỷ lệ cổ phần bán cho các đối tượng khác ngoài Xí nghiệp: 19,05%."
+            },
+            {
+              "number": null,
+              "text": "Giá trị một cổ phần: 100.000 đồng."
+            }
+          ]
+        },
+        {
+          "number": "2",
+          "text": "Giá trị thực tế của Xí nghiệp Kinh doanh dịch vụ và xếp dỡ vật tư (Quyết định số 1890/QĐ-T-TC ngày 09 tháng 11 năm 2000 của Chủ tịch Hội đồng quản trị Tổng Công ty Thép Việt Nam về xác định giá trị Xí nghiệp Kinh doanh dịch vụ và xếp dỡ vật tư) tại thời điểm 0 giờ ngày 01 tháng 09 năm 2000 để cổ phần hoá là: 662.000.000 đồng. Trong đó, giá trị thực tế phần vốn Nhà nước tại Xí nghiệp là: 662.000.000 đồng."
+        },
+        {
+          "number": "3",
+          "text": "Ưu đãi cho người lao động trong Xí nghiệp.",
+          "children": [
+            {
+              "number": null,
+              "text": "Tổng số cổ phần bán ưu đãi cho 47 lao động trong Xí nghiệp là 4.413 với tổng giá trị được ưu đãi là 132.400.000 đồng."
+            }
+          ]
+        },
+        {
+          "number": "4",
+          "text": "Chấp thuận đề nghị của Tổng Công ty Thép Việt Nam, cho phép sử dụng một phần tiền bán cổ phần thuộc vốn Nhà nước của Xí nghiệp Kinh doanh dịch vụ và xếp dỡvật tư để chi phí cổ phần hoá, đào tạo và đào tạo lại lao động; Xí nghiệp Kinh doanh dịch vụ và xếp dỡ vật tư và Công ty Kim khí Hải Phòng làm thủ tục theoquy định, báo cáo Tổng Công ty Thép Việt Nam xem xét, giải quyết theo quy định của Nhà nước. Tiền bán cổ phần thuộc vốn Nhà nước sau khi trừ đi chi phí cổ phần hoá, đào tạo và đào tạo lại được bổ sung vào Quỹ hỗ trợ sắp xếp và cổ phần hoá doanh nghiệp Nhà nước của Tổng công ty Thép Việt Nam."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Chuyển Xí nghiệp Kinh doanh dịch vụ và xếp dỡ vật tư thành Công ty cổ phần sản xuất và kinh doanh kim khí kể từ ngày 01 tháng 01 năm 2001,",
+      "clauses": [
+        {
+          "number": "-",
+          "text": "Tên gọi bằng tiếng Việt Nam : Công ty cổ phần sản xuất và kinh doanh kim khí ,"
+        },
+        {
+          "number": "-",
+          "text": "Tên tiếng Anh: PRODUCE AND TRADING METAL STOCK COMPANY, viết tắt là: PRAMESCO,"
+        },
+        {
+          "number": "-",
+          "text": "Trụ sở đặt tại: số 6, phố Nguyễn Trãi, phường Máy Tơ, quận Ngô Quyền, thành phố Hải Phòng."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Công ty kinh doanh các ngành nghề (tại thời điểm chuyển sang công ty cổ phần):",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Sản xuất kinh doanh và xuất nhập khẩu vật tư, vật liệu, hàng hoá, thiết bị phụ tùng và các sản phẩm kim khí."
+        },
+        {
+          "number": "2",
+          "text": "Dịch vụ vận chuyển, bốc xếp, cho thuê văn phòng, kho bãi, du lịch, khách sạn,nhà hàng và các ngành nghề khác theo quy định của pháp luật."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 4,
+      "heading": "Công ty cổ phần sản xuất và kinh doanh kim khí là pháp nhân theo pháp luật Việt Nam kể từ ngày được cấp đăng ký kinh doanh, thực hiện chế độ hạch toán kinh tế độc lập, được sử dụng con dấu riêng, được mở tài khoản tại Ngân hàng theo quy định của pháp luật, hoạt động theo Điều lệ của Công ty cổ phần và Luật Doanh nghiệp.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 5,
+      "heading": "Tổng công ty Thép Việt Nam có trách nhiệm chỉ đạo của Xí nghiệp Kinh doanh dịch vụ và xếp dỡ vật tư và Công ty Kim khí Hải Phòng tổ chức Đại hội đồng cổ đông thành lập (bầu Hội đồng quản trị, Ban Kiểm soát, thông qua Điều lệ Công ty cổ phần).",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Giámđ ốc, Kế toán trưởng Công ty Kim khí Hải Phòng và Xí nghiệp Kinh doanh dịch vụ và xếp dỡ vật tư có trách nhiệm điều hành công việc của Xí nghiệp cho đến khi bàn giao cho Hội đồng Quản trị và Giám đốc Công ty cổ phần sản xuất và kinh doanh kim khí."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 6,
+      "heading": "Quyết định này có hiệu lực thi hành kể sau 15 ngày kể từ ngày ký. Bãi bỏ các Quyết định trước đây trái với Quyết định này.",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Chánh Văn phòng Bộ, Chánh Thanh tra Bộ, các Vụ trưởng, Cục trưởng thuộc Bộ, Chủ tịch Hội đồng quản trị, Tổng Giám đốc Tổng công ty Thép Việt Nam, Giám đốc Công ty Kim khí Hải Phòng, Xí nghiệp Kinh doanh dịch vụ và xếp dỡ vật tư và Chủ tịch Hội đồng quản trị, Giám đốc Công ty cổ phần sản xuất và kinh doanh kim khí chịu trách nhiệm thi hành Quyết định này./."
+        }
+      ],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "BỘ CÔNG NGHIỆP",
+    "delegation": "KT. BỘ TRƯỞNG",
+    "position": "THỨ TRƯỞNG",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Lê Quốc Khánh"
+  },
+  "legal_effect": {
+    "effective_from": "2001-01-02",
+    "supersedes": [],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 18 tháng 12 năm 2000",
+        "normalized_text": "2000-12-18",
+        "reason": "Biểu diễn ngày ký theo định dạng ISO 8601."
+      },
+      {
+        "source_text": "Quyết định này có hiệu lực thi hành kể sau 15 ngày kể từ ngày ký.",
+        "normalized_text": "2001-01-02",
+        "reason": "Tính ngày hiệu lực bằng cách cộng 15 ngày vào ngày ký 2000-12-18; nguồn không ghi trực tiếp ngày hiệu lực theo lịch."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "xếp dỡvật tư",
+        "note": "Nghi thiếu khoảng trắng; giữ nguyên tại các vị trí xuất hiện."
+      },
+      {
+        "source_text": "Tổng công tyThép Việt Nam",
+        "note": "Nghi thiếu khoảng trắng; giữ nguyên nguồn."
+      },
+      {
+        "source_text": "vàVụ trưởng",
+        "note": "Nghi thiếu khoảng trắng; giữ nguyên nguồn."
+      },
+      {
+        "source_text": "đồng).Trong đó,",
+        "note": "Nghi thiếu khoảng trắng sau dấu chấm; giữ nguyên nguồn."
+      },
+      {
+        "source_text": "theoquy định",
+        "note": "Nghi thiếu khoảng trắng; giữ nguyên nguồn."
+      },
+      {
+        "source_text": "khách sạn,nhà hàng",
+        "note": "Nghi thiếu khoảng trắng sau dấu phẩy; giữ nguyên nguồn."
+      },
+      {
+        "source_text": "có trách nhiệm chỉ đạo của Xí nghiệp",
+        "note": "Nghi lỗi diễn đạt ở từ 'của'; giữ nguyên nguồn."
+      },
+      {
+        "source_text": "Giámđ ốc",
+        "note": "Nghi lỗi phân tách từ; giữ nguyên nguồn."
+      },
+      {
+        "source_text": "kể sau 15 ngày kể từ ngày ký",
+        "note": "Nghi lỗi diễn đạt; giữ nguyên nguồn."
+      },
+      {
+        "source_text": "kể từ ngày 01 tháng 01 năm 2001,",
+        "note": "Ngày chuyển đổi tại Điều 2 sớm hơn ngày hiệu lực 2001-01-02 được tính từ Điều 6; cần đối chiếu, không tự sửa."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Giữ nguyên các chỗ nghi thiếu khoảng trắng: 'xếp dỡvật tư', 'Tổng công tyThép Việt Nam', 'vàVụ trưởng', 'đồng).Trong đó,', 'theoquy định', 'khách sạn,nhà hàng'.",
+      "Giữ nguyên các chỗ nghi lỗi nguồn: 'có trách nhiệm chỉ đạo của Xí nghiệp', 'Giámđ ốc', 'kể sau 15 ngày kể từ ngày ký'.",
+      "Ngày hiệu lực 2001-01-02 được tính từ ngày ký cộng 15 ngày, không phải ngày được ghi trực tiếp trong nguồn.",
+      "Ngày chuyển đổi 2001-01-01 tại Điều 2 sớm hơn ngày hiệu lực 2001-01-02 được tính từ Điều 6; cần đối chiếu."
+    ]
+  }
+}

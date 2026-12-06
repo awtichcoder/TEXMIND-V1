@@ -1,0 +1,95 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Nhà khách Văn phòng Hội đồng nhân dân và Đoàn đại biểu Quốc hội tỉnh là đơn vị sự nghiệp có thu, có tư cách pháp nhân, có tài khoản và con dấu riêng để hoạt động theo quy định của pháp luật."
+        },
+        {
+          "children": [],
+          "number": null,
+          "text": "Trụ sở của Nhà khách đặt tại thành phố Pleiku."
+        }
+      ],
+      "heading": "Thành lập Nhà khách Văn phòng Hội đồng nhân dân và Đoàn đại biểu Quốc hội tỉnh trên cơ sở Nhà khách số 03 chuyển giao từ Văn phòng UBND tỉnh sang.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Các ông (bà): Chánh Văn phòng Uỷ ban nhân dân tỉnh, Giám đốc Sở Nội vụ, Chánh Văn phòng HĐND và Đoàn ĐBQH tỉnh; Giám đốc Sở, Thủ trưởng các cơ quan, đơn vị có liên quan chịu trách nhiệm thi hành Quyết định này. Quyết định này có hiệu lực thi hành sau 10 ngày kể từ ngày ký./.",
+      "number": 2,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "14/2006/QĐ-UBND",
+    "issue_date": "2006-03-20",
+    "issue_date_text": "Pleiku, ngày 20 tháng 3 năm 2006",
+    "issue_place": "Pleiku",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH GIA LAI",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Hội đồng nhân dân và Uỷ ban nhân dân năm 2003;",
+    "Căn cứ Nghị định số 10/2002/NĐ-CP ngày 16/01/2002 của Chính phủ về chế độ tài chính áp dụng cho đơn vị sự nghiệp và có thu;",
+    "Theo đề nghị của Văn phòng HĐND và Đoàn ĐBQH tỉnh tại văn bản số 06/TTr-VP ngày 17/01/2006 và đề nghị của Giám đốc Sở Nội vụ,"
+  ],
+  "legal_effect": {
+    "effective_from": "2006-03-30",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2006-03-20",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601.",
+        "source_text": "Pleiku, ngày 20 tháng 3 năm 2006"
+      },
+      {
+        "normalized_text": "2006-03-30",
+        "reason": "Tính ngày hiệu lực bằng ngày ký 2006-03-20 cộng 10 ngày theo Điều 2.",
+        "source_text": "Quyết định này có hiệu lực thi hành sau 10 ngày kể từ ngày ký./."
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": []
+  },
+  "recipients": [],
+  "sample_id": "hg_207",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN TỈNH",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Phạm Thế Dũng"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "68739"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc thành lập Nhà khách Văn phòng Hội đồng nhân dân và Đoàn đại biểu Quốc hội tỉnh"
+  }
+}

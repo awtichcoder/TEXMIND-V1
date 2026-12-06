@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_552",
+  "source_id": "186093",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1335,
+  "source_features": {
+    "table": false,
+    "appendix": true,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND Tỉnh Cao Bằng"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 71/2025/QĐ-UBND Về việc ban hành tiêu chuẩn, định mức xe ô tô chuyên dùng trang bị cho các cơ quan, tổ chức, đơn vị thuộc phạm vi quản lý của tỉnh Cao Bằng",
+    "document_number": "71/2025/QĐ-UBND",
+    "issuing_date": "31/12/2025",
+    "issuer": "UBND Tỉnh Cao Bằng"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_552.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 3469
+}

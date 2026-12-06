@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_514",
+  "source_id": "67741",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1385,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": true,
+    "dashes": true,
+    "issuer": "UBND Tỉnh Lâm Đồng"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 66/2014/QĐ-UBND 6Quy định mức hỗ trợ trực tiếp cho hộ gia đình thuộc đối tượng của Chương trình bố trí dân cư theo Quyết định 1776/QĐ-TTg ngày 21/11/2012 của Thủ tướng Chính phủ trên địa bàn tỉnh Lâm Đồng.",
+    "document_number": "66/2014/QĐ-UBND",
+    "issuing_date": "10/12/2014",
+    "issuer": "UBND Tỉnh Lâm Đồng"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_514.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 3672
+}

@@ -1,0 +1,117 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Bãi bỏ Điều 4, Điều 5, Điều 6 và Khoản 1, 2 Điều 8 Chương II Quy định về thực hiện mức hỗ trợ đóng bảo hiểm xã hội tự nguyện, bảo hiểm y tế cho cán bộ không chuyên trách xã, phường, thị trấn trên địa bàn tỉnh Quảng Nam ban hành kèm theo Quyết định số 02/2010/QĐ-UBND ngày 19 tháng 01 năm 2010 của UBND tỉnh Quảng Nam, kể từ ngày 01 tháng 01 năm 2018.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày 15 tháng 02 năm 2018. Các nội dung khác của Quyết định số 02/2010/QĐ-UBND ngày 19/01/2010 của UBND tỉnh không thuộc phạm vi điều chỉnh tại Quyết định này vẫn còn hiệu lực thi hành.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng UBND tỉnh, Giám đốc các Sở: Nội vụ, Tài chính; Chủ tịch UBND các huyện, thị xã, thành phố, Thủ trưởng các cơ quan, đơn vị có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "02/2018/QĐ-UBND",
+    "issue_date": "2018-01-31",
+    "issue_date_text": "Quảng Nam, ngày 31 tháng 01 năm 2018",
+    "issue_place": "Quảng Nam",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH QUẢNG NAM",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 tháng 2015;",
+    "Căn cứ Nghị quyết số 50/2017/NQ-HĐND ngày 07 tháng 12 năm 2017 của HĐND tỉnh Quảng Nam khóa IX về bãi bỏ Khoản 1, Khoản 2, Khoản 3 Mục II Điều 1 Nghị quyết số 155/2009/NQ-HĐND ngày 10 tháng 12 năm 2009 của Hội đồng nhân dân tỉnh về mức hỗ trợ đóng bảo hiểm xã hội tự nguyện, bảo hiểm y tế cho cán bộ không chuyên trách xã, phường, thị trấn;",
+    "Theo đề nghị của Giám đốc Sở Nội vụ tại Tờ trình số 117/TTr-SNV ngày 15/01/2018."
+  ],
+  "legal_effect": {
+    "effective_from": "2018-02-15",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý. Điều 1 quy định bãi bỏ một phần Quy định ban hành kèm theo Quyết định số 02/2010/QĐ-UBND kể từ ngày 01 tháng 01 năm 2018; Điều 2 quy định Quyết định này có hiệu lực từ ngày 15 tháng 02 năm 2018.",
+    "supersedes": [
+      "Điều 4, Điều 5, Điều 6 và Khoản 1, 2 Điều 8 Chương II Quy định về thực hiện mức hỗ trợ đóng bảo hiểm xã hội tự nguyện, bảo hiểm y tế cho cán bộ không chuyên trách xã, phường, thị trấn trên địa bàn tỉnh Quảng Nam ban hành kèm theo Quyết định số 02/2010/QĐ-UBND ngày 19 tháng 01 năm 2010 của UBND tỉnh Quảng Nam"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2018-01-31",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601.",
+        "source_text": "ngày 31 tháng 01 năm 2018"
+      },
+      {
+        "normalized_text": "2018-02-15",
+        "reason": "Chuyển ngày có hiệu lực tại Điều 2 sang định dạng ISO 8601.",
+        "source_text": "ngày 15 tháng 02 năm 2018"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Cụm ngày tháng có dấu hiệu lỗi gõ: lặp từ 'tháng' trước năm; giữ nguyên văn.",
+        "source_text": "ngày 22 tháng 6 tháng 2015"
+      },
+      {
+        "note": "Thời điểm bãi bỏ tại Điều 1 sớm hơn ngày ban hành và ngày có hiệu lực tại Điều 2; giữ nguyên các mốc thời gian nguồn.",
+        "source_text": "kể từ ngày 01 tháng 01 năm 2018."
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ghi 'ngày 22 tháng 6 tháng 2015', có dấu hiệu lỗi gõ; đã giữ nguyên văn.",
+      "Điều 1 quy định bãi bỏ từ ngày 01 tháng 01 năm 2018, sớm hơn ngày ban hành 31 tháng 01 năm 2018 và ngày có hiệu lực 15 tháng 02 năm 2018.",
+      "Nguồn không có dòng ký (kiểu \"(Đã ký)\"); signature.signed_status = null."
+    ]
+  },
+  "recipients": [
+    "Như Điều 3;",
+    "Bộ Nội vụ;",
+    "Cục Kiểm tra VBQPPL- Bộ Tư pháp;",
+    "TT.Tỉnh ủy, HĐND tỉnh;",
+    "Chủ tịch, các PCT UBND tỉnh;",
+    "UBMTTQVN, các đoàn thể tỉnh;",
+    "Ban TCTU, VPTU, VP HĐND tỉnh;",
+    "Sở Tư pháp;",
+    "Cổng Thông tin điện tử tỉnh;",
+    "Lưu VT, NC."
+  ],
+  "sample_id": "hg_059",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": null,
+    "signer_name": "Đinh Văn Thu"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "128759"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "BÃI BỎ CÁC QUY ĐỊNH VỀ THỰC HIỆN MỨC HỖ TRỢ ĐÓNG BẢO HIỂM XÃ HỘI TỰ NGUYỆN, BẢO HIỂM Y TẾ CHO CÁN BỘ KHÔNG CHUYÊN TRÁCH XÃ, PHƯỜNG, THỊ TRẤN TRÊN ĐỊA BÀN TỈNH QUẢNG NAM BAN HÀNH KÈM THEO QUYẾT ĐỊNH SỐ 02/2010/QĐ-UBND NGÀY 19 THÁNG 01 NĂM 2010 CỦA UBND TỈNH QUẢNG NAM"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Bãi bỏ Quyết định số 2041/2005/QĐ-UBND ngày 30 tháng 9 năm 2005 về việc Ban hành \"Quy định về quản lý, kinh doanh cung ứng và sử dụng vật liệu nổ công nghiệp trên địa bàn tỉnh Thái Nguyên\".",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Việc quản lý, kinh doanh cung ứng và sử dụng vật liệu nổ công nghiệp trên địa bàn tỉnh Thái Nguyên được thực hiện theo đúng các Quy định tại Nghị định số 39/2009/NĐ-CP ngày 23 tháng 4 năm 2009 của Chính phủ và Thông tư số 23/2009/TT-BCT ngày 11 tháng 8 năm 2009 của Bộ Công Thương quy định chi tiết một số điều của Nghị định số 39/2009/NĐ-CP ngày 23 tháng 4 năm 2009 về vật liệu nổ công nghiệp.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Chánh Văn phòng UBND tỉnh, Thủ trưởng các Sở, ngành: Công Thương, Lao động Thương binh và Xã hội, Tư pháp, Công an tỉnh Thái Nguyên; Chủ tịch UBND các huyện, thành phố, thị xã và các đơn vị có liên quan chịu trách nhiệm thi hành Quyết định này./."
+        }
+      ],
+      "heading": "Quyết định này có hiệu lực sau 10 ngày kể từ ngày ký.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "34/2009/QĐ-UBND",
+    "issue_date": "2009-11-27",
+    "issue_date_text": "Thái Nguyên, ngày 27 tháng 11 năm 2009",
+    "issue_place": "Thái Nguyên",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH THÁI NGUYÊN",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Hội đồng nhân dân và Ủy ban nhân dân ngày 26/11/2003;",
+    "Xét đề nghị của Sở Công Thương tỉnh Thái Nguyên tại Tờ trình số 826/TTr-SCT ngày 10/11/2009,"
+  ],
+  "legal_effect": {
+    "effective_from": "2009-12-07",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý. Ngày có hiệu lực được tính từ quy định tại Điều 3: sau 10 ngày kể từ ngày ký 27/11/2009.",
+    "supersedes": [
+      "Quyết định số 2041/2005/QĐ-UBND ngày 30 tháng 9 năm 2005"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2009-11-27",
+        "reason": "Chuyển ngày ký sang định dạng ISO 8601.",
+        "source_text": "Thái Nguyên, ngày 27 tháng 11 năm 2009"
+      },
+      {
+        "normalized_text": "2009-12-07",
+        "reason": "Tính ngày có hiệu lực bằng cách cộng 10 ngày vào ngày ký 27/11/2009.",
+        "source_text": "Quyết định này có hiệu lực sau 10 ngày kể từ ngày ký."
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": []
+  },
+  "recipients": [],
+  "sample_id": "hg_377",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Hoàng Quốc Vượng"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "76538"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Bãi bỏ Quyết định số 2041/2005/QĐ-UBND ngày 30 tháng 9 năm 2005 của Ủy ban nhân dân tỉnh Thái Nguyên"
+  }
+}

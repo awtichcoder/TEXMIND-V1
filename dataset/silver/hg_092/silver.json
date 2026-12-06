@@ -1,0 +1,107 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Phòng Kinh tế có tư cách pháp nhân, có con dấu riêng, được mở tài khoản tại Kho bạc Nhà nước để hoạt động."
+        }
+      ],
+      "heading": "Nay thành lập Phòng Kinh tế thuộc Ủy ban nhân dân huyện Bình Chánh trên cơ sở sắp xếp lại tổ chức, bộ máy Phòng Nông nghiệp và Phát triển nông thôn.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chức năng, nhiệm vụ, quyền hạn, tổ chức bộ máy của Phòng Kinh tế được quy định tại Quy chế tổ chức và hoạt động của Phòng Kinh tế do Ủy ban nhân dân huyện Bình Chánh ban hành.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành sau 07 ngày, kể từ ngày ký. Bãi bỏ Quyết định số 12/2008/QĐ-UBND ngày 24 tháng 6 năm 2008 của Ủy ban nhân dân huyện Bình Chánh về thành lập Phòng Nông nghiệp và Phát triển nông thôn.",
+      "number": 3,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng Ủy ban nhân dân huyện, Trưởng Phòng Nội vụ, Trưởng Phòng Kinh tế, Thủ trưởng các cơ quan chuyên môn, đơn vị sự nghiệp thuộc Ủy ban nhân dân huyện, Chủ tịch Ủy ban nhân dân xã - thị trấn chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 4,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "13/2010/QĐ-UBND",
+    "issue_date": "2010-09-20",
+    "issue_date_text": "Bình Chánh, ngày 20 tháng 9 năm 2010",
+    "issue_place": "Bình Chánh",
+    "issuer": "ỦY BAN NHÂN DÂN HUYỆN BÌNH CHÁNH",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Hội đồng nhân dân và Ủy ban nhân dân ngày 26 tháng 11 năm 2003;",
+    "Căn cứ Nghị định số 14/2008/NĐ-CP ngày 04 tháng 02 năm 2008 của Chính phủ Quy định tổ chức các cơ quan chuyên môn thuộc Ủy ban nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh;",
+    "Căn cứ Quyết định số 62/2010/QĐ-UBND ngày 01 tháng 9 năm 2010 của Ủy ban nhân dân thành phố về tổ chức các cơ quan chuyên môn thuộc Ủy ban nhân dân huyện;",
+    "Xét đề nghị của Trưởng Phòng Nội vụ, tại Tờ trình số 300/TTr-NV ngày 14 tháng 9 năm 2010,"
+  ],
+  "legal_effect": {
+    "effective_from": "2010-09-27",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 12/2008/QĐ-UBND ngày 24 tháng 6 năm 2008 của Ủy ban nhân dân huyện Bình Chánh về thành lập Phòng Nông nghiệp và Phát triển nông thôn"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2010-09-20",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601.",
+        "source_text": "ngày 20 tháng 9 năm 2010"
+      },
+      {
+        "normalized_text": "2010-09-27",
+        "reason": "Tính ngày có hiệu lực từ ngày ký 2010-09-20 và thời hạn 07 ngày được nêu tại Điều 3.",
+        "source_text": "Quyết định này có hiệu lực thi hành sau 07 ngày, kể từ ngày ký."
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn không có dòng ký (kiểu \"(Đã ký)\"); signature.signed_status = null."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_092",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": null,
+    "signer_name": "Trần Trọng Tuấn"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "90959"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "VỀ THÀNH LẬP PHÒNG KINH TẾ THUỘC ỦY BAN NHÂN DÂN HUYỆN BÌNH CHÁNH"
+  }
+}

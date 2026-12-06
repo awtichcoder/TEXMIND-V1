@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hg_561",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "141657",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH QUẢNG TRỊ",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "document_number": "09/2020/QĐ-UBND",
+    "issue_place": "Quảng Trị",
+    "issue_date": "2020-04-06",
+    "issue_date_text": "Quảng Trị, ngày 06 tháng 4 năm 2020"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc bãi bỏ các văn bản quy phạm pháp luật do Ủy ban nhân dân tỉnh ban hành trong lĩnh vục Nội vụ"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19/6/2015;",
+    "Căn cứ Luật ban hành văn bán quy phạm pháp luật ngày 22/6/2015;",
+    "Căn cứ Nghị định sổ 34/2016/NĐ-CP ngày 14/5/2016 của Chỉnh phù quy định chi tiết một so điều và biện pháp thi hành Luật ban hành văn bản quy phạm pháp luật;",
+    "Theo đề nghị của Giảm đốc Sở Nội vụ tại Tờ trình sổ 227/TTr-SNV ngày 27/4/2020."
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Bãi bỏ toàn bộ các văn bàn quy phạm pháp luật do ủy ban nhân dân tình ban hành trong lĩnh vực Nội vụ sau đây:",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Quyết định số 3572/2004/QĐ-UB ngày 16/12/2004 về việc áp dụng cơ chế 1 cửa tại UBND xã, phường, thị trấn trên địa bàn tỉnh."
+        },
+        {
+          "number": "2",
+          "text": "Quyết định số 852/2005/QĐ-UBND ngày 07/5/2005 về ban hành quy định tiếp nhận, giải quyết hồ sơ theo cơ chế một cửa tại UBND xã, phường, thị trấn."
+        },
+        {
+          "number": "3",
+          "text": "Quyết định sổ 464/2004/QĐ-UBND ngày 05/3/2004 của UBND tỉnh Quảng Trị về việc ban hành quy chế tổ chức hoạt động cùa Trạm Kiểm soát liên hợp Tân Hợp - Hướng Hoá, tỉnh Quảng Trị."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Quyết định này có hiệu lực kế từ ngày 16 tháng 4 năm 2020.",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Chánh Văn phòng Ủy ban nhân dân tỉnh, Giám đốc Sở Nội vụ, Giám đốc các sở, Chù tịch UBND huyện, thị xã, thành phố, xã, phường, thị trấn, Thủ trưởng các đơn vị có liên quan chịu trách nhiệm thi hành quyết định này./."
+        }
+      ],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT.CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Hà Sỹ Đồng"
+  },
+  "legal_effect": {
+    "effective_from": "2020-04-16",
+    "supersedes": [
+      "Quyết định số 3572/2004/QĐ-UB ngày 16/12/2004 về việc áp dụng cơ chế 1 cửa tại UBND xã, phường, thị trấn trên địa bàn tỉnh.",
+      "Quyết định số 852/2005/QĐ-UBND ngày 07/5/2005 về ban hành quy định tiếp nhận, giải quyết hồ sơ theo cơ chế một cửa tại UBND xã, phường, thị trấn.",
+      "Quyết định sổ 464/2004/QĐ-UBND ngày 05/3/2004 của UBND tỉnh Quảng Trị về việc ban hành quy chế tổ chức hoạt động cùa Trạm Kiểm soát liên hợp Tân Hợp - Hướng Hoá, tỉnh Quảng Trị."
+    ],
+    "review_note": "Kết quả trích xuất chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 06 tháng 4 năm 2020",
+        "normalized_text": "2020-04-06",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601 cho trường issue_date."
+      },
+      {
+        "source_text": "ngày 16 tháng 4 năm 2020",
+        "normalized_text": "2020-04-16",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601 cho trường effective_from."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "Theo đề nghị của Giảm đốc Sở Nội vụ tại Tờ trình sổ 227/TTr-SNV ngày 27/4/2020.",
+        "note": "Ngày Tờ trình 27/4/2020 sau ngày ban hành 06/4/2020 và ngày có hiệu lực 16/4/2020 được ghi trong nguồn; giữ nguyên, không suy đoán ngày đúng."
+      },
+      {
+        "source_text": "lĩnh vục; văn bán; sổ; Chỉnh phù; một so; Giảm đốc; văn bàn; ủy ban nhân dân tình; cùa; kế từ; Chù tịch",
+        "note": "Các cụm từ nghi lỗi gõ hoặc OCR trong nguồn; đã giữ nguyên tại các trường nội dung tương ứng."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Ngày Tờ trình 27/4/2020 sau ngày ban hành 06/4/2020 và ngày có hiệu lực 16/4/2020; đã giữ nguyên dữ liệu nguồn.",
+      "Nguồn có các cụm từ nghi lỗi gõ hoặc OCR: 'lĩnh vục', 'văn bán', 'sổ', 'Chỉnh phù', 'một so', 'Giảm đốc', 'văn bàn', 'ủy ban nhân dân tình', 'cùa', 'kế từ', 'Chù tịch'; đã giữ nguyên nội dung."
+    ]
+  }
+}

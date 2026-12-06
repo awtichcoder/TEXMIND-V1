@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_555",
+  "source_id": "11713",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 472,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "Thủ tướng Chính phủ"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 100/2009/QĐ-TTg Về việc ban hành Quy chế hoạt động của khu phi thuế quan trong khu kinh tế, khu kinh tế cửa khẩu",
+    "document_number": "100/2009/QĐ-TTg",
+    "issuing_date": "30/07/2009",
+    "issuer": "Thủ tướng Chính phủ"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_555.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 1665
+}

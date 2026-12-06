@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_401",
+  "source_id": "178074",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1935,
+  "source_features": {
+    "table": true,
+    "appendix": false,
+    "recipients": false,
+    "nested": true,
+    "dashes": true,
+    "issuer": "UBND tỉnh Bến Tre"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 32/2025/QĐ-UBND Về việc ban hành khung giá thuê nhà ở xã hội theo dự án được đầu tư xây dựng không bằng vốn đầu tư công, nguồn tài chính công đoàn; nhà ở xã hội do cá nhân tự đầu tư xây dựng và khung giá cho thuê nhà lưu trú công nhân trong khu công nghiệp trên địa bàn tỉnh Bến Tre",
+    "document_number": "32/2025/QĐ-UBND",
+    "issuing_date": "30/05/2025",
+    "issuer": "UBND tỉnh Bến Tre"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_401.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 4915
+}

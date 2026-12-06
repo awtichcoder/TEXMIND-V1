@@ -19,5 +19,9 @@
   },
   "hf_files": {
     "clean_text": "dataset/hf_quyet_dinh/clean_text/qd_078.txt"
-  }
+  },
+  "silver_status": "rejected_quality",
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2777,
+  "rejected_reason": "không nguyên văn: title.subject = \"Không có dòng trích yếu riêng trong nguồn\""
 }

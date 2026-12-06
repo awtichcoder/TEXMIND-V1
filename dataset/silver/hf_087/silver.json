@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_087",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "129540",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH THANH HÓA",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "20/2018/QĐ-UBND",
+    "issue_place": "Thanh Hóa",
+    "issue_date": "2018-06-05",
+    "issue_date_text": "Thanh Hóa, ngày 05 tháng 6 năm 2018"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Quy định đơn giá thuê đất để xây dựng công trình ngầm, đơn giá thuê đất đối với đất có mặt nước trên địa bàn tỉnh Thanh Hóa"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19/6/2015;",
+    "Căn cứ Luật Đất đai ngày 29/11/2013;",
+    "Căn cứ Nghị định số 43/2014/NĐ-CP ngày 15/5/2014 của Chính phủ quy định chi tiết thi hành một số điều của Luật Đất đai;",
+    "Căn cứ Nghị định số 46/2014/NĐ-CP ngày 15/5/2014 của Chính phủ quy định về thu tiền thuê đất, thuê mặt nước; Nghị định số 35/2017/NĐ-CP ngày 03/4/2017 của Chính phủ quy định về thu tiền sử dụng đất, thu tiền thuê đất, thuê mặt nước trong khu kinh tế, khu công nghệ cao;",
+    "Theo đề nghị của Sở Tài chính tại Tờ trình số 970/TTr-STC-QLCS ngày 23/3/2018 về việc đề nghị ban hành đơn giá thuê đất để xây dựng công trình ngầm, đơn giá thuê đất đối với đất có mặt nước trên địa bàn tỉnh Thanh Hoá; Công văn số 1620/STC-QLCSGC ngày 08/5/2018 về việc hoàn chỉnh dự thảo Quyết định quy định đơn giá thuê đất để xây dựng công trình ngầm, đơn giá thuê đất đối với đất có mặt nước trên địa bàn tỉnh Thanh Hoá."
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Quy định đơn giá thuê đất để xây dựng công trình ngầm, đơn giá thuê đất đối với đất có mặt nước trên địa bàn tỉnh Thanh Hóa, cụ thể như sau:",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Đối tượng áp dụng",
+          "children": [
+            {
+              "number": "-",
+              "text": "Tổ chức kinh tế, tổ chức sự nghiệp công lập tự chủ tài chính (đơn vị sự nghiệp công lập tự bảo đảm toàn bộ chi phí hoạt động thường xuyên), đơn vị vũ trang nhân dân, tổ chức nước ngoài có chức năng ngoại giao, doanh nghiệp có vốn đầu tư nước ngoài, người Việt Nam định cư ở nước ngoài, hộ gia đình, cá nhân được Nhà nước cho thuê đất, thuê mặt nước; công nhận quyền sử dụng đất thuộc trường hợp phải nộp tiền thuê đất theo quy định của Luật Đất đai và Nghị định số 46/2014/NĐ-CP ."
+            },
+            {
+              "number": "-",
+              "text": "Các cơ quan, tổ chức, cá nhân khác có liên quan."
+            }
+          ]
+        },
+        {
+          "number": "2",
+          "text": "Đơn giá thuê đất để xây dựng công trình ngầm, đơn giá thuê đất đối với đất có mặt nước như sau:",
+          "children": [
+            {
+              "number": "2. 1",
+              "text": "Đơn giá thuê đất để xây dựng công trình ngầm",
+              "children": [
+                {
+                  "number": "a",
+                  "text": "Đơn giá thuê đất để xây dựng công trình ngầm (không phải là phần ngầm của công trình xây dựng trên mặt đất) theo qui định của Luật Đất đai như sau:",
+                  "children": [
+                    {
+                      "number": "-",
+                      "text": "Đối với trường hợp thuê đất trả tiền thuê đất hàng năm: Đơn giá bằng 30% đơn giá thuê đất trên bề mặt với hình thức thuê đất trả tiền thuê đất hàng năm có cùng mục đích sử dụng;"
+                    },
+                    {
+                      "number": "-",
+                      "text": "Đối với trường hợp thuê đất trả tiền thuê đất một lần cho cả thời gian thuê: Đơn giá bằng 30% đơn giá thuê đất trên bề mặt với hình thức thuê đất trả tiền một lần cho cả thời gian thuê có cùng mục đích sử dụng và thời hạn sử dụng đất."
+                    }
+                  ]
+                },
+                {
+                  "number": "b",
+                  "text": "Đối với đất xây dựng công trình ngầm gắn với phần ngầm công trình xây dựng trên mặt đất mà có phần diện tích xây dựng công trình ngầm vượt ra ngoài phần diện tích đất trên bề mặt có thu tiền thuê đất thì số tiền thuê đất phải nộp của phần diện tích vượt thêm này được xác định theo quy định tại điểm a mục này."
+                }
+              ]
+            },
+            {
+              "number": "2. 2",
+              "text": "Đơn giá thuê đất đối với đất có mặt nước thuộc nhóm đất quy định tại Điều 10 Luật Đất đai",
+              "children": [
+                {
+                  "number": "a",
+                  "text": "Đối với phần diện tích đất có mặt nước thì đơn giá thuê đất trả tiền thuê đất hàng năm, đơn giá thuê đất trả tiền thuê đất một lần cho cả thời gian thuê bằng 50% đơn giá thuê đất trả tiền thuê đất hàng năm, đơn giá thuê đất trả tiền thuê đất một lần cho cả thời gian thuê của loại đất có vị trí liền kề có cùng mục đích sử dụng."
+                },
+                {
+                  "number": "b",
+                  "text": "Trường hợp do biến động thường xuyên của mức nước mà không thể xác định được chính xác phần diện tích đất, phần diện tích mặt nước tại thời điểm được Nhà nước cho thuê thì phần diện tích mặt nước được xác định theo mức bình quân trong năm làm cơ sở tính tiền thuê đối với phần diện tích này."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Điều khoản chuyển tiếp.",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Đối với các dự án đã được UBND tỉnh cho thuê đất để xây dựng công trình ngầm, cho thuê đất đối với đất có mặt nước trước ngày Quyết định này có hiệu lực nhưng chưa được xác định đơn giá thuê đất để xây dựng công trình ngầm, đơn giá thuê đất đối với đất có mặt nước thì được xác định theo quy định này."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày 15/6/2018.",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Chánh Văn phòng UBND tỉnh, Giám đốc các Sở: Tài chính, Kế hoạch và Đầu tư, Tài nguyên và Môi trường, Xây dựng, Tư pháp; Cục trưởng Cục Thuế tỉnh Thanh Hoá, Giám đốc Kho bạc Nhà nước tỉnh Thanh Hoá; Trưởng Ban quản lý Khu kinh tế Nghi Sơn và các khu công nghiệp; Chủ tịch UBND các huyện, thị xã, thành phố; Thủ trưởng các ngành, đơn vị và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành quyết định này./."
+        }
+      ],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "kt. chủ tịch",
+    "position": "phó chủ tịch",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Lê Thị Thìn"
+  },
+  "legal_effect": {
+    "effective_from": "2018-06-15",
+    "supersedes": [],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 05 tháng 6 năm 2018",
+        "normalized_text": "2018-06-05",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      },
+      {
+        "source_text": "ngày 15/6/2018",
+        "normalized_text": "2018-06-15",
+        "reason": "Chuẩn hóa ngày có hiệu lực sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "2. 1. Đơn giá thuê đất để xây dựng công trình ngầm",
+        "note": "Ký hiệu mục con có khoảng trắng ('2. 1.', '2. 2.'); number giữ nguyên dạng '2. 1', '2. 2'."
+      },
+      {
+        "source_text": "kt. chủ tịch",
+        "note": "Dòng ủy quyền và chức danh ký viết thường; giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "Nghị định số 46/2014/NĐ-CP .",
+        "note": "Có khoảng trắng thừa trước dấu chấm; giữ nguyên theo nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Dòng 'kt. chủ tịch' và 'phó chủ tịch' viết thường trong nguồn.",
+      "Ký hiệu mục '2. 1.', '2. 2.' có khoảng trắng."
+    ]
+  }
+}

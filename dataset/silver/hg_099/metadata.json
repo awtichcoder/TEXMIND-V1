@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_099",
+  "source_id": "105138",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 771,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": true,
+    "issuer": "UBND tỉnh Bến Tre"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 789/QĐ-UBND về việc Ban hành bảng quy định về giá các loại đất",
+    "document_number": "789/QĐ-UBND",
+    "issuing_date": "31/07/1995",
+    "issuer": "UBND tỉnh Bến Tre"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_099.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2249
+}

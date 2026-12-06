@@ -1,0 +1,38 @@
+{
+  "sample_id": "hf_128",
+  "source_id": "148610",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 867,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND Tỉnh Vĩnh Long"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 16/2021/QĐ-UBND Bãi bỏ Quyết định số 16/2009/QĐ-UBND ngày 23 tháng 9 năm 2009 của Ủy ban nhân dân tỉnh Vĩnh Long Quy định về quy trình thực hiện cơ chế một cửa liên thông phối hợp giữa các cơ quan có thẩm quyền giải quyết các thủ tục hành chính trên lĩnh vực đất đai, người có công với Cách mạng tại UBND xã, phường, thị trấn thuộc huyện Trà Ôn và thành phố Vĩnh Long",
+    "document_number": "16/2021/QĐ-UBND",
+    "issuing_date": "08/07/2021",
+    "issuer": "UBND Tỉnh Vĩnh Long"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_2/clean_text/hf_128.txt"
+  },
+  "extracted_by": "claude-opus-5-5 (Claude Code)",
+  "extracted_on": "2026-11-24",
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2327
+}

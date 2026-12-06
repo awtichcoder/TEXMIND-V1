@@ -1,0 +1,36 @@
+{
+  "sample_id": "hf_133",
+  "source_id": "170813",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 896,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND tỉnh Thừa Thiên Huế"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 79/2024/QĐ-UBND Bãi bỏ Quyết định số 82/2019/QĐ-UBND ngày 26 tháng 12 năm 2019 của Ủy ban nhân dân tỉnh Thừa Thiên Huế ban hành Quy định quy trình xử lý tài sản bị tịch thu thuộc phạm vi quản lý của tỉnh Thừa Thiên Huế",
+    "document_number": "79/2024/QĐ-UBND",
+    "issuing_date": "24/10/2024",
+    "issuer": "UBND tỉnh Thừa Thiên Huế"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_2/clean_text/hf_133.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2492
+}

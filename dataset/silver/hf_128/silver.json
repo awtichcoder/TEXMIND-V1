@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_128",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "148610",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH VĨNH LONG",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "16/2021/QĐ-UBND",
+    "issue_place": "Vĩnh Long",
+    "issue_date": "2021-07-08",
+    "issue_date_text": "Vĩnh Long, ngày 08 tháng 7 năm 2021"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Bãi bỏ Quyết định số 16/2009/QĐ-UBND ngày 23 tháng 9 năm 2009 của Ủy ban nhân dân tỉnh Vĩnh Long Quy định về quy trình thực hiện cơ chế một cửa liên thông phối hợp giữa các cơ quan có thẩm quyền giải quyết các thủ tục hành chính trên lĩnh vực đất đai, người có công với Cách mạng tại UBND xã, phường, thị trấn thuộc huyện Trà Ôn và thành phố Vĩnh Long"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Chính quyền địa phương ngày 19 tháng 6 năm 2015;",
+    "Căn cứ Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức Chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+    "Căn cứ Luật ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật ban hành văn bản quy phạm pháp luật ngày 18 tháng 6 năm 2020;",
+    "Căn cứ Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số Điều và biện pháp thi hành Luật ban hành văn bản quy phạm pháp luật;",
+    "Căn cứ Nghị định số 61/2018/NĐ-CP ngày 23 tháng 4 năm 2018 của Chính phủ về thực hiện cơ chế một cửa, một cửa liên thông trong giải quyết thủ tục hành chính;",
+    "Căn cứ Thông tư số 01/2018/TT-VPCP ngày 23 tháng 11 năm 2018 của Văn phòng Chính phủ hướng dẫn thi hành một số quy định của Nghị định số 61/2018/NĐ-CP;",
+    "Theo đề nghị của Văn phòng UBND tỉnh tại Tờ trình số 803/TTr-VPUBND ngày 17/6/2021."
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Bãi bỏ Quyết định số 16/2009/QĐ-UBND ngày 23 tháng 9 năm 2009 của Ủy ban nhân dân tỉnh Vĩnh Long Quy định về quy trình thực hiện cơ chế một cửa liên thông phối hợp giữa các cơ quan có thẩm quyền giải quyết các thủ tục hành chính trên lĩnh vực đất đai, người có công với Cách mạng tại UBND xã, phường, thị trấn thuộc huyện Trà Ôn và thành phố Vĩnh Long.",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Lý do: Không còn phù hợp với quy định hiện hành."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Điều khoản thi hành",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc Sở Lao động - Thương binh và Xã hội; Giám đốc Sở Tài nguyên và Môi trường; Chủ tịch Ủy ban nhân dân huyện Trà Ôn; Chủ tịch UBND thành phố Vĩnh Long; Chủ tịch UBND cấp xã thuộc huyện Trà Ôn, thành phố Vĩnh Long và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này."
+        },
+        {
+          "number": null,
+          "text": "Quyết định có hiệu lực thi hành kể từ ngày 19 tháng 7 năm 2021./."
+        }
+      ],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Lê Quang Trung"
+  },
+  "legal_effect": {
+    "effective_from": "2021-07-19",
+    "supersedes": [
+      "Quyết định số 16/2009/QĐ-UBND ngày 23 tháng 9 năm 2009 của Ủy ban nhân dân tỉnh Vĩnh Long"
+    ],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 08 tháng 7 năm 2021",
+        "normalized_text": "2021-07-08",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      },
+      {
+        "source_text": "ngày 19 tháng 7 năm 2021",
+        "normalized_text": "2021-07-19",
+        "reason": "Chuẩn hóa ngày có hiệu lực sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "passed",
+    "warnings": []
+  }
+}

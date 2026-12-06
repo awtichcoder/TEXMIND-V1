@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_335",
+  "source_id": "172195",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1799,
+  "source_features": {
+    "table": true,
+    "appendix": false,
+    "recipients": false,
+    "nested": true,
+    "dashes": false,
+    "issuer": "UBND Tỉnh Ninh Bình"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 99/2024/QĐ-UBND Quy định tỷ lệ phần trăm (%) tính đơn giá thuê đất, tỷ lệ phần trăm (%) thu đối với đất xây dựng công trình ngầm, đất có mặt nước trên địa bàn tỉnh Ninh Bình",
+    "document_number": "99/2024/QĐ-UBND",
+    "issuing_date": "20/11/2024",
+    "issuer": "UBND Tỉnh Ninh Bình"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_335.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 4443
+}

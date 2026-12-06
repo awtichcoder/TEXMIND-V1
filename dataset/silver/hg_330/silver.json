@@ -1,0 +1,122 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Bãi bỏ toàn bộ các quyết định sau đây:"
+        },
+        {
+          "children": [],
+          "number": "1",
+          "text": "Quyết định số 40/2014/QĐ-UBND ngày 31 tháng 12 năm 2014 của Ủy ban nhân dân tỉnh Yên Bái ban hành Quy chế tổ chức xét tôn vinh danh hiệu và trao giải thưởng cho doanh nhân và doanh nghiệp tiêu biểu tỉnh Yên Bái."
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "Quyết định số 06/2017/QĐ-UBND ngày 20 tháng 4 năm 2017 của Ủy ban nhân dân tỉnh Yên Bái quy định một số nội dung trong công tác quản lý điểm truy cập Internet công cộng và điểm truy cập dịch vụ trò chơi điện tử công cộng trên địa bàn tỉnh Yên Bái."
+        },
+        {
+          "children": [],
+          "number": "3",
+          "text": "Quyết định số 35/2018/QĐ-UBND ngày 14 tháng 12 năm 2018 của Ủy ban nhân dân tỉnh Yên Bái ban hành Quy định quản lý nhiệm vụ khoa học và công nghệ có sử dụng ngân sách nhà nước trên địa bàn tỉnh Yên Bái."
+        }
+      ],
+      "heading": "Bãi bỏ toàn bộ các quyết định",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Quyết định này có hiệu lực từ ngày 29 tháng 5 năm 2025."
+        }
+      ],
+      "heading": "Điều khoản thi hành",
+      "number": 2,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "Ủy ban nhân dân tỉnh ban hành Quyết định bãi bỏ các quyết định của Ủy ban nhân dân tỉnh Yên Bái.",
+  "header": {
+    "document_number": "26/2025/QĐ-UBND",
+    "issue_date": "2025-05-29",
+    "issue_date_text": "Yên Bái, ngày 29 tháng 5 năm 2025",
+    "issue_place": "Yên Bái",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH YÊN BÁI",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 02 năm 2025;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 19 tháng 02 năm 2025;",
+    "Căn cứ Nghị định số 78/2025/NĐ-CP ngày 01 tháng 4 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Ban hành văn bản quy phạm pháp luật;",
+    "Theo đề nghị của Giám đốc Sở Tư pháp tại Tờ trình số 716/TTr-STP ngày 19 tháng 5 năm 2025;"
+  ],
+  "legal_effect": {
+    "effective_from": "2025-05-29",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 40/2014/QĐ-UBND ngày 31 tháng 12 năm 2014 của Ủy ban nhân dân tỉnh Yên Bái",
+      "Quyết định số 06/2017/QĐ-UBND ngày 20 tháng 4 năm 2017 của Ủy ban nhân dân tỉnh Yên Bái",
+      "Quyết định số 35/2018/QĐ-UBND ngày 14 tháng 12 năm 2018 của Ủy ban nhân dân tỉnh Yên Bái"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2025-05-29",
+        "reason": "Biểu diễn ngày ban hành và ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "ngày 29 tháng 5 năm 2025"
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": []
+  },
+  "recipients": [
+    "Chính phủ;",
+    "Cục Kiểm tra văn bản và Quản lý xử lý vi phạm hành chính - Bộ Tư pháp;",
+    "TT. Tỉnh ủy;",
+    "TT. HĐND tỉnh;",
+    "Đoàn đại biểu Quốc hội tỉnh;",
+    "Chủ tịch, các Phó CT.UBND tỉnh;",
+    "Các sở, ban, ngành, đoàn thể tỉnh;",
+    "UBND các huyện, thị xã, thành phố;",
+    "Văn phòng UBND tỉnh (đăng công báo);",
+    "Lưu: VT, KGVX, KT, NC (Th)."
+  ],
+  "sample_id": "hg_330",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Nguyễn Tuấn Anh"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "177871"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "BÃI BỎ CÁC QUYẾT ĐỊNH CỦA ỦY BAN NHÂN DÂN TỈNH YÊN BÁI"
+  }
+}

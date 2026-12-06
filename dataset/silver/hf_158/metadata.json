@@ -1,0 +1,38 @@
+{
+  "sample_id": "hf_158",
+  "source_id": "21522",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 536,
+  "source_features": {
+    "table": false,
+    "appendix": true,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "Bộ Công nghiệp"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 94/2003/QĐ-BCN Về việc giao kế hoạch năm 2003 cho Công ty Da giầy Việt Nam",
+    "document_number": "94/2003/QĐ-BCN",
+    "issuing_date": "27/05/2003",
+    "issuer": "Bộ Công nghiệp"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_2/clean_text/hf_158.txt"
+  },
+  "extracted_by": "claude-opus-5-5 (Claude Code)",
+  "extracted_on": "2026-11-24",
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 1712
+}

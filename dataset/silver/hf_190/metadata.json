@@ -1,0 +1,38 @@
+{
+  "sample_id": "hf_190",
+  "source_id": "168262",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1199,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": true,
+    "nested": false,
+    "dashes": true,
+    "issuer": "UBND Tỉnh Cao Bằng"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 19/2024/QĐ-UBND Bãi bỏ Quyết định số 43/2015/QĐ-UBND ngày 22 tháng 12 năm 2015 của Ủy ban nhân dân tỉnh ban hành Quy định một số định mức xây dựng dự toán kinh phí đối với các nhiệm vụ khoa học và công nghệ có sử dụng ngân sách nhà nước trên địa bàn tỉnh Cao Bằng",
+    "document_number": "19/2024/QĐ-UBND",
+    "issuing_date": "05/07/2024",
+    "issuer": "UBND Tỉnh Cao Bằng"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_2/clean_text/hf_190.txt"
+  },
+  "extracted_by": "claude-opus-5-5 (Claude Code)",
+  "extracted_on": "2026-11-24",
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2997
+}

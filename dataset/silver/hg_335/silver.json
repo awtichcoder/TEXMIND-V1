@@ -1,0 +1,231 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [
+            {
+              "children": [],
+              "number": "a",
+              "text": "Cơ quan nhà nước thực hiện việc quản lý, tính, thu tiền thuê đất."
+            },
+            {
+              "children": [],
+              "number": "b",
+              "text": "Người sử dụng đất theo quy định tại Điều 4 Luật Đất đai được Nhà nước cho thuê đất, cho phép chuyển mục đích sử dụng đất, gia hạn sử dụng đất, điều chỉnh thời hạn sử dụng đất, điều chỉnh quyết định cho thuê đất, điều chỉnh quy hoạch chi tiết, cho phép chuyển hình thức sử dụng đất, công nhận quyền sử dụng đất mà thuộc trường hợp phải nộp tiền thuê đất."
+            },
+            {
+              "children": [],
+              "number": "c",
+              "text": "Các đối tượng khác liên quan đến việc tính, thu, nộp, quản lý tiền thuê đất."
+            }
+          ],
+          "number": "1",
+          "text": "Đối tượng áp dụng"
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "Tỷ lệ phần trăm (%) tính đơn giá thuê đất trả tiền hằng năm không thông qua hình thức đấu giá trên địa bàn tỉnh Ninh Bình theo quy định tại điểm a khoản 1 Điều 26 Nghị định số 103/2024/NĐ-CP ngày 30 tháng 7 của Chính phủ, cụ thể:"
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "number": null,
+              "text": "Đơn giá thuê đất đối với đất được Nhà nước cho thuê để xây dựng công trình ngầm (không phải là phần ngầm của công trình xây dựng trên mặt đất) theo quy định tại khoản 1 Điều 120 Luật Đất đai được tính như sau:"
+            },
+            {
+              "children": [],
+              "number": "a",
+              "text": "Trường hợp thuê đất trả tiền thuê đất hằng năm, đơn giá thuê đất được tính bằng 30% của đơn giá thuê đất trên bề mặt với hình thức thuê đất trả tiền thuê đất hằng năm có cùng mục đích sử dụng đất."
+            },
+            {
+              "children": [],
+              "number": "b",
+              "text": "Trường hợp thuê đất trả tiền thuê đất một lần cho cả thời gian thuê, đơn giá thuê đất được tính bằng 30% của đơn giá thuê đất trên bề mặt với hình thức thuê đất trả tiền thuê đất một lần cho cả thời gian thuê có cùng mục đích sử dụng và thời hạn sử dụng đất."
+            }
+          ],
+          "number": "3",
+          "text": "Đơn giá thuê đất đối với đất xây dựng công trình ngầm trên địa bàn tỉnh Ninh Bình theo quy định tại điểm c khoản 2 Điều 27 Nghị định 103/2024/NĐ-CP."
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "number": null,
+              "text": "Đơn giá thuê đất trả tiền thuê đất hằng năm, đơn giá thuê đất trả tiền thuê đất một lần cho cả thời gian thuê được tính bằng 50% của đơn giá thuê đất hằng năm hoặc đơn giá thuê đất trả tiền một lần cho cả thời gian thuê của loại đất có vị trí liền kề với giả định có cùng mục đích sử dụng đất và thời hạn sử dụng đất với phần diện tích đất có mặt nước."
+            }
+          ],
+          "number": "4",
+          "text": "Đơn giá thuê đất đối với đất có mặt nước trên địa bàn tỉnh Ninh Bình theo quy định tại khoản 3 Điều 28 Nghị định 103/2024/NĐ-CP ngày 30 tháng 7 năm 2024 của Chính phủ."
+        }
+      ],
+      "heading": "Quy định tỷ lệ phần trăm (%) tính đơn giá thuê đất, tỷ lệ phần trăm (%) thu đối với đất xây dựng công trình ngầm, đất có mặt nước trên địa bàn tỉnh Ninh Bình với những nội dung sau:",
+      "number": 1,
+      "related_table_ids": [
+        "table_1"
+      ]
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Các trường hợp thuê đất, thuê đất có mặt nước, thuê đất để xây dựng công trình ngầm trước ngày Quyết định này có hiệu lực thi hành và đang trong thời gian ổn định đơn giá thuê đất thì tiếp tục ổn định đơn giá thuê đất đến hết thời gian ổn định."
+        }
+      ],
+      "heading": "Điều khoản chuyển tiếp",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": "1",
+          "text": "Quyết định này có hiệu lực kể từ ngày 01 tháng 12 năm 2024 và thay thế Quyết định số 05/2015/QĐ-UBND ngày 11 tháng 3 năm 2015 của UBND tỉnh Ninh Bình Ban hành tỷ lệ phần trăm (%) tính đơn giá thuê đất trả tiền hàng năm không thông qua hình thức đấu giá; tỷ lệ phần trăm (%) để xác định đơn giá thuê đất xây dựng có mặt nước, đơn giá thuê đất xây dựng công trình ngầm trên địa bàn tỉnh Ninh Bình."
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "Chánh Văn phòng Ủy ban nhân dân tỉnh; Thủ trưởng các sở, ban, ngành; Chủ tịch Ủy ban nhân dân các huyện, thành phố; các tổ chức, hộ gia đình, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./."
+        }
+      ],
+      "heading": "Điều khoản thi hành",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [
+    {
+      "header_rows": [
+        [
+          "TT",
+          "Nội dung",
+          "Tỷ lệ phần trăm (%) tính đơn giá thuê đất"
+        ]
+      ],
+      "rows": [
+        [
+          "1",
+          "Đất thuộc khu vực các phường tại thành phố Ninh Bình",
+          "1,2"
+        ],
+        [
+          "2",
+          "Đất thuộc khu vực các phường tại thành phố Tam Điệp, khu vực các xã tại thành phố Ninh Bình và khu vực thị trấn các huyện",
+          "1,1"
+        ],
+        [
+          "3",
+          "Đất thuộc khu vực các xã còn lại (trừ các xã tại điểm 4 mục này)",
+          "1,0"
+        ],
+        [
+          "4",
+          "Đất thuộc khu vực các xã có điều kiện kinh tế xã hội khó khăn theo quy định của Chính phủ",
+          "0,5"
+        ],
+        [
+          "5",
+          "Đất tại các khu công nghiệp, cụm công nghiệp, tiểu thủ công nghiệp và làng nghề tập trung (trừ nội dung tại điểm 6 mục này)",
+          "0,75"
+        ],
+        [
+          "6",
+          "Đất tại các khu công nghiệp, cụm công nghiệp, tiểu thủ công nghiệp và làng nghề tập trung thuộc địa bàn có điều kiện kinh tế - xã hội khó khăn theo quy định của Chính phủ",
+          "0,5"
+        ],
+        [
+          "7",
+          "Đất sử dụng vào mục đích sản xuất nông nghiệp, lâm nghiệp, nuôi trồng thủy sản, làm muối.\n\nĐất sử dụng làm mặt bằng sản xuất kinh doanh của dự án thuộc lĩnh vực khuyến khích đầu tư theo quy định của Chính phủ",
+          "0,5"
+        ]
+      ],
+      "table_id": "table_1",
+      "title": "Tỷ lệ phần trăm (%) tính đơn giá thuê đất",
+      "unit": null
+    }
+  ],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "99/2024/QĐ-UBND",
+    "issue_date": "2024-11-20",
+    "issue_date_text": "Ninh Bình, ngày 20 tháng 11 năm 2024",
+    "issue_place": "Ninh Bình",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH NINH BÌNH",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015;",
+    "Căn cứ Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+    "Căn cứ Luật Đất đai ngày 18 tháng 01 năm 2024;",
+    "Căn cứ Luật sửa đổi, bổ sung một số điều của Luật Đất đai số 31/2024/QH15, Luật Nhà ở số 27/2023/QH15, Luật Kinh doanh bất động sản số 29/2023/QH15 và Luật Các tổ chức tín dụng số 32/2024/QH15 ngày 29 tháng 6 năm 2024;",
+    "Căn cứ Nghị định số 103/2024/NĐ-CP ngày 30 tháng 7 năm 2024 của Chính phủ Quy định về thu tiền sử dụng đất, tiền thuê đất;",
+    "Thực hiện Nghị quyết số 13/2024/NQ-HĐND ngày 30 tháng 10 năm 2024 của Hội đồng nhân dân tỉnh Ninh Bình về việc thông qua tỷ lệ phần trăm (%) tính đơn giá thuê đất, tỷ lệ phần trăm (%) thu đối với đất xây dựng công trình ngầm, đất có mặt nước trên địa bàn tỉnh Ninh Bình;",
+    "Theo đề nghị của Giám đốc Sở Tài chính tại Tờ trình số 183/TTr-STC ngày 13 tháng 11 năm 2024."
+  ],
+  "legal_effect": {
+    "effective_from": "2024-12-01",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 05/2015/QĐ-UBND ngày 11 tháng 3 năm 2015 của UBND tỉnh Ninh Bình"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2024-11-20",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "ngày 20 tháng 11 năm 2024"
+      },
+      {
+        "normalized_text": "2024-12-01",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "ngày 01 tháng 12 năm 2024"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Dẫn chiếu ngày ban hành nghị định thiếu năm; giữ nguyên văn nguồn.",
+        "source_text": "Nghị định số 103/2024/NĐ-CP ngày 30 tháng 7 của Chính phủ"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Điều 1, khoản 2 dẫn chiếu Nghị định số 103/2024/NĐ-CP ngày 30 tháng 7 nhưng không ghi năm; đã giữ nguyên văn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_335",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Trần Song Tùng"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "172195"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Quy định tỷ lệ phần trăm (%) tính đơn giá thuê đất, tỷ lệ phần trăm (%) thu đối với đất xây dựng công trình ngầm, đất có mặt nước trên địa bàn tỉnh Ninh Bình"
+  }
+}

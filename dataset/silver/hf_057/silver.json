@@ -1,0 +1,235 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_057",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "181788",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY ban NHÂN DÂN TỈNH Hà tĩnh",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "52/2025/QĐ-UBND",
+    "issue_place": "Hà Tĩnh",
+    "issue_date": "2025-09-04",
+    "issue_date_text": "Hà Tĩnh, ngày 04 tháng 9 năm 2025"
+  },
+  "title": {
+    "document_name": "QUY ẾT ĐỊNH",
+    "subject": "P hân cấp thực hiện nhiệm vụ cấp, cấp lại, gia hạn, thu hồi giấy phép lao động và giấy xác nhận không thuộc diện cấp giấy phép lao động đối với người lao động nước ngoài trên địa bàn tỉnh Hà Tĩnh"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 16/6/2025;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 19/02/2025; Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật ngày 25/6/2025;",
+    "Căn cứ Nghị định số 219/2025/NĐ-CP ngày 07/8/2025 của Chính phủ quy định về người lao động nước ngoài làm việc tại Việt Nam;",
+    "Theo đề nghị của Sở Nội vụ tại Tờ trình số 43/TTr-SNV ngày 30/8/2025 (sau khi tổng hợp ý kiến các cơ quan, đơn vị liên quan; ý kiến thẩm định của Sở Tư pháp tại Văn bản số 2501/BC-STP ngày 30/8/2025); ý kiến của Chủ tịch Ủy ban nhân dân tỉnh đồng ý chủ trương xây dựng văn bản quy phạm pháp luật theo trình tự, thủ tục rút gọn tại Văn bản số 6332/UBND-VX 2 ngày 22/8/2025 ý kiến biểu quyết thống nhất đồng ý của các Thành viên Ủy ban nhân dân tỉnh;"
+  ],
+  "enactment": "Ủy ban nhân dân tỉnh ban hành Quyết định phân cấp thực hiện nhiệm vụ cấp, cấp lại, gia hạn, thu hồi giấy phép lao động và giấy xác nhận không thuộc diện cấp giấy phép lao động đối với người lao động nước ngoài trên địa bàn tỉnh Hà Tĩnh.",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Phạm vi điều chỉnh và đối tượng áp dụng",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Phạm vi điều chỉnh: Quyết định phân cấp thực hiện nhiệm vụ cấp, cấp lại, gia hạn, thu hồi giấy phép lao động và giấy xác nhận không thuộc diện cấp giấy phép lao động đối với người lao động nước ngoài trên địa bàn tỉnh Hà Tĩnh."
+        },
+        {
+          "number": "2",
+          "text": "Đối tượng áp dụng",
+          "children": [
+            {
+              "number": "a",
+              "text": "Sở Nội vụ."
+            },
+            {
+              "number": "b",
+              "text": "Ban Quản lý Khu kinh tế tỉnh."
+            },
+            {
+              "number": "c",
+              "text": "Các tổ chức, cá nhân sử dụng lao động nước ngoài."
+            },
+            {
+              "number": "d",
+              "text": "Các cá nhân là lao động nước ngoài làm việc trên địa bàn tỉnh Hà Tĩnh."
+            },
+            {
+              "number": "đ",
+              "text": "Các cơ quan, tổ chức, cá nhân khác có liên quan."
+            }
+          ]
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Nguyên tắc phân cấp",
+      "clauses": [
+        {
+          "number": "a",
+          "text": "Việc thực hiện các nội dung phân cấp phải bảo đảm đúng quy định pháp luật, công khai, minh bạch, hiệu quả."
+        },
+        {
+          "number": "b",
+          "text": "Cơ quan được phân cấp phải chịu trách nhiệm trước Ủy ban nhân dân tỉnh, Chủ tịch Ủy ban nhân dân tỉnh và trước pháp luật về kết quả thực hiện, tính chính xác, hợp pháp của các quyết định, văn bản do mình ban hành trong phạm vi được phân cấp."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Nội dung phân cấp",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Ủy ban nhân dân tỉnh phân cấp cho Sở Nội vụ thực hiện các nhiệm vụ sau: cấp, cấp lại, gia hạn, thu hồi giấy phép lao động và giấy xác nhận không thuộc diện cấp giấy phép lao động đối với người lao động nước ngoài làm việc cho người sử dụng lao động có trụ sở, chi nhánh, văn phòng đại diện hoặc địa điểm kinh doanh ngoài khu kinh tế, khu công nghiệp trên địa bàn tỉnh."
+        },
+        {
+          "number": "2",
+          "text": "Ủy ban nhân dân tỉnh phân cấp cho Ban Quản lý Khu kinh tế tỉnh thực hiện các nhiệm vụ sau: cấp, cấp lại, gia hạn, thu hồi giấy phép lao động và giấy xác nhận không thuộc diện cấp giấy phép lao động đối với người lao động nước ngoài làm việc cho người sử dụng lao động có trụ sở, chi nhánh, văn phòng đại diện hoặc địa điểm kinh doanh trong khu kinh tế, khu công nghiệp thuộc phạm vi quản lý."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 4,
+      "heading": "Điều khoản chuyển tiếp",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Giấy xác nhận không thuộc diện cấp giấy phép lao động và giấy phép lao động đã được cấp, cấp lại, gia hạn theo quy định tại Nghị định số 152/2020/NĐ-CP ngày 30/12/2020 của Chính phủ được sửa đổi, bổ sung tại Nghị định số 70/2023/NĐ-CP ngày 18/9/2023 của Chính phủ được tiếp tục sử dụng đến khi hết thời hạn và được cấp, cấp lại, gia hạn theo quy định tại Nghị định số 219/2025/NĐ-CP ngày 07/8/2025 của Chính phủ."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 5,
+      "heading": "Trách nhiệm thi hành",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Sở Nội vụ",
+          "children": [
+            {
+              "number": "a",
+              "text": "Thực hiện thống nhất quản lý nhà nước về tuyển dụng, quản lý người lao động nước ngoài làm việc trên địa bàn tỉnh."
+            },
+            {
+              "number": "b",
+              "text": "Chủ trì và phối hợp với các sở, ban, ngành, địa phương, cơ quan, đơn vị có liên quan giám sát, đánh giá, kiểm tra chuyên ngành hằng năm hoặc đột xuất các cơ quan, tổ chức, doanh nghiệp, cá nhân có liên quan về việc thực hiện các quy định của pháp luật về người lao động nước ngoài làm việc trên địa bàn tỉnh."
+            },
+            {
+              "number": "c",
+              "text": "Tham mưu Chủ tịch Ủy ban nhân dân tỉnh công bố danh mục và quy trình thủ tục hành chính nội bộ liên quan đến nội dung được phân cấp theo quy định hiện hành."
+            },
+            {
+              "number": "d",
+              "text": "Tổng hợp khó khăn, vướng mắc trong quá trình triển khai thực hiện, báo cáo đề xuất, kiến nghị cấp có thẩm quyền xem xét, xử lý theo đúng quy định; trước ngày 15 tháng 12 hằng năm (hoặc đột xuất khi có yêu cầu) tổng hợp, báo cáo Bộ Nội vụ, Ủy ban nhân dân tỉnh về tình hình người lao động nước ngoài làm việc trên địa bàn tỉnh."
+            }
+          ]
+        },
+        {
+          "number": "2",
+          "text": "Ban Quản lý Khu kinh tế tỉnh",
+          "children": [
+            {
+              "number": "a",
+              "text": "Phối hợp với Sở Nội vụ, các sở, ban, ngành, địa phương, cơ quan, đơn vị liên quan giám sát, đánh giá, kiểm tra chuyên ngành hằng năm hoặc đột xuất các cơ quan, tổ chức, doanh nghiệp, cá nhân có liên quan về việc thực hiện các quy định của pháp luật về người lao động nước ngoài làm việc trong Khu kinh tế, khu công nghiệp."
+            },
+            {
+              "number": "b",
+              "text": "Tham mưu Chủ tịch Ủy ban nhân dân tỉnh công bố danh mục và quy trình thủ tục hành chính nội bộ liên quan đến nội dung được phân cấp theo quy định hiện hành."
+            },
+            {
+              "number": "c",
+              "text": "Định kỳ trước ngày 05 tháng 12 hằng năm (hoặc đột xuất khi có yêu cầu) báo cáo Ủy ban nhân dân tỉnh (qua Sở Nội vụ) về tình hình người lao động nước ngoài làm việc trong Khu kinh tế, khu công nghiệp."
+            }
+          ]
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 6,
+      "heading": "Điều khoản thi hành",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Quyết định này có hiệu lực kể từ ngày ký ban hành."
+        },
+        {
+          "number": "2",
+          "text": "Trường hợp các văn bản pháp luật liên quan đến nội dung phân cấp có thay đổi dẫn đến nội dung Quyết định này không còn phù hợp, Sở Nội vụ báo cáo, tham mưu Ủy ban nhân dân tỉnh xem xét, sửa đổi, bổ sung hoặc thay thế đảm bảo đúng quy định.",
+          "children": [
+            {
+              "number": null,
+              "text": "Chánh Văn phòng Ủy ban nhân dân tỉnh, Giám đốc Sở Nội vụ, Trưởng Ban Quản lý Khu kinh tế tỉnh, các cơ quan, đơn vị, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./."
+            }
+          ]
+        }
+      ],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ủy ban nhân dân",
+    "delegation": "kt. chủ tịch",
+    "position": "phó CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Dương Tất Thắng"
+  },
+  "legal_effect": {
+    "effective_from": "2025-09-04",
+    "supersedes": [],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 04 tháng 9 năm 2025",
+        "normalized_text": "2025-09-04",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "ỦY ban NHÂN DÂN",
+        "note": "Tên cơ quan và dòng chữ ký viết hoa/thường lẫn lộn ('ỦY ban', 'TỈNH Hà tĩnh', 'TM. ủy ban nhân dân', 'phó CHỦ TỊCH'); giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "QUY ẾT ĐỊNH",
+        "note": "Tên loại văn bản có khoảng trắng thừa trong chữ; giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "P hân cấp thực hiện nhiệm vụ",
+        "note": "Trích yếu có khoảng trắng thừa trong chữ 'P hân'; giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "Văn bản số 6332/UBND-VX 2 ngày 22/8/2025 ý kiến biểu quyết",
+        "note": "Số văn bản có khoảng trắng thừa và thiếu dấu ngăn trước 'ý kiến biểu quyết'; giữ nguyên theo nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Văn bản không có dòng 'QUYẾT ĐỊNH:' (thể thức mới).",
+      "Điều 2 dùng điểm a), b) trực tiếp, không có khoản.",
+      "Câu trách nhiệm thi hành cuối Điều 6 không có số, đứng sau khoản 2 nên được xếp là đoạn con của khoản 2 theo quy ước."
+    ]
+  }
+}

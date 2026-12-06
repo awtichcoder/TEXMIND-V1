@@ -1,0 +1,37 @@
+{
+  "sample_id": "hg_219",
+  "source_id": "183130",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "rejected_quality",
+  "source_tokens": 1026,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND Tỉnh Quảng Ninh"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 83/2025/QĐ-UBND Về việc ban hành Quy định về trình tự, thủ tục chấp thuận thiết kế, trình tự thủ tục cấp phép thi công nút giao đấu nối với đường địa phương đang khai thác trên địa bàn tỉnh Quảng Ninh",
+    "document_number": "83/2025/QĐ-UBND",
+    "issuing_date": "20/10/2025",
+    "issuer": "UBND Tỉnh Quảng Ninh"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_219.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2855,
+  "rejected_reason": "không nguyên văn: supersedes[0] = \"Các Điều 14, Điều 15, Điều 16, Điều 17, Điều 18, Điều 19 Quyết định số\""
+}

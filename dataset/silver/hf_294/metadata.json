@@ -1,0 +1,37 @@
+{
+  "sample_id": "hf_294",
+  "source_id": "101072",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "rejected_quality",
+  "source_tokens": 1173,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND Tỉnh Điện Biên"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 17/2012/QĐ-UBND Quy định mức thù lao đối với người đã nghỉ hưu giữ chức danh Phó Chủ tịch Hội cấp tỉnh, huyện, xã và Chánh văn phòng Hội cấp tỉnh và tương đương tại các Hội có tính chất đặc thù trên địa bàn tỉnh Điện Biên",
+    "document_number": "17/2012/QĐ-UBND",
+    "issuing_date": "26/07/2012",
+    "issuer": "UBND Tỉnh Điện Biên"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_2/clean_text/hf_294.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 3142,
+  "rejected_reason": "sót dòng nguồn: \"a, Đối với Phó Chủ tịch Hội cấp tỉnh được hưởng phụ cấp bằng 4,0 lần s\" | sót dòng nguồn: \"b, Đối với Chánh văn phòng Hội cấp tỉnh và tương đương được hưởng mức \" | sót dòng nguồn: \"c, Đối với Phó Chủ tịch Hội cấp huyện được hưởng mức phụ cấp bằng 2,0 \" | sót dòng nguồn: \"d, Đối với Phó Chủ tịch Hội cấp xã được hưởng mức phụ cấp bằng 0,5 lần\""
+}

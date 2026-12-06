@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_246",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "86384",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH SƠN LA",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "79/2005/QĐ-UBND",
+    "issue_place": "Sơn La",
+    "issue_date": "2005-06-29",
+    "issue_date_text": "Sơn La, ngày 29 tháng 6 năm 2005"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc công nhận xã Chiềng An đạt tiêu chí đô thị loại V làm cơ sở thành lập Phường thuộc nội thị, Thị xã S ơ n La"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức HĐND và UBND ngày 26/11/2003;",
+    "Căn cứ Luật Xây dựng ngày 26/11/2003;",
+    "Căn cứ Nghị định số 72/2001/NĐ-CP ngày 05/10/2001 của Chính phủ về phân loại và phân cấp quản lý đô thị: Căn cứ Thông tư số 02/2002/TTLT-BXD-TCCBCP ngày 08/3/2002 của liên Bộ Xây dựng và Ban Tổ chức cán bộ Chính phủ (Nay là Bộ Nội vụ) hướng dẫn thực hiện;",
+    "Căn cứ Nghị quyết số 26/2004/NQ-HĐND ngày 23/7/2004 của HĐND tỉnh Sơn La về việc phê chuẩn Quy hoạch chung điều chỉnh xây dựng thị xã Sơn La lên đô thị loại III (năm 2005) thành phố Sơn La (năm 2008);",
+    "Xét tờ trình số: 153/TTr-XD ngày 29 tháng 6 năm 2005 của giám đốc Sở Xây dựng về việc đề nghị công nhận Xã Chiềng Sinh và Xã Chiềng An Thị xã Sơn La đạt tiêu chí đô thị loại V làm cơ sở thành lập phường thuộc nội thị thị xã Sơn La,"
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Công nhận xã Chiềng An, thị xã Sơn La đạt tiêu chí đô thị loại V làm cơ sở thành lập phường thuộc nội thị, thị xã Sơn La với những nội dung chủ yếu sau:",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Vị trí, Địa giới hành chính: Nằm ở phía đông bắc nội thị Thị xã Sơn La bao gồm toàn bộ diện tích tự nhiên của xã Chiềng An: 2.262,5ha.Ranh giới được xác định như sau:",
+          "children": [
+            {
+              "number": "-",
+              "text": "Phía đông giáp xã chiềng Xôm, xã Chiềng Ngần , Thị xã Sơn La"
+            },
+            {
+              "number": "-",
+              "text": "Phía tây giáp xã Chiềng Đen, xã Chiềng Cọ - Thị xã Sơn La."
+            },
+            {
+              "number": "-",
+              "text": "Phía nam giáp xã Chiềng Cơi, Chiềng Lề, Phường Tô hiệu, phường Quyết Thắng - Thị xã Sơn La."
+            },
+            {
+              "number": "-",
+              "text": "Phía bắc giáp xã Chiềng Xôm, Chiềng Đen - Thị xã Sơn La."
+            }
+          ]
+        },
+        {
+          "number": "2",
+          "text": "Chức năng: Là cụm phát triển tiểu thủ công nghiệp, kinh doanh dịch vụ, du lịch sinh thái, du lịch văn hoá mang đậm bản sắc dân tộc của thị xã Sơn La."
+        },
+        {
+          "number": "3",
+          "text": "Cơ sở hạ tầng kỹ thuật: Đảm bảo các tiêu chí đô thị loại V miền núi. (Chi tiết trong nội dung báo cáo thẩm định của Sở xây dựng)"
+        },
+        {
+          "number": "4",
+          "text": "Quy mô dân số: Hiện tại 4.951 người"
+        },
+        {
+          "number": "5",
+          "text": "Mật độ dân cư: 3.414 người/km2."
+        },
+        {
+          "number": "6",
+          "text": "Lao động: Lao động trong độ tuổi: 2.517, trong đó lao động phi nông nghiệp: 1.347 người chiếm 53,52%."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Giao cho Sở nội vụ chủ trì cùng Ủy ban nhân dân thị xã và các ngành liên quan thực hiện các thủ tục trình cấp có thẩm quyền quyết định thành lập phường Chiềng An thuộc nội thị, Thị xã Sơn La.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Các ông Chánh văn phòng UBND tỉnh, Giám đốc các Sở, Ban Ngành, các đơn vị có liên quan, Chủ tịch UBND thị xã Sơn La, Chủ tịch UBND xã Chiềng An các xã, Phường liên quan chịu trách nhiệm thi hành quyết định này.",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Quyết định này có hiệu lực thi hành kể từ ngày ký./."
+        }
+      ],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN tỉnh sơn la",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Hoàng Chí Thức"
+  },
+  "legal_effect": {
+    "effective_from": "2005-06-29",
+    "supersedes": [],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 29 tháng 6 năm 2005",
+        "normalized_text": "2005-06-29",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "Thị xã S ơ n La",
+        "note": "Trích yếu có khoảng trắng thừa trong chữ 'S ơ n'; giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "về phân loại và phân cấp quản lý đô thị: Căn cứ Thông tư số 02/2002/TTLT-BXD-TCCBCP",
+        "note": "Hai căn cứ bị nối bằng dấu hai chấm trong cùng một đoạn; giữ thành một căn cứ."
+      },
+      {
+        "source_text": "2.262,5ha.Ranh giới",
+        "note": "Thiếu khoảng trắng sau dấu chấm; giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "TM. ỦY BAN NHÂN DÂN tỉnh sơn la",
+        "note": "Tên tỉnh trong dòng chữ ký viết thường; giữ nguyên theo nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Trích yếu và dòng cơ quan ban hành có khoảng trắng thừa trong chữ.",
+      "Căn cứ thứ ba gộp hai văn bản trong một đoạn."
+    ]
+  }
+}

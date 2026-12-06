@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_173",
+  "source_id": "148360",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 843,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND Tỉnh Hà Tĩnh"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 30/2021/QĐ-UBND Ban hành Quy định xây dựng Quy chuẩn kỹ thuật địa phương tỉnh Hà Tĩnh",
+    "document_number": "30/2021/QĐ-UBND",
+    "issuing_date": "01/07/2021",
+    "issuer": "UBND Tỉnh Hà Tĩnh"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_173.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2310
+}

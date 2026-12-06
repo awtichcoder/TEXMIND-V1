@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_249",
+  "source_id": "172037",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1374,
+  "source_features": {
+    "table": false,
+    "appendix": true,
+    "recipients": true,
+    "nested": false,
+    "dashes": true,
+    "issuer": "UBND Tỉnh Quảng Ngãi"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 62/2024/QĐ-UBND Quy định mức chi đảm bảo cho việc tổ chức thực hiện bồi thường, hỗ trợ, tái định cư trên địa bàn tỉnh Quảng Ngãi",
+    "document_number": "62/2024/QĐ-UBND",
+    "issuing_date": "18/11/2024",
+    "issuer": "UBND Tỉnh Quảng Ngãi"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_249.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 3517
+}

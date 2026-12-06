@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_015",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "7305",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "16/1999/QĐ/BNN-TCCB3",
+    "issue_place": "Hà Nội",
+    "issue_date": "1999-01-19",
+    "issue_date_text": "Hà Nội , ngày 19 tháng 01 năm 1999"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc Thành lập phòng Nghiên cứu ứng dụng tin học thuỷ lợi trực thuộc Viện Khoa học thuỷ lợi miền Nam"
+  },
+  "legal_bases": [
+    "Căn cứ Nghị định số 73/CP ngày 01/11/1995 của Chính phủ về chức năng, nhiệm vụ quyền hạn và tổ chức bộ máy của Bộ Nông nghiệp và Phát triển nông thôn;",
+    "Căn cứ Quyết định số 1621/NN/TCCB-QĐ ngày 9/7/1997 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn về việc chuyển Viện Nghiên cứu khoa học thuỷ lợi Nam bộ thành Viện Khoa học thuỷ lợi Miền Nam và quy định nhiệm vụ, cơ cấu tổ chức của Viện;",
+    "Xét đề nghị của Viện trưởng Viện Khoa học thuỷ lợi Miền Nam, Vụ trưởng Vụ Khoa học công nghệ & Chất lượng sản phẩm và Vụ trưởng vụ Tổ chức Cán bộ."
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Thành lập Phòng nghiên cứu - ứng dụng tin học thủy lợi trực thuộc Viện Khoa học thủy lợi miền Nam.",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Phòng có nhiệm vụ nghiên cứu khoa học - phát triển công nghệ về mô hình toán, công nghệ thông tin trong lĩnh vực thủy lợi."
+        },
+        {
+          "number": null,
+          "text": "Phòng có Trưởng phòng và Phó trưởng phòng. Trưởng phòng do Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn bổ nhiệm (miễn nhiệm), Phó trưởng phòng do Viện trưởng Viện Khoa học thủy lợi miền Nam bổ nhiệm (miễn nhiệm) theo phân cấp hiện hành của Bộ."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Giao cho Viện trưởng Viện Khoa học thủy lợi miền Nam xây dựng nhiệm vụ, biên chế, chế độ làm việc cụ thể cho Phòng nghiên cứu - ứng dụng tin học thủy lợi theo nhiệm vụ của Viện và phân cấp hiện hành của Bộ.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Quyết định này có hiệu lực thi hành sau 15 ngày kể từ ngày ký.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 4,
+      "heading": "Chánh Văn phòng Bộ, Vụ trưởng Vụ Tổ chức Cán bộ, Thủ trưởng các cơ quan, đơn vị thuộc Bộ có liên quan và Viện trưởng Viện Khoa học thủy lợi miền Nam chịu trách nhiệm thi hành Quyết định này./.",
+      "clauses": [],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "delegation": "KT. BỘ TRƯỞNG",
+    "position": "THỨ TRƯỞNG",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Nguyễn Quang Hà"
+  },
+  "legal_effect": {
+    "effective_from": "1999-02-03",
+    "supersedes": [],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 19 tháng 01 năm 1999",
+        "normalized_text": "1999-01-19",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      },
+      {
+        "source_text": "sau 15 ngày kể từ ngày ký",
+        "normalized_text": "1999-02-03",
+        "reason": "Chuẩn hóa ngày có hiệu lực sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "Hà Nội , ngày 19 tháng 01 năm 1999",
+        "note": "Có khoảng trắng thừa trước dấu phẩy; giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "Phòng nghiên cứu - ứng dụng tin học thủy lợi",
+        "note": "Trích yếu viết 'thuỷ lợi', thân văn bản viết 'thủy lợi'; giữ nguyên theo nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Cách viết 'thuỷ'/'thủy' không thống nhất giữa trích yếu và thân văn bản.",
+      "Ngày có hiệu lực tính bằng ngày ký cộng 15 ngày."
+    ]
+  }
+}

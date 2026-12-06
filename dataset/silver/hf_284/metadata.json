@@ -1,0 +1,38 @@
+{
+  "sample_id": "hf_284",
+  "source_id": "177914",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1154,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": true,
+    "nested": false,
+    "dashes": true,
+    "issuer": "UBND Thành phố Hải Phòng"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 32/2025/QĐ-UBND Về việc bãi bỏ các Quyết định: số 42/2021/QĐ-UBND ngày 20/12/2021 ban hành bảng giá tính thuế tài nguyên trên địa bàn thành phố Hải Phòng, số 49/2022/QĐ-UBND ngày 31/8/2022 sửa đổi, bổ sung một số điều của Quyết định số 42/2021/QĐ-UBND về việc ban hành bảng giá tính thuế tài nguyên trên địa bàn thành phố Hải Phòng",
+    "document_number": "32/2025/QĐ-UBND",
+    "issuing_date": "29/05/2025",
+    "issuer": "UBND Thành phố Hải Phòng"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_2/clean_text/hf_284.txt"
+  },
+  "extracted_by": "claude-opus-5-5 (Claude Code)",
+  "extracted_on": "2026-11-24",
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 3147
+}

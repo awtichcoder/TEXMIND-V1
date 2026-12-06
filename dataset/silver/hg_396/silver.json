@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hg_396",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "134803",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN THÀNH PHỐ HÀ NỘI",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "03/2019/QĐ-UBND",
+    "issue_place": "Hà Nội",
+    "issue_date": "2019-03-14",
+    "issue_date_text": "Hà Nội, ngày 14 tháng 3 năm 2019"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc Sửa đổi, bổ sung một số quy định của Quyết định số 53/2016/QĐ-UBND ngày 28/12/2016 của UBND thành phố Hà Nội về việc ban hành các quy định thu phí, lệ phí trên địa bàn thành phố Hà Nội thuộc thẩm quyền quyết định của HĐND thành phố Hà Nội theo quy định của Luật Phí và Lệ phí"
+  },
+  "legal_bases": [
+    "Căn cứ Luật tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015;",
+    "Căn cứ Luật ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015;",
+    "Căn cứ Luật ph í và lệ phí ngày 25 tháng 11 năm 2015;",
+    "Căn cứ Nghị định số 120/2016/NĐ-CP ngày 23 tháng 8 năm 2016 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của phí và lệ phí;",
+    "Căn cứ Nghị định số 154/2016/NĐ-CP ngày 16 tháng 11 năm 2016 của Chính phủ về ph í bảo vệ môi trường đối với nước thải;",
+    "Căn cứ Thông tư số 250/2016/TT-BTC ngày 11 tháng 11 năm 2016 của Bộ Tài chính hướng dẫn các khoản phí, lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân cấp tỉnh, thành phố trực thuộc Trung ương;",
+    "Căn cứ Thông tư số 303/2016/TT-BTC ngày 15 tháng 11 năm 2016 của Bộ Tài chính hướng dẫn việc in, phát hành, quản lý và sử dụng các loại chứng từ thu tiền ph í , lệ phí thuộc ngân sách nhà nước;",
+    "Căn cứ Nghị quyết số 20/2016/NQ-HĐND ngày 06 tháng 12 năm 2016 của Hội đồng nhân dân thành phố Hà Nội ban hành một số quy định thu phí, lệ phí trên địa bàn thành phố Hà Nội thuộc thẩm quyền quyết định của Hội đ ồ ng nhân dân Thành phố;",
+    "Xét đề nghị của Cục Thuế thành phố Hà Nội tại Tờ trình số 5589/TTr-CT-THNVDT ng à y 31/01/2019."
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Sửa đổi, bổ sung một số quy định tại Quyết định số 53/2016/QĐ-UBND ngày 28/12/2016 của UBND thành phố Hà Nội như sau:",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Sửa đổi, bổ sung Tiết c, Khoản 2, Điều 1 như sau:",
+          "children": [
+            {
+              "number": "c",
+              "text": "\"c. Đối với các đơn vị cung cấp nước sạch:",
+              "children": [
+                {
+                  "number": null,
+                  "text": "Các đơn vị cung cấp nước sạch được để lại 6% số phí bảo vệ môi trường đối với nước thải sinh hoạt thu được sử dụng để hỗ trợ cho công tác thu tiền nước và được hạch toán vào doanh thu của đơn vị cung cấp nước sạch. Phần còn lại (94% tổng số phí bảo vệ môi trường đối với nước thải sinh hoạt thu được) nộp ngân sách nhà nước theo quy định.\""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "2",
+          "text": "Sửa đổi, bổ sung Điều 4 như sau:",
+          "children": [
+            {
+              "number": null,
+              "text": "\"Điều 4. Chứng từ thu phí, lệ phí\n\nTổ chức thu phí, lệ phí sử dụng chứng từ thu phí, lệ phí theo quy định của pháp luật.\""
+            }
+          ]
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày 24/3/2019; Các nội dung khác tại Quyết định số 53/2016/QĐ-UBND ngày 28/12/2016 của UBND thành phố Hà Nội giữ nguyên hiệu lực.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Chánh Văn phòng Ủy ban nhân dân thành phố Hà Nội; Giám đốc, thủ trưởng các Sở, ban, ngành thuộc thành phố Hà Nội; Cục trưởng Cục Thuế thành phố Hà Nội; Giám đốc Kho bạc nhà nước Hà Nội; Giám đốc Công an thành phố Hà Nội; Chủ tịch Ủy ban nhân dân các quận, huyện, thị xã; Chủ tịch Ủy ban nhân dân các xã, phường, thị trấn và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "clauses": [],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [
+    "- Như Điều 3;",
+    "- Bộ Tài chính;",
+    "- Đoàn ĐBQH TP;",
+    "- TT Thành ủy, TT HĐND TP;",
+    "- Chủ tịch UBND TP;",
+    "- Các Phó Chủ tịch UBND TP;",
+    "- Ban KTNS HĐND TP;",
+    "- Các Sở, ban, ngành Thành phố;",
+    "- Cục Kiểm tra Văn bản (Bộ Tư pháp);",
+    "- Website Chính phủ;",
+    "- VP: Thành ủy, Đoàn ĐBQH và HĐND TP;",
+    "- VPUB: PCVP, các phòng CV;",
+    "- TT Tin học Công báo TP, Cổng giao tiếp điện tử TP;",
+    "- Lưu: VT, KTg."
+  ],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Nguyễn Đức Chung"
+  },
+  "legal_effect": {
+    "effective_from": "2019-03-24",
+    "supersedes": [],
+    "review_note": "Kết quả trích xuất chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 14 tháng 3 năm 2019",
+        "normalized_text": "2019-03-14",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601 tại trường issue_date."
+      },
+      {
+        "source_text": "24/3/2019",
+        "normalized_text": "2019-03-24",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601 tại trường effective_from."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "Luật ph í và lệ phí",
+        "note": "Nghi lỗi OCR tách khoảng trắng trong từ; giữ nguyên văn."
+      },
+      {
+        "source_text": "quy định chi tiết và hướng dẫn thi hành một số điều của phí và lệ phí",
+        "note": "Cụm từ có dấu hiệu thiếu chữ trong nguồn; giữ nguyên văn, không suy diễn bổ sung."
+      },
+      {
+        "source_text": "về ph í bảo vệ môi trường đối với nước thải",
+        "note": "Nghi lỗi OCR tách khoảng trắng trong từ; giữ nguyên văn."
+      },
+      {
+        "source_text": "thu tiền ph í , lệ phí",
+        "note": "Nghi lỗi OCR tách khoảng trắng trong từ và trước dấu phẩy; giữ nguyên văn."
+      },
+      {
+        "source_text": "Hội đ ồ ng nhân dân Thành phố",
+        "note": "Nghi lỗi OCR tách khoảng trắng trong từ; giữ nguyên văn."
+      },
+      {
+        "source_text": "ng à y 31/01/2019",
+        "note": "Nghi lỗi OCR tách khoảng trắng trong từ; giữ nguyên văn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nghi lỗi OCR trong cụm 'Luật ph í và lệ phí'; đã giữ nguyên văn.",
+      "Cụm 'quy định chi tiết và hướng dẫn thi hành một số điều của phí và lệ phí' có dấu hiệu thiếu chữ; đã giữ nguyên văn.",
+      "Nghi lỗi OCR trong cụm 'về ph í bảo vệ môi trường đối với nước thải'; đã giữ nguyên văn.",
+      "Nghi lỗi OCR trong cụm 'thu tiền ph í , lệ phí'; đã giữ nguyên văn.",
+      "Nghi lỗi OCR trong cụm 'Hội đ ồ ng nhân dân Thành phố'; đã giữ nguyên văn.",
+      "Nghi lỗi OCR trong cụm 'ng à y 31/01/2019'; đã giữ nguyên văn."
+    ]
+  }
+}

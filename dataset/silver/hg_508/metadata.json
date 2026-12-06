@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_508",
+  "source_id": "6235",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 665,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": true,
+    "issuer": "Bộ Nông nghiệp và Phát triển nông thôn"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 51/2000/QĐ-BNNPTNT/TCCB Về việc bổ sung ngành nghề kinh doanh cho Công ty công nghiệp rừng Tây nguyên thuộc Tổng công ty lâm nghiệp VN",
+    "document_number": "51/2000/QĐ-BNNPTNT/TCCB",
+    "issuing_date": "09/05/2000",
+    "issuer": "Bộ Nông nghiệp và Phát triển nông thôn"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_508.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2013
+}

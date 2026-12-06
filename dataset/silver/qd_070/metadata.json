@@ -19,5 +19,9 @@
   },
   "hf_files": {
     "clean_text": "dataset/hf_quyet_dinh/clean_text/qd_070.txt"
-  }
+  },
+  "silver_status": "rejected_quality",
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2550,
+  "rejected_reason": "sót dòng nguồn: \"đô thị trực thuộc Sở Xây dựng Bến Tre”\""
 }

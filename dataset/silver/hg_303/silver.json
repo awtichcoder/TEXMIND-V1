@@ -1,0 +1,104 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Nay thành lập Công an xã Xuân Thới Đông, thuộc Công an huyện Hóc Môn, thành phố Hồ Chí Minh.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Công an xã Xuân Thới Đông có trách nhiệm thực hiện đúng chức năng, nhiệm vụ, quyền hạn được quy định tại Nghị định số 40/1999/NĐ-CP ngày 23 tháng 6 năm 1999 của Chính phủ về Công an xã; Thông tư số 08/1999/TTBCA(V19) ngày 10 tháng 8 năm 1999 của Bộ Công an hướng dẫn thực hiện Nghị định số 40/1999/NĐ-CP ngày 23 tháng 6 năm 1999 của Chính phủ về Công an xã và Quyết định số 06/2000/QĐ-UB ngày 21 tháng 02 năm 2000 của Chủ tịch Ủy ban nhân dân thành phố về cơ cấu tổ chức và chế độ phụ cấp đối với lực lượng Công an xã.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực kể từ ngày ký ban hành.",
+      "number": 3,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng Hội đồng nhân dân và Ủy ban nhân dân thành phố, Giám đốc Sở Nội vụ, Giám đốc Công an thành phố, Chủ tịch Ủy ban nhân huyện Hóc Môn, Trưởng Công an huyện Hóc Môn và Công an xã Xuân Thới Đông chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 4,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH",
+  "header": {
+    "document_number": "305/2003/QĐ-UB",
+    "issue_date": "2003-12-23",
+    "issue_date_text": "TP. Hồ Chí Minh, ngày 23 tháng 12 năm 2003",
+    "issue_place": "TP. Hồ Chí Minh",
+    "issuer": "ỦY BAN NHÂN DÂN THÀNH PHỐ HỒ CHÍ MINH",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "- Căn cứ Luật tổ chức Hội đồng nhân dân và Ủy ban nhân dân ngày 21 tháng 6 năm 1994;",
+    "- Căn cứ Nghị định số 130/2003/NĐ-CP ngày 05 tháng 11 năm 2003 của Chính phủ về thành lập các quận Bình Tân, Tân Phú và các phường trực thuộc; điều chỉnh địa giới hành chính phường thuộc quận Tân Bình; thành lập xã, thị trấn thuộc huyện Bình Chánh, huyện Cần Giờ và huyện Hóc Môn, thành phố Hồ Chí Minh;",
+    "- Căn cứ Nghị định số 40/1999/NĐ-CP ngày 23 tháng 6 năm 1999 của Chính phủ về Công an xã và Thông tư số 08/1999/TT-BCA(V19) ngày 10 tháng 8 năm 1999 của Bộ Công an hướng dẫn thực hiện Nghị định số 40/1999/NĐ-CP ngày 23 tháng 6 năm 1999 của Chính phủ về Công an xã;",
+    "- Xét đề nghị của Giám đốc Công an thành phố tại Công văn số 661/CATP(TCCB) ngày 9 tháng 12 năm 2003 và đề nghị của Giám đốc Sở Nội vụ tại Tờ trình số 166/SNV ngày 16 tháng 12 năm 2003;"
+  ],
+  "legal_effect": {
+    "effective_from": "2003-12-23",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2003-12-23",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601; ngày hiệu lực được xác định theo Điều 3.",
+        "source_text": "ngày 23 tháng 12 năm 2003"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Ký hiệu tại Điều 2 khác với '08/1999/TT-BCA(V19)' trong phần căn cứ; giữ nguyên nguồn.",
+        "source_text": "08/1999/TTBCA(V19)"
+      },
+      {
+        "note": "Cụm từ nghi thiếu chữ 'dân'; giữ nguyên nguồn.",
+        "source_text": "Chủ tịch Ủy ban nhân huyện Hóc Môn"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Điều 2 ghi '08/1999/TTBCA(V19)', khác ký hiệu '08/1999/TT-BCA(V19)' trong phần căn cứ; đã giữ nguyên.",
+      "Điều 4 ghi 'Chủ tịch Ủy ban nhân huyện Hóc Môn', nghi thiếu chữ 'dân'; đã giữ nguyên."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_303",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN thành phố",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Lê Thanh Hải"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "181235"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH CỦA ỦY BAN NHÂN DÂN THÀNH PHỐ",
+    "subject": "Về thành lập Công an xã Xuân Thới Đông, thuộc Công an huyện Hóc Môn."
+  }
+}

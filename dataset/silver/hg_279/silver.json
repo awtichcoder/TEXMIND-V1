@@ -1,0 +1,97 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Xếp doanh nghiệp Nhà nước hạng đặc biệt đối với Tổng công ty Du lịch Sài Gòn.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Bộ trưởng Bộ Lao động - Thương binh và Xã hội, Bộ trưởng Bộ Tài chính chịu trách nhiệm hướng dẫn việc chuyển xếp lương và phụ cấp chức vụ của các viên chức quản lý doanh nghiệp Nhà nước hạng đặc biệt đối với Tổng công ty Du lịch Sài Gòn.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2000.",
+      "number": 3,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Quyết định này.",
+      "number": 4,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "72/2000/QĐ-TTg",
+    "issue_date": "2000-06-21",
+    "issue_date_text": "Hà Nội, ngày 21 tháng 6 năm 2000",
+    "issue_place": "Hà Nội",
+    "issuer": "THỦ TƯỚNG CHÍNH PHỦ",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+    "Căn cứ Nghị định số 26/CP ngày 23 tháng 5 năm 1993 của Chính phủ quy định tạm thời chế độ tiền lương mới trong các doanh nghiệp;",
+    "Căn cứ Quyết định số 185/TTg ngày 28 tháng 3 năm 1996 của Thủ tướng Chính phủ về doanh nghiệp Nhà nước hạng đặc biệt;",
+    "Xét đề nghị của Bộ trưởng Bộ Lao động - Thương binh và Xã hội, Bộ trưởng Bộ Tài chính,"
+  ],
+  "legal_effect": {
+    "effective_from": "2000-07-01",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2000-06-21",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "ngày 21 tháng 6 năm 2000"
+      },
+      {
+        "normalized_text": "2000-07-01",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "ngày 01 tháng 7 năm 2000"
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": []
+  },
+  "recipients": [],
+  "sample_id": "hg_279",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "THỦ TƯỚNG CHÍNH PHỦ",
+    "delegation": "KT. THỦ TƯỚNG CHÍNH PHỦ",
+    "position": "PHÓ THỦ TƯỚNG",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Nguyễn Tấn Dũng"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "6056"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Phê duyệt doanh nghiệp Nhà nước hạng đặc biệt"
+  }
+}

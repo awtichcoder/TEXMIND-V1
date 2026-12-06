@@ -1,0 +1,38 @@
+{
+  "sample_id": "hf_139",
+  "source_id": "161163",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1088,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND tỉnh Bà Rịa - Vũng Tàu"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 29 /2023/QĐ-UBND Bãi bỏ Quyết định số 47/2012/QĐ-UBND ngày 28 tháng 12 năm 2012 của Ủy ban nhân dân tỉnh về trình tự thủ tục ghi nợ, thanh toán nợ tiền sử dụng đất ở của hộ gia đình, cá nhân trên địa bàn tỉnh Bà Rịa - Vũng Tàu",
+    "document_number": "29 /2023/QĐ-UBND",
+    "issuing_date": "06/07/2023",
+    "issuer": "UBND tỉnh Bà Rịa - Vũng Tàu"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_2/clean_text/hf_139.txt"
+  },
+  "extracted_by": "claude-opus-5-5 (Claude Code)",
+  "extracted_on": "2026-11-24",
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2892
+}

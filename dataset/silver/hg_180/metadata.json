@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_180",
+  "source_id": "121641",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1629,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": true,
+    "nested": false,
+    "dashes": true,
+    "issuer": "UBND tỉnh Hòa Bình"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 05 /2016/QĐ-UBND Quy định giá dịch vụ xe ra, vào bến xe ô tô khách trên địa bàn tỉnh Hòa Bình",
+    "document_number": "05 /2016/QĐ-UBND",
+    "issuing_date": "25/01/2017",
+    "issuer": "UBND tỉnh Hòa Bình"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_180.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 4106
+}

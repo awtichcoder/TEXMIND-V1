@@ -1,0 +1,98 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Nay đổi tên Văn phòng Hội đồng nhân dân và Ủy ban nhân dân quận Bình Tân thành Văn phòng Ủy ban nhân dân quận Bình Tân.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Giao Chánh Văn phòng Ủy ban nhân dân quận căn cứ Quy chế mẫu (về tổ chức và hoạt động của Văn phòng Ủy ban nhân dân quận - huyện) do Ủy ban nhân dân thành phố ban hành xây dựng quy chế tổ chức và hoạt động của đơn vị trình Ủy ban nhân dân quận xem xét, phê duyệt.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành sau 07 ngày, kể từ ngày ký và thay thế tên Văn phòng Hội đồng nhân dân và Ủy ban nhân dân quận Bình Tân thành Văn phòng Ủy ban nhân dân quận Bình Tân tại Quyết định số 8898/2008/QĐ-UBND ngày 30 tháng 6 năm 2008 của Ủy ban nhân dân quận Bình Tân về thành lập Văn phòng Hội đồng nhân dân và Ủy ban nhân dân quận Bình Tân.",
+      "number": 3,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng Ủy ban nhân dân quận, Trưởng Phòng Nội vụ, Trưởng Phòng Tư pháp quận, Thủ trưởng các cơ quan có liên quan và Chủ tịch Ủy ban nhân dân 10 phường chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 4,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "09/2009/QĐ-UBND",
+    "issue_date": "2009-05-04",
+    "issue_date_text": "Bình Tân, ngày 04 tháng 5 năm 2009",
+    "issue_place": "Bình Tân",
+    "issuer": "ỦY BAN NHÂN DÂN QUẬN BÌNH TÂN",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Hội đồng nhân dân và Ủy ban nhân dân đã được Quốc hội thông qua ngày 26 tháng 11 năm 2003;",
+    "Căn cứ Quyết định số 32/2009/QĐ-UBND ngày 21 tháng 4 năm 2009 của Ủy ban nhân dân thành phố Hồ Chí Minh về đổi tên Văn phòng Hội đồng nhân dân và Ủy ban nhân dân quận - huyện thành Văn phòng Ủy ban nhân dân quận - huyện;",
+    "Xét đề nghị của Trưởng Phòng Nội vụ quận Bình Tân tại Tờ trình số 190/TTr- NV ngày 27 tháng 4 năm 2009,"
+  ],
+  "legal_effect": {
+    "effective_from": "2009-05-11",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý. Ngày hiệu lực được tính sau 07 ngày kể từ ngày ký 04/5/2009. Điều 3 chỉ thay thế tên cơ quan tại Quyết định số 8898/2008/QĐ-UBND, không quy định thay thế toàn bộ văn bản đó.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2009-05-04",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601.",
+        "source_text": "Bình Tân, ngày 04 tháng 5 năm 2009"
+      },
+      {
+        "normalized_text": "2009-05-11",
+        "reason": "Tính ngày hiệu lực sau 07 ngày kể từ ngày ký 04/5/2009.",
+        "source_text": "Quyết định này có hiệu lực thi hành sau 07 ngày, kể từ ngày ký"
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn không có dòng ký (kiểu \"(Đã ký)\"); signature.signed_status = null."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_030",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": null,
+    "signer_name": "Huỳnh Văn Chính"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "91283"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "VỀ ĐỔI TÊN VĂN PHÒNG HỘI ĐỒNG NHÂN DÂN VÀ ỦY BAN NHÂN DÂN QUẬN BÌNH TÂN THÀNH VĂN PHÒNG ỦY BAN NHÂN DÂN QUẬN BÌNH TÂN"
+  }
+}

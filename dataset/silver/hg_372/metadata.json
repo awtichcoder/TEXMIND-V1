@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_372",
+  "source_id": "5018",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1562,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND Tỉnh Nghệ An"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 576/1998/QĐ-UB Về việc quy định chế độ thu, sử dụng các loại lệ phí cấp chứng chỉ quy hoạch, cấp giấy phép xây dựng, bắn súng bê tông kiểm tra chất lượng công trình, đăng ký hành nghề xây dựng",
+    "document_number": "576/1998/QĐ-UB",
+    "issuing_date": "28/02/1998",
+    "issuer": "UBND Tỉnh Nghệ An"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_372.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 4184
+}

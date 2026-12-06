@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_036",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "114484",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "CHỦ TỊCH ỦY BAN NHÂN DÂN TỈNH",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "561/QĐ-UBND",
+    "issue_place": "Lai Châu",
+    "issue_date": "2016-05-18",
+    "issue_date_text": "Lai Châu, ngày 18 tháng 5 năm 2016"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "V/v công bố Danh mục văn bản quy phạm pháp luật do HĐND, UBND tỉnh Lai Châu ban hành hết hiệu lực toàn bộ hoặc hết hiệu lực một phần năm 2015"
+  },
+  "legal_bases": [
+    "Căn cứ Luật tổ chức chính quyền địa phương năm 2015;",
+    "Căn cứ Luật tổ chức HĐND và UBND ngày 26/11/2003;",
+    "Căn cứ Luật ban hành văn bản quy phạm pháp luật của HĐND, UBND ngày 03/12/2004;",
+    "Căn cứ Nghị định số 16/2013/NĐ-CP ngày 06 tháng 02 năm 2013 của Chính phủ về rà soát, hệ thống hóa văn bản quy phạm pháp luật;",
+    "Căn cứ Thông tư số 09/2013/TT-BTP ngày 15/6/2013 của Bộ Tư pháp quy định chi tiết thi hành Nghị định số 16/2013/NĐ-CP ngày 06 tháng 02 năm 2013 của Chính phủ về rà soát, hệ thống hóa văn bản quy phạm pháp luật;",
+    "Theo đề nghị của Giám đốc Sở Tư pháp,"
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Công bố các Danh mục văn bản quy phạm pháp luật do Hội đồng nhân dân, Ủy ban nhân dân tỉnh Lai Châu ban hành hết hiệu lực toàn bộ hoặc hết hiệu lực một phần năm 2015 (Có các Danh mục kèm theo).",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Quyết định này có hiệu lực kể từ ngày ký.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Chánh Văn phòng Ủy ban nhân dân tỉnh, Giám đốc Sở Tư pháp, Thủ trưởng các sở, ban, ngành tỉnh, Chủ tịch Ủy ban nhân dân các huyện, thành phố và các cơ quan có liên quan chịu trách nhiệm thi hành quyết định này./.",
+      "clauses": [],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [
+    {
+      "id": "att_1",
+      "title": "Danh mục văn bản quy phạm pháp luật do Hội đồng nhân dân, Ủy ban nhân dân tỉnh Lai Châu ban hành hết hiệu lực toàn bộ hoặc hết hiệu lực một phần năm 2015",
+      "source_reference": "Điều 1",
+      "included_in_source": false
+    }
+  ],
+  "recipients": [],
+  "signature": {
+    "authority": "CHỦ TỊCH ỦY BAN NHÂN DÂN TỈNH LAI CHÂU",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Đỗ Ngọc An"
+  },
+  "legal_effect": {
+    "effective_from": "2016-05-18",
+    "supersedes": [],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 18 tháng 5 năm 2016",
+        "normalized_text": "2016-05-18",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "CHỦ TỊCH ỦY BAN NHÂN DÂN",
+        "note": "Dòng cơ quan ban hành ở góc trái chỉ ghi 'TỈNH', thiếu tên tỉnh (tên đầy đủ là Lai Châu theo dòng ban hành); giữ nguyên theo nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Tên cơ quan ban hành ở đầu văn bản thiếu tên tỉnh ('TỈNH').",
+      "Nguồn nói 'các Danh mục' nhưng không nêu số lượng và không có nội dung; ghi thành một phụ lục chưa có trong nguồn."
+    ]
+  }
+}

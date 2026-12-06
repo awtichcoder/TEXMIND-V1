@@ -1,0 +1,114 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Ban hành kèm theo Quyết định này Quy chế phối hợp thực hiện công tác quản lý nhà nước về trách nhiệm bồi thường của Nhà nước trên địa bàn tỉnh Kon Tum.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày 09 tháng 01 năm 2023.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Thủ trưởng các cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh; Thủ trưởng các cơ quan Trung ương được tổ chức theo ngành dọc đóng chân trên địa bàn tỉnh; Chủ tịch Ủy ban nhân dân cấp huyện; Chủ tịch Ủy ban nhân dân cấp xã và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "attachment_1",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "Quy chế phối hợp thực hiện công tác quản lý nhà nước về trách nhiệm bồi thường của Nhà nước trên địa bàn tỉnh Kon Tum"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "50/2022/QĐ-UBND",
+    "issue_date": "2022-12-30",
+    "issue_date_text": "Kon Tum, ngày 30 tháng 12 năm 2022",
+    "issue_place": "Kon Tum",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH KON TUM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015 ;",
+    "Căn cứ Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+    "Căn cứ Luật Trách nhiệm bồi thường của Nhà nước ngày 20 tháng 6 năm 2017;",
+    "Căn cứ Nghị định số 68/2017/NĐ-CP ngày 15 tháng 5 năm 2018 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Trách nhiệm bồi thường của Nhà nước;",
+    "Căn cứ Thông tư số 08/2019/TT-BTP ngày 10 tháng 12 năm 2019 của Bộ trưởng Bộ Tư pháp quy định biện pháp thực hiện chức năng quản lý nhà nước về công tác bồi thường Nhà nước;",
+    "Căn cứ Thông tư số 09/2019/TT-BTP ngày 10 tháng 12 năm 2019 của Bộ trưởng Bộ Tư pháp quy định biện pháp hỗ trợ, hướng dẫn người bị thiệt hại thực hiện thủ tục yêu cầu bồi thường Nhà nước;",
+    "Theo đề nghị của Giám đốc Sở Tư pháp tại Tờ trình số 129/TTr-STP ngày 26 tháng 12 năm 2022."
+  ],
+  "legal_effect": {
+    "effective_from": "2023-01-09",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2022-12-30",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "ngày 30 tháng 12 năm 2022"
+      },
+      {
+        "normalized_text": "2023-01-09",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "ngày 09 tháng 01 năm 2023"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Nghi lỗi gõ tại chức danh ký; giữ nguyên văn nguồn.",
+        "source_text": "CHỦ TỊCHH"
+      },
+      {
+        "note": "Năm trong số hiệu là 2017 nhưng ngày ban hành được ghi là năm 2018; cần đối chiếu, giữ nguyên văn nguồn.",
+        "source_text": "Nghị định số 68/2017/NĐ-CP ngày 15 tháng 5 năm 2018"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Chức danh ký 'CHỦ TỊCHH' nghi lỗi gõ, được giữ nguyên.",
+      "Năm trong số hiệu Nghị định số 68/2017/NĐ-CP khác năm tại ngày ban hành được ghi trong nguồn; cần đối chiếu.",
+      "Nguồn không bao gồm nội dung Quy chế ban hành kèm theo tại Điều 1."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_198",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCHH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Lê Ngọc Tuấn"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "159492"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Ban hành Quy chế phối hợp thực hiện công tác quản lý Nhà nước về trách nhiệm bồi thường của Nhà nước trên địa bàn tỉnh"
+  }
+}

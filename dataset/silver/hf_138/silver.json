@@ -1,0 +1,97 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Ban hành kèm theo Quyết định này Quy chế xây dựng và ban hành văn bản quy phạm pháp luật của Ủy ban nhân dân tỉnh Điện Biên.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày 10 tháng 6 năm 2025 và thay thế Quyết định số 16/2021/QĐ-UBND ngày 30 tháng 7 năm 2021 của Ủy ban nhân dân tỉnh Điện Biên ban hành Quy chế xây dựng, ban hành văn bản quy phạm pháp luật của Ủy ban nhân dân tỉnh Điện Biên.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng Ủy ban nhân dân tỉnh, Giám đốc Sở Tư pháp, Thủ trưởng các sở, ngành, đoàn thể tỉnh; UBND các cấp và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "attachment_quy_che_xay_dung_va_ban_hanh_vbqppl",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "Quy chế xây dựng và ban hành văn bản quy phạm pháp luật của Ủy ban nhân dân tỉnh Điện Biên"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "Ủy ban nhân dân ban hành Quyết định b an hành Quy chế x ây dựng và ban hành văn bản quy phạm pháp luật của Ủy ban nhân dân tỉnh Điện Biên .",
+  "header": {
+    "document_number": "33/2025/QĐ-UBND",
+    "issue_date": "2025-06-03",
+    "issue_date_text": "Điện Biên, ngày 03 tháng 6 năm 2025",
+    "issue_place": "Điện Biên",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH ĐIỆN BIÊN",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 02 năm 20 2 5;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 19 tháng 02 năm 2025;",
+    "Căn cứ Nghị định số 78/2025/NĐ-CP ngày 01 tháng 4 năm 2025 của Chính phủ q uy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Ban hành văn bản quy phạm pháp luật;",
+    "Theo đề nghị của Giám đốc Sở Tư pháp;"
+  ],
+  "legal_effect": {
+    "effective_from": "2025-06-10",
+    "review_note": "Kết quả trích xuất chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 16/2021/QĐ-UBND ngày 30 tháng 7 năm 2021 của Ủy ban nhân dân tỉnh Điện Biên ban hành Quy chế xây dựng, ban hành văn bản quy phạm pháp luật của Ủy ban nhân dân tỉnh Điện Biên"
+    ]
+  },
+  "provenance": {
+    "normalizations": [],
+    "source_anomalies": [
+      {
+        "note": "Nguồn có các khoảng trắng bất thường nghi lỗi OCR trong các cụm “20 2 5”, “q uy định”, “b an hành”, “x ây dựng” và trước dấu chấm cuối câu enactment; đã giữ nguyên văn.",
+        "source_text": "20 2 5; q uy định; b an hành; x ây dựng; Điện Biên ."
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn có các khoảng trắng bất thường nghi lỗi OCR, được giữ nguyên văn.",
+      "Nguồn không có dòng ký (kiểu \"(Đã ký)\"); signature.signed_status = null."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hf_138",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": null,
+    "signer_name": "Lê Thành Đô"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "178084"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Ban hành Quy chế xây dựng và ban hành văn bản quy phạm pháp luật của Ủy ban nhân dân tỉnh Điện Biên"
+  }
+}

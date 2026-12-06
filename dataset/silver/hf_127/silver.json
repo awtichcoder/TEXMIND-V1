@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_127",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "100693",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH BÌNH ĐỊNH",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "21/2009/QĐ-UBND",
+    "issue_place": "Bình Định",
+    "issue_date": "2009-07-09",
+    "issue_date_text": "Bình Định, ngày 09 tháng 7 năm 2009"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc hủy bỏ Quyết định số 13/2003/QĐ-UB ngày 22/01/2003 của UBND tỉnh Bình Định"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức HĐND và UBND ngày 26/11/2003;",
+    "Căn cứ Luật ban hành Văn bản quy phạm pháp luật của HĐND và UBND ngày 03/12/2004;",
+    "Căn cứ Chỉ thị số 21/2007/CT-TTg ngày 04/9/2007 của Thủ tướng Chính phủ về thực hiện chế độ cho vay ưu đãi để học đại học, cao đẳng và dạy nghề;",
+    "Căn cứ Thông tư liên tịch số 13/2008/TTLT-BGDĐT-BLĐTBXH-BTC-BNV-UBDT ngày 07/4/2008 của liên Bộ Giáo dục & Đào tạo, Bộ Lao động - Thương binh & Xã hội, Bộ Tài chính, Bộ Nội vụ và Ủy ban Dân tộc hướng dẫn thực hiện một số Điều Nghị định số 134/2006/NĐ-CP ngày 14/11/2006 của Chính phủ quy định chế độ cử tuyển vào các cơ sở giáo dục trình độ đại học, cao đẳng, trung cấp thuộc hệ thống giáo dục quốc dân;",
+    "Căn cứ Thông tư số 23/2008/TTLT-BGDĐT-BLĐTBXH-BTC ngày 28/4/2008 của Bộ Giáo dục & Đào tạo, Bộ Lao động - Thương binh & Xã hội, Bộ Tài chính hướng dẫn thực hiện Quyết định số 152/2007/QĐ-TTg ngày 14/9/2007 của Thủ tướng Chính phủ về học bổng chính sách đối với học sinh, sinh viên học tại các cơ sở giáo dục thuộc hệ thống giáo dục quốc dân;",
+    "Căn cứ quyết định số 44/2007/QĐ-UBND ngày 17/12/2007 của UBND tỉnh Bình Định về việc ban hành Quy định chế độ trợ cấp đối với cán bộ, công chức trên địa bàn tỉnh được cử đi học; Quyết định số 45/2007/QĐ-UBND ngày 17/12/2007 của UBND tỉnh Bình Định về việc ban hành Quy định một số chính sách đào tạo cán bộ khoa học công nghệ có trình độ cao;",
+    "Xét đề nghị của Giám đốc Sở Giáo dục - Đào tạo,"
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Hủy bỏ Quyết định số 13/2003/QĐ-UB ngày 22/01/2003 của UBND tỉnh Bình Định về việc ban hành Quy định chính sách trợ cấp học phí, học bổng cho sinh viên đại học, cao đẳng, học sinh THCN; chính sách khuyến khích sau đại học, kể cả đi tu nghiệp nước ngoài.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày ký",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Chánh Văn phòng UBND tỉnh, Giám đốc các Sở Giáo dục - Đào tạo, Nội vụ, Khoa học và Công nghệ, Tài chính, Chủ tịch UBND các huyện thành phố và Thủ trưởng các cơ quan, đơn vị có liên quan chịu trách nhiệm thi hành Quyết định này.",
+      "clauses": [],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": null,
+    "signer_name": "Nguyễn Văn Thiện"
+  },
+  "legal_effect": {
+    "effective_from": "2009-07-09",
+    "supersedes": [
+      "Quyết định số 13/2003/QĐ-UB ngày 22/01/2003 của UBND tỉnh Bình Định"
+    ],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 09 tháng 7 năm 2009",
+        "normalized_text": "2009-07-09",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "Quyết định này có hiệu lực thi hành kể từ ngày ký",
+        "note": "Điều 2 không có dấu chấm kết thúc; giữ nguyên theo nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn không có dòng ký (kiểu \"(Đã ký)\"); signature.signed_status = null."
+    ]
+  }
+}

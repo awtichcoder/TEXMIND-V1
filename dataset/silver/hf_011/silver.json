@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_011",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "26019",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "39/2001/QĐ-BGD",
+    "issue_place": "Hà Nội",
+    "issue_date": "2001-08-28",
+    "issue_date_text": "Hà Nội, ngày 28 tháng 8 năm 2001"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc ban hành Quy chế tổ chức và hoạt động của các trường ngoài công lập"
+  },
+  "legal_bases": [
+    "Căn cứ Nghị định số 15/CP ngày 2/3/1993 của Chính phủ về nhiệm vụ, quyền hạn và trách nhiệm quản lý nhà nước của Bộ, cơ quan ngang Bộ;",
+    "Căn cứ Nghị định số 29/CP ngày 30/3/1994 của Chính phủ về nhiệm vụ, quyền hạn và tổ chức bộ máy của Bộ Giáo dục và Đào tạo;",
+    "Căn cứ Nghị định số 43/2000/NĐ-CP ngày 30/8/2000 của Chính phủ quy định chi tiết và hướng dàn thi hành một số diều của luật Giáo dục;",
+    "Theo đề nghị của Chánh Văn phòng,"
+  ],
+  "enactment": "QUYẾT ĐỊNH",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Ban hành kèm theo Quyết định này Quy chế tổ chức và hoạt động các trường ngoài công lập.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Quyết định này có hiệu lực sau 15 ngày kể từ ngày ký. Quyết định này thay thế các quyết định sau của Bộ trưởng Bộ Giáo dục và Đào tạo: Quyết định số 1245/QĐ ngày 11/9/1990 về việc ban hành Quy chế nhóm trẻ gia đình, lớp mẫu giáo gia đình, nhóm trẻ và trường mẫu giáo dân lập, Quyết định số 1447/GD-ĐT về việc ban hành Quy chế trường lớp mầm non tư thục, Quyết định số 1931/QĐ ngày 20/8/1991 về việc ban hành Quy chế trường phổ thông dân lập, Quyết định số 1932/QĐ ngày 20-8-1991 về việc ban hành Quy chế trường phổ thông bán công.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Thủ trưởng các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ có trường cao đẳng, trường trung học chuyên nghiệp trực thuộc; Chủ tịch Uỷ ban nhân dân tỉnh, thành phố trực thuộc Trung ương; Chánh Văn phòng, Vụ trưởng Vụ tổ chức - cán bộ, Thủ trưởng các đơn vị có liên quan thuộc cơ quan Bộ Giáo dục và Đào tạo; Giám đốc Sở Giáo dục và Đào tạo, hiệu trưởng các trường có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "clauses": [],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [
+    {
+      "id": "att_1",
+      "title": "Quy chế tổ chức và hoạt động các trường ngoài công lập",
+      "source_reference": "Điều 1",
+      "included_in_source": false
+    }
+  ],
+  "recipients": [],
+  "signature": {
+    "authority": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "delegation": null,
+    "position": "BỘ TRƯỞNG",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Nguyễn Minh Hiển"
+  },
+  "legal_effect": {
+    "effective_from": "2001-09-12",
+    "supersedes": [
+      "Quyết định số 1245/QĐ ngày 11/9/1990 về việc ban hành Quy chế nhóm trẻ gia đình, lớp mẫu giáo gia đình, nhóm trẻ và trường mẫu giáo dân lập",
+      "Quyết định số 1447/GD-ĐT về việc ban hành Quy chế trường lớp mầm non tư thục",
+      "Quyết định số 1931/QĐ ngày 20/8/1991 về việc ban hành Quy chế trường phổ thông dân lập",
+      "Quyết định số 1932/QĐ ngày 20-8-1991 về việc ban hành Quy chế trường phổ thông bán công"
+    ],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 28 tháng 8 năm 2001",
+        "normalized_text": "2001-08-28",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      },
+      {
+        "source_text": "sau 15 ngày kể từ ngày ký",
+        "normalized_text": "2001-09-12",
+        "reason": "Chuẩn hóa ngày có hiệu lực sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "hướng dàn thi hành một số diều",
+        "note": "Nghi lỗi gõ ('dàn', 'diều'); giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "QUYẾT ĐỊNH",
+        "note": "Dòng ban hành không có dấu hai chấm; giữ nguyên theo nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn có lỗi gõ nghi ngờ trong căn cứ thứ ba ('hướng dàn', 'diều').",
+      "Quy chế ban hành kèm theo không có nội dung trong nguồn.",
+      "Ngày có hiệu lực tính bằng ngày ký cộng 15 ngày."
+    ]
+  }
+}

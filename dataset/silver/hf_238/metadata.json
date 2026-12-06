@@ -1,0 +1,38 @@
+{
+  "sample_id": "hf_238",
+  "source_id": "166220",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 908,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND Tỉnh Bắc Ninh"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 09/2024/QĐ-UBND Bãi bỏ Quyết định số 15/2019/QĐ-UBND ngày 15/8/2019 của Uỷ ban nhân dân tỉnh ban hành Quy chế xây dựng, quản lý và thực hiện Chương trình xúc tiến đầu tư, thương mại và du lịch tỉnh Bắc Ninh",
+    "document_number": "09/2024/QĐ-UBND",
+    "issuing_date": "28/03/2024",
+    "issuer": "UBND Tỉnh Bắc Ninh"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_2/clean_text/hf_238.txt"
+  },
+  "extracted_by": "claude-opus-5-5 (Claude Code)",
+  "extracted_on": "2026-11-24",
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2583
+}

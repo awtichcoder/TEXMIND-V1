@@ -1,0 +1,98 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Cho phép thành lập Hội Bảo vệ quyền trẻ em Việt Nam.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Hội Bảo vệ quyền trẻ em Việt Nam có tư cách pháp nhân, con dấu và tài khoản riêng, tự lo kinh phí và phương tiện hoạt động."
+        }
+      ],
+      "heading": "Hội Bảo vệ quyền trẻ em Việt Nam tổ chức, hoạt động theo Điều lệ Hội được Bộ trưởng Bộ Nội vụ phê duyệt và chịu sự quản lý nhà nước của Bộ Lao động - Thương binh và Xã hội về lĩnh vực hoạt động của Hội.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực kể từ ngày ký.",
+      "number": 3,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chủ tịch Hội Bảo vệ quyền trẻ em Việt Nam, Vụ trưởng Vụ Tổ chức phi chính phủ và Chánh Văn phòng Bộ chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 4,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "464/QĐ-BNV",
+    "issue_date": "2008-04-08",
+    "issue_date_text": "Hà Nội, ngày 08 tháng 4 năm 2008",
+    "issue_place": "Hà Nội",
+    "issuer": "BỘ NỘI VỤ",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Sắc lệnh số 102/SL -L004 ngày 20/5/1957 ban hành Luật quy định về quyền lập Hội;",
+    "Căn cứ Nghị định của Chính phủ số 45/2003/NĐ-CP ngày 09/5/2003 quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nội vụ;",
+    "Căn cứ Nghị định của Chính phủ số 88/2003/NĐ-CP ngày 30/7/2003 quy định về tổ chức, hoạt động và quản lý hội;",
+    "Xét đề nghị của Trưởng Ban vận động thành lập Hội Bảo vệ quyền trẻ em Việt Nam và đề nghị của Vụ trưởng Vụ Tổ chức phi chính phủ;"
+  ],
+  "legal_effect": {
+    "effective_from": "2008-04-08",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2008-04-08",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO; ngày có hiệu lực được xác định theo Điều 3.",
+        "source_text": "ngày 08 tháng 4 năm 2008"
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": []
+  },
+  "recipients": [],
+  "sample_id": "hg_109",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "BỘ NỘI VỤ",
+    "delegation": null,
+    "position": "BỘ TRƯỞNG",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Trần Văn Tuấn"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "88294"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Cho phép thành lập Hội Bảo vệ quyền trẻ em Việt Nam"
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hg_425",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "97433",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH ĐỒNG NAI",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "11/2015/QĐ-UBND",
+    "issue_place": "Đồng Nai",
+    "issue_date": "2015-06-02",
+    "issue_date_text": "Đồng Nai, ngày 02 tháng 6 năm 2015"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc Quy định giá một số dịch vụ điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế trên địa bàn tỉnh Đồng Nai"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Hội đồng nhân dân và Ủy ban nhân dân được Quốc hội thông qua ngày 26/11/2003;",
+    "Căn cứ Luật Khám bệnh, chữa bệnh được Quốc hội thông qua ngày 23/11/2009;",
+    "Căn cứ Luật Giá được Quốc hội thông qua ngày 20/6/2012;",
+    "Căn cứ Nghị định số 85/2012/NĐ-CP ngày 15/10/2012 của Chính phủ về cơ chế hoạt động, cơ chế tài chính đối với các đơn vị sự nghiệp y tế công lập và giá dịch vụ khám bệnh, chữa bệnh của các cơ sở khám bệnh, chữa bệnh công lập;",
+    "Căn cứ Nghị định số 96/2012/NĐ-CP ngày 15/11/2012 của Chính phủ quy định về điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế;",
+    "Căn cứ Nghị định số 177/2013/NĐ-CP ngày 14/11/2013 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Giá;",
+    "Căn cứ Thông tư số 35/2014/TT-BYT ngày 13/11/2014 của Bộ Y tế về quy định định mức kinh tế kỹ thuật làm cơ sở xây dựng giá dịch vụ;",
+    "Căn cứ Thông tư Liên tịch số 38/2014/TTLT-BYT-BTC ngày 14/11/2014 của liên Bộ Y tế - Bộ Tài chính ban hành mức tối đa khung giá một số dịch vụ điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế;",
+    "Theo đề nghị của Giám đốc Sở Y tế tại Tờ trình số 1302/TTr-SYT ngày 21/4/2015 về việc quy định giá một số dịch vụ điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế trên địa bàn tỉnh,"
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Quy định giá một số dịch vụ điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế trên địa bàn tỉnh, cụ thể như sau:",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Phạm vi điều chỉnh và đối tượng áp dụng",
+          "children": [
+            {
+              "number": null,
+              "text": "Quyết định này quy định mức giá cụ thể của 07 dịch vụ được áp dụng đối với các cơ quan, tổ chức, cá nhân liên quan đến quản lý, cung ứng và sử dụng dịch vụ điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế tại các cơ sở điều trị nghiện của Nhà nước trên địa bàn tỉnh Đồng Nai."
+            }
+          ]
+        },
+        {
+          "number": "2",
+          "text": "Mức giá dịch vụ"
+        },
+        {
+          "number": "3",
+          "text": "Quản lý, sử dụng nguồn thu từ dịch vụ điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế thực hiện theo quy định tại Điều 4 Thông tư Liên tịch số 38/2014/TTLT-BYT-BTC ngày 14/11/2014 của liên Bộ Y tế - Bộ Tài chính, cụ thể như sau:",
+          "children": [
+            {
+              "number": "a",
+              "text": "Khoản thu từ dịch vụ điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế quy định tại Quyết định này được để lại toàn bộ cho đơn vị sử dụng."
+            },
+            {
+              "number": "b",
+              "text": "Việc quản lý, sử dụng nguồn thu từ dịch vụ thực hiện theo quy định pháp luật hiện hành về cơ chế hoạt động, cơ chế tài chính đối với đơn vị sự nghiệp y tế công lập."
+            }
+          ]
+        }
+      ],
+      "related_table_ids": [
+        "table_1"
+      ]
+    },
+    {
+      "number": 2,
+      "heading": "Giao Sở Y tế chủ trì, phối hợp với Sở Tài chính hướng dẫn, kiểm tra việc thực hiện Quyết định này. Trong quá trình thực hiện nếu có khó khăn, vướng mắc, Sở Y tế báo cáo UBND tỉnh xem xét, quyết định.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Quyết định này có hiệu lực thi hành sau 10 ngày kể từ ngày ký.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 4,
+      "heading": "Chánh Văn phòng UBND tỉnh, Giám đốc các sở, ngành: Y tế, Tài chính, Lao động - Thương binh và Xã hội, Công an tỉnh, UBND các huyện, thị xã Long Khánh, thành phố Biên Hòa, Thủ trưởng các cơ quan, đơn vị, cá nhân liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "clauses": [],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [
+    {
+      "table_id": "table_1",
+      "title": "Mức giá dịch vụ",
+      "unit": null,
+      "header_rows": [
+        [
+          "STT",
+          "Tên dịch vụ",
+          "Đơn vị tính",
+          "Mức giá",
+          "Ghi chú"
+        ]
+      ],
+      "rows": [
+        [
+          "I",
+          "Khám (không bao gồm xét nghiệm và thuốc)",
+          "",
+          "",
+          ""
+        ],
+        [
+          "01",
+          "Khám ban đầu",
+          "Đồng/lần khám/người",
+          "46.000",
+          "Tối đa không quá 01 lần/người/quá trình điều trị"
+        ],
+        [
+          "02",
+          "Khám khởi liều điều trị",
+          "Đồng/lần khám/người",
+          "15.000",
+          "Tối đa không quá 01 lần/người/quá trình điều trị"
+        ],
+        [
+          "03",
+          "Khám định kỳ",
+          "Đồng/lần khám/người",
+          "10.000",
+          "01 lần/01 tháng hoặc theo yêu cầu"
+        ],
+        [
+          "II",
+          "Cấp phát thuốc (không bao gồm thuốc)",
+          "",
+          "",
+          ""
+        ],
+        [
+          "01",
+          "Tại cơ sở điều trị thay thế",
+          "Đồng/lần người/ngày",
+          "7.000",
+          ""
+        ],
+        [
+          "02",
+          "Tại cơ sở cấp phát thuốc điều trị thay thế",
+          "Đồng/lần /người/ngày",
+          "6.000",
+          ""
+        ],
+        [
+          "III",
+          "Tư vấn (không bao gồm thuốc và xét nghiệm)",
+          "",
+          "",
+          ""
+        ],
+        [
+          "01",
+          "Tư vấn cá nhân",
+          "Đồng/lần/\nngười",
+          "10.000",
+          "Năm đầu điều trị (không quá 14 lần/năm)\nTừ năm điều trị thứ hai (không quá 04 lần/năm)\nTư vấn khác theo yêu cầu của bệnh nhân"
+        ],
+        [
+          "02",
+          "Tư vấn nhóm",
+          "Đồng/lần/\nngười",
+          "5.000",
+          "Năm đầu điều trị (không quá 06 lần/năm)\nTừ năm điều trị thứ hai (không quá 04 lần/năm)"
+        ]
+      ]
+    }
+  ],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Nguyễn Thành Trí"
+  },
+  "legal_effect": {
+    "effective_from": "2015-06-12",
+    "supersedes": [],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 02 tháng 6 năm 2015",
+        "normalized_text": "2015-06-02",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601."
+      },
+      {
+        "source_text": "Quyết định này có hiệu lực thi hành sau 10 ngày kể từ ngày ký.",
+        "normalized_text": "2015-06-12",
+        "reason": "Tính ngày có hiệu lực bằng cách cộng 10 ngày vào ngày ký 2015-06-02."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "Đồng/lần người/ngày",
+        "note": "Đơn vị tính không có dấu phân cách giữa 'lần' và 'người'; giữ nguyên nguồn."
+      },
+      {
+        "source_text": "Đồng/lần /người/ngày",
+        "note": "Đơn vị tính có khoảng trắng trước dấu '/người'; giữ nguyên nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Đơn vị tính 'Đồng/lần người/ngày' không có dấu phân cách giữa 'lần' và 'người'; đã giữ nguyên.",
+      "Đơn vị tính 'Đồng/lần /người/ngày' có khoảng trắng trước dấu '/người'; đã giữ nguyên.",
+      "Nguồn bảng ở dạng văn bản không thể hiện đường kẻ và cấu trúc ô gộp; các đoạn ghi chú liên tiếp được giữ trong cùng ô của dịch vụ tương ứng, các ô không có nội dung được biểu diễn bằng chuỗi rỗng."
+    ]
+  }
+}

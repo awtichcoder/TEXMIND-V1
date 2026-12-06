@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_271",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "97791",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH KIÊN GIANG",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "29/2011/QĐ-UBND",
+    "issue_place": "Kiên Giang",
+    "issue_date": "2011-09-14",
+    "issue_date_text": "Kiên Giang, ngày 14 tháng 9 năm 2011"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc ban hành mức thu, chế độ thu, nộp, quản lý và sử dụng lệ phí đăng ký giao dịch bảo đảm và phí cung cấp thông tin về giao dịch bảo đảm trên địa bàn tỉnh Kiên Giang"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Hội đồng nhân dân và Ủy ban nhân dân ngày 26 tháng 11 năm 2003;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật của Hội đồng nhân dân, Ủy ban nhân dân ngày 03 tháng 12 năm 2004;",
+    "Căn cứ Pháp lệnh Phí và Lệ phí ngày 28 tháng 8 năm 2001;",
+    "Căn cứ Thông tư liên tịch số 69/2011/TTLT-BTC-BTP ngày 18 tháng 5 năm 2011 của liên Bộ Tài chính, Bộ Tư pháp hướng dẫn chế độ thu, nộp, quản lý và sử dụng lệ phí đăng ký giao dịch bảo đảm, phí cung cấp thông tin về giao dịch bảo đảm và phí sử dụng dịch vụ khách hàng thường xuyên;",
+    "Căn cứ Nghị quyết số 23/2011/NQ-HĐND ngày 20 tháng 7 năm 2011 của Hội đồng nhân dân tỉnh Kiên Giang khóa VIII, kỳ họp thứ hai về việc ban hành lệ phí đăng ký giao dịch bảo đảm và phí cung cấp thông tin về giao dịch bảo đảm trên địa bàn tỉnh Kiên Giang;",
+    "Theo đề nghị của Giám đốc Sở Tài chính tại Tờ trình số 305/TTr-STC ngày 08 tháng 8 năm 2011 về việc ban hành mức thu, chế độ thu, nộp, quản lý và sử dụng lệ phí đăng ký giao dịch bảo đảm và phí cung cấp thông tin về giao dịch bảo đảm trên địa bàn tỉnh Kiên Giang,"
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Ban hành mức thu, chế độ thu, nộp, quản lý, sử dụng lệ phí đăng ký giao dịch bảo đảm và phí cung cấp thông tin về giao dịch bảo đảm trên địa bàn tỉnh Kiên Giang.",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Đối tượng áp dụng: Tổ chức, cá nhân yêu cầu đăng ký giao dịch bảo đảm, hợp đồng, thông báo việc kê biên tài sản thi hành án; yêu cầu cung cấp thông tin về giao dịch bảo đảm, hợp đồng, tài sản kê biên; cung cấp bản sao văn bản chứng nhận nội dung đăng ký giao dịch bảo đảm, hợp đồng, thông báo việc kê biên tài sản thi hành án phải nộp các khoản lệ phí đăng ký giao dịch bảo đảm, phí cung cấp thông tin về giao dịch bảo đảm."
+        },
+        {
+          "number": "2",
+          "text": "Mức thu:",
+          "children": [
+            {
+              "number": "a",
+              "text": "Lệ phí đăng ký giao dịch bảo đảm:",
+              "children": [
+                {
+                  "number": "-",
+                  "text": "Đăng ký giao dịch bảo đảm là 65.000 đồng/hồ sơ;"
+                },
+                {
+                  "number": "-",
+                  "text": "Đăng ký văn bản thông báo về việc xử lý tài sản bảo đảm là 55.000 đồng/hồ sơ;"
+                },
+                {
+                  "number": "-",
+                  "text": "Đăng ký thay đổi nội dung giao dịch bảo đảm đã đăng ký là 50.000 đồng/hồ sơ;"
+                },
+                {
+                  "number": "-",
+                  "text": "Xóa đăng ký giao dịch bảo đảm là 15.000 đồng/hồ sơ."
+                }
+              ]
+            },
+            {
+              "number": "b",
+              "text": "Phí cung cấp thông tin về giao dịch bảo đảm:",
+              "children": [
+                {
+                  "number": null,
+                  "text": "Phí cung cấp thông tin về giao dịch bảo đảm (bao gồm cả trường hợp cung cấp văn bản chứng nhận hoặc bản sao văn bản chứng nhận về giao dịch bảo đảm, hợp đồng, thông báo việc kê biên tài sản thi hành án) là 25.000 đồng/hồ sơ."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "3",
+          "text": "Các trường hợp không thu phí cung cấp thông tin về giao dịch bảo đảm và lệ phí đăng ký giao dịch bảo đảm được thực hiện theo quy định tại Khoản 3, Khoản 4 thuộc Điều 1 của Thông tư liên tịch số 69/2011/TTLT-BTC-BTP ."
+        },
+        {
+          "number": "4",
+          "text": "Cơ quan được thu lệ phí đăng ký giao dịch bảo đảm và phí cung cấp thông tin về giao dịch bảo đảm gồm:",
+          "children": [
+            {
+              "number": "a",
+              "text": "Văn phòng Đăng ký quyền sử dụng đất thuộc Sở Tài nguyên và Môi trường; Văn phòng Đăng ký quyền sử dụng đất thuộc Phòng Tài nguyên và Môi trường các huyện, thị xã, thành phố (gọi chung là cấp huyện)."
+            },
+            {
+              "number": "b",
+              "text": "Ủy ban nhân dân xã trong trường hợp được Văn phòng Đăng ký quyền sử dụng đất cấp huyện ủy quyền thực hiện đăng ký thế chấp quyền sử dụng đất đối với hộ gia đình, cá nhân cư trú tại các xã ở xa Văn phòng này."
+            }
+          ]
+        },
+        {
+          "number": "5",
+          "text": "Quản lý và sử dụng:",
+          "children": [
+            {
+              "number": "a",
+              "text": "Đối với đơn vị sự nghiệp công lập được giao quyền tự chủ: Số phí thu được, được để lại 90% trên số tiền thu phí để trang trải chi phí hoạt động và thu phí; phần còn lại 10% nộp vào ngân sách nhà nước theo quyết định về phân cấp nguồn thu ngân sách nhà nước."
+            },
+            {
+              "number": "b",
+              "text": "Đối với cơ quan hành chính nhà nước và đơn vị sự nghiệp công lập chưa được giao quyền tự chủ:",
+              "children": [
+                {
+                  "number": null,
+                  "text": "Số phí thu được, được để lại 50% trên số tiền thu phí để trang trải chi phí hoạt động và thu phí; phần còn lại 50% nộp vào ngân sách nhà nước theo quyết định về phân cấp nguồn thu ngân sách nhà nước."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "6",
+          "text": "Chứng từ thu lệ phí cấp Giấy chứng nhận do cơ quan thuế phát hành, quản lý."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Giao trách nhiệm cho Giám đốc các Sở, ngành: Tài chính, Tài nguyên và Môi trường, Tư pháp, Cục Thuế tỉnh kiểm tra tình hình thu, nộp, quản lý và sử dụng lệ phí theo đúng quy định.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc các Sở, ngành: Tài chính, Tài nguyên và Môi trường, Tư pháp, Cục Thuế tỉnh; Giám đốc (Thủ trưởng) các sở, ban, ngành có liên quan; Chủ tịch Ủy ban nhân dân các huyện, thị xã, thành phố; Chủ tịch Ủy ban nhân dân các xã, phường, thị trấn và các tổ chức, cá nhân thuộc đối tượng thu, nộp lệ phí chịu trách nhiệm thi hành Quyết định này.",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Quyết định này có hiệu lực sau 10 ngày kể từ ngày ký và thay thế Quyết định số 24/2007/QĐ-UBND ngày 27 tháng 7 năm 2007 của Ủy ban nhân dân tỉnh Kiên Giang về việc Quy định ban hành mức thu, chế độ thu, nộp, quản lý và sử dụng lệ phí đăng ký giao dịch bảo đảm và phí cung cấp thông tin về giao dịch bảo đảm trên địa bàn tỉnh Kiên Giang."
+        }
+      ],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Lê Văn Thi"
+  },
+  "legal_effect": {
+    "effective_from": "2011-09-24",
+    "supersedes": [
+      "Quyết định số 24/2007/QĐ-UBND ngày 27 tháng 7 năm 2007 của Ủy ban nhân dân tỉnh Kiên Giang"
+    ],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 14 tháng 9 năm 2011",
+        "normalized_text": "2011-09-14",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      },
+      {
+        "source_text": "sau 10 ngày kể từ ngày ký",
+        "normalized_text": "2011-09-24",
+        "reason": "Chuẩn hóa ngày có hiệu lực sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "Chứng từ thu lệ phí cấp Giấy chứng nhận do cơ quan thuế phát hành, quản lý.",
+        "note": "Khoản 6 nhắc 'lệ phí cấp Giấy chứng nhận', không khớp tên lệ phí của Quyết định; giữ nguyên theo nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Khoản 6 Điều 1 có thể chép nhầm tên lệ phí.",
+      "Ngày có hiệu lực tính bằng ngày ký cộng 10 ngày."
+    ]
+  }
+}

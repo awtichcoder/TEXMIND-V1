@@ -1,0 +1,111 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Ban hành kèm theo Quyết định này Định mức kinh tế - kỹ thuật lập và điều chỉnh quy hoạch, kế hoạch sử dụng đất cấp tỉnh, cấp huyện trên địa bàn tỉnh Hậu Giang.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành từ ngày 31 tháng 5 năm 2025.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc Sở Nông nghiệp và Môi trường; Chủ tịch Ủy ban nhân dân huyện, thị xã, thành phố; Thủ trưởng các sở, ban, ngành tỉnh và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "attachment_1",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "Định mức kinh tế - kỹ thuật lập và điều chỉnh quy hoạch, kế hoạch sử dụng đất cấp tỉnh, cấp huyện trên địa bàn tỉnh Hậu Giang"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "Ủy ban nhân dân ban hành Quyết định ban hành Định mức kinh tế - kỹ thuật lập và điều chỉnh quy hoạch, kế hoạch sử dụng đất cấp tỉnh, cấp huyện trên địa bàn tỉnh Hậu Giang.",
+  "header": {
+    "document_number": "50/2025/QĐ-UBND",
+    "issue_date": "2025-05-21",
+    "issue_date_text": "Hậu Giang, ngày 21 tháng 5 năm 2025",
+    "issue_place": "Hậu Giang",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH HẬU GIANG",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 02 năm 2025;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 19 tháng 02 năm 2025;",
+    "Căn cứ Luật Đất đai ngày 18 tháng 01 năm 2024;",
+    "Căn cứ Luật sửa đổi, bổ sung một số điều của Luật Đất đai số 31/2024/QH15 , Luật Nhà ở số 27/2023/QH15 , Luật Kinh doanh bất động sản số 29/2023/QH15 và Luật Các tổ chức tín dụng số 32/2024/QH15 ngày 29 tháng 6 năm 2024;",
+    "Căn cứ Nghị định số 32/2019/NĐ-CP ngày 10 tháng 4 năm 2019 của Chính phủ quy định giao nhiệm vụ, đặt hàng hoặc đầu thầu cung cấp sản phẩm, dịch vụ công sử dụng ngân sách nhà nước từ nguồn kinh phí chi thường xuyên;",
+    "Căn cứ Nghị định số 102/2024/NĐ-CP ngày 30 tháng 7 năm 2024 của Chính phủ quy định chi tiết thi hành một số điều của Luật Đất đai;",
+    "Căn cứ Thông tư số 16/2021/TT-BTNMT ngày 27 tháng 9 năm 2021 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định xây dựng định mức kinh tế - kỹ thuật thuộc phạm vi quản lý nhà nước của Bộ Tài nguyên và Môi trường;",
+    "Căn cứ Thông tư số 29/2024/TT-BTNMT ngày 12 tháng 12 năm 2024 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định kỹ thuật về lập, điều chỉnh quy hoạch, kế hoạch sử dụng đất;",
+    "Theo đề nghị của Giám đốc Sở Nông nghiệp và Môi trường;"
+  ],
+  "legal_effect": {
+    "effective_from": "2025-05-31",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2025-05-21",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "ngày 21 tháng 5 năm 2025"
+      },
+      {
+        "normalized_text": "2025-05-31",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "ngày 31 tháng 5 năm 2025"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Cụm từ nghi lỗi gõ; giữ nguyên văn nguồn.",
+        "source_text": "đặt hàng hoặc đầu thầu"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn có cụm từ nghi lỗi gõ 'đầu thầu'; đã giữ nguyên văn.",
+      "Định mức ban hành kèm theo được nhắc tại Điều 1 nhưng không có nội dung trong nguồn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_254",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Trần Chí Hùng"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "177676"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Ban hành Định mức kinh tế - kỹ thuật lập và điều chỉnh quy hoạch, kế hoạch sử dụng đất cấp tỉnh, cấp huyện trên địa bàn tỉnh Hậu Giang"
+  }
+}

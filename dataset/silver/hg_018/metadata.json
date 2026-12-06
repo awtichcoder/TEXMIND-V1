@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_018",
+  "source_id": "33682",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 616,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND tỉnh Hậu Giang"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 23/2013/QĐ-UBND Ban hành Quy chế phối hợp trong công tác tổ chức tiếp công dân, giải quyết khiếu nại, tố cáo trên địa bàn tỉnh Hậu Giang",
+    "document_number": "23/2013/QĐ-UBND",
+    "issuing_date": "09/09/2013",
+    "issuer": "UBND tỉnh Hậu Giang"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_018.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2008
+}

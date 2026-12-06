@@ -1,0 +1,36 @@
+{
+  "sample_id": "hf_106",
+  "source_id": "23179",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1104,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "Bộ Nông nghiệp và Phát triển nông thôn"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 76/2001/QĐ-BNN Về việc phê duyệt dự án \"Bảo tồn, khôi phục và sử dụng rừng ở các vùng núi Việt Nam\" do Quỹ Sáng kiến Đác Uyn của Vương Quốc Anh viện trợ không hoàn lại.",
+    "document_number": "76/2001/QĐ-BNN",
+    "issuing_date": "23/07/2001",
+    "issuer": "Bộ Nông nghiệp và Phát triển nông thôn"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_2/clean_text/hf_106.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 3012
+}

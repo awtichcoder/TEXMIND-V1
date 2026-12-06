@@ -1,0 +1,114 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Ban hành kèm theo Quyết định này Quy định việc phối hợp cung cấp thông tin về nhà ở trên địa bàn tỉnh Nam Định.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực kể từ ngày 01 tháng 10 năm 2024.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc các sở: Tài nguyên và Môi trường, Xây dựng; Chủ tịch Ủy ban nhân dân các huyện, thành phố; Các tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "hg_145_attachment_1",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "Quy định việc phối hợp cung cấp thông tin về nhà ở trên địa bàn tỉnh Nam Định"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "/2024/QĐ-UBND 33",
+    "issue_date": "2024-09-17",
+    "issue_date_text": "Nam Định, ngày 17 tháng 9 năm 2024",
+    "issue_place": "Nam Định",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH NAM ĐỊNH",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+    "Căn cứ Luật Nhà ở ngày 27 tháng 11 năm 2023; Luật Đất đai ngày 18 tháng 01 năm 2024; Luật sửa đổi, bổ sung một số điều của Luật Đất đai số 31/2024/QH15, Luật Nhà ở số 27/2023/QH15, Luật Kinh doanh bất động sản số 29/2023/QH15, Luật Các tổ chức tín dụng số 32/2024/QH15 ngày 29 tháng 6 năm 2024;",
+    "Theo đề nghị của Giám đốc Sở Tài nguyên và Môi trường tại Tờ trình số 3710/TTr-STNMT ngày 29 tháng 8 năm 2024; Báo cáo thẩm định số 1427/BC-STP ngày 27 tháng 8 năm 2024 của Sở Tư pháp."
+  ],
+  "legal_effect": {
+    "effective_from": "2024-10-01",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2024-09-17",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601.",
+        "source_text": "ngày 17 tháng 9 năm 2024"
+      },
+      {
+        "normalized_text": "2024-10-01",
+        "reason": "Chuyển ngày có hiệu lực sang định dạng ISO 8601.",
+        "source_text": "ngày 01 tháng 10 năm 2024"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Số 33 xuất hiện sau phần /2024/QĐ-UBND; giữ nguyên thứ tự nguồn, không tự sửa số hiệu.",
+        "source_text": "Số: /2024/QĐ-UBND 33"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Số hiệu trong nguồn có thứ tự bất thường: 'Số: /2024/QĐ-UBND 33'; đã giữ nguyên.",
+      "Quy định ban hành kèm theo được nhắc tại Điều 1 nhưng không có nội dung trong nguồn."
+    ]
+  },
+  "recipients": [
+    "- Như Điều 3;",
+    "- Văn phòng Chính phủ;",
+    "- Bộ Tư pháp (Cục Kiểm tra VBQPPL);",
+    "- TT. Tỉnh ủy, TT. HĐND tỉnh;",
+    "- Đoàn đại biểu Quốc hội tỉnh;",
+    "- Đ/c Chủ tịch UBND tỉnh;",
+    "- Các đ/c Phó Chủ tịch UBND tỉnh;",
+    "- Công báo tỉnh, Cổng TTĐT tỉnh;"
+  ],
+  "sample_id": "hg_145",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. UỶ BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Trần Anh Dũng"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "170920"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Ban hành quy định việc phối hợp cung cấp thông tin về nhà ở trên địa bàn tỉnh Nam Định"
+  }
+}

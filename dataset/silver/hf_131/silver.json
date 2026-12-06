@@ -1,0 +1,248 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_131",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "50268",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH QUẢNG NAM",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "14/2012/QĐ-UBND",
+    "issue_place": "Quảng Nam",
+    "issue_date": "2012-06-27",
+    "issue_date_text": "Quảng Nam, ngày 27 tháng 6 năm 2012"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Sửa đổi, bổ sung quyết định số 38/2004/QĐ-UB ngày 04/6/2004 của UBND tỉnh về mức thu, nộp, quản lý và sử dụng phí qua đò trên địa bàn tỉnh Quảng Nam"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức HĐND và UBND ngày 26/11/2003;",
+    "Căn cứ Pháp lệnh phí và lệ phí số 38/2001/PL-UBTVQH10 ngày 28/8/2001 của Ủy ban Thường vụ Quốc hội;",
+    "Căn cứ Nghị định số 57/2002/NĐ-CP ngày 03/6/2002 của Chính phủ quy định chi tiết thi hành Pháp lệnh phí và lệ phí;",
+    "Căn cứ Nghị định số 24/2006/NĐ-CP ngày 06/3/2006 của Chính phủ quy sửa đổi, bổ sung Nghị định số 57/2002/NĐ-CP ;",
+    "Căn cứ Thông tư số 97/2006/TT-BTC ngày 16/10/2006 của Bộ Tài chính hướng dẫn về phí và lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân tỉnh, thành phố thuộc Trung ương;",
+    "Căn cứ Nghị quyết số 24/2011/NQ-HĐND ngày 09/12/2011 của Hội đồng nhân dân tỉnh Quảng Nam khoá VIII, Kỳ họp thứ 3 về việc sửa đổi, bổ sung, bãi bỏ, điều chỉnh một số loại phí, lệ phí trên địa bàn tỉnh;",
+    "Theo đề nghị của Sở Tài chính tại Tờ trình số 229/TTr-STC ngày 23/5 /2012,"
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Sửa đổi, bổ sung mức thu phí qua đò, phà",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Sửa đổi mức thu đối với phí đò ngang:"
+        },
+        {
+          "number": "2",
+          "text": "Sửa đổi mức thu đối với phí đò dọc:",
+          "children": [
+            {
+              "number": null,
+              "text": "Hành khách hoặc Chủ hàng thoả thuận với Chủ đò hoặc Bến khách về tiền cước vận chuyển cho phù hợp với điều kiện tình hình cụ thể, nhưng mức thu phí tối đa không quá 5.000 đồng/km/người hoặc 5.000 đồng/km/50kg hàng hoá."
+            }
+          ]
+        },
+        {
+          "number": "3",
+          "text": "Bổ sung mức thu phí qua phà do địa phương quản lý:"
+        },
+        {
+          "number": "4",
+          "text": "Về công tác quản lý, tổ chức thu, nộp và sử dụng tiền thu phí qua đò, phà thực hiện theo Quyết định 38/2004/QĐ-UB ngày 04/6/2004 của UBND tỉnh."
+        }
+      ],
+      "related_table_ids": [
+        "bang_1",
+        "bang_2"
+      ]
+    },
+    {
+      "number": 2,
+      "heading": "Quyết định này có hiệu lực thi hành sau 10 ngày, kể từ ngày ký. Các nội dung khác tại Quyết định 38/2004/QĐ-UB ngày 04/6/2004 của UBND tỉnh không thuộc phạm vi sửa đổi, bổ sung tại quyết định này vẫn còn hiệu lực thi hành.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Chánh Văn phòng UBND tỉnh, Giám đốc các Sở, ngành: Tài chính, Giao thông - Vận tải, Tư pháp, Cục Thuế, Kho bạc Nhà nước tỉnh, Chủ tịch UBND các huyện, thành phố, các tổ chức, cá nhân và thủ trưởng cơ quan liên quan chịu trách nhiệm thi hành quyết định này./.",
+      "clauses": [],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [
+    {
+      "table_id": "bang_1",
+      "title": "Mức thu phí đò ngang",
+      "unit": null,
+      "header_rows": [
+        [
+          "TT",
+          "Đối tượng thu",
+          "Đơn vị tính",
+          "Mức thu"
+        ]
+      ],
+      "rows": [
+        [
+          "1",
+          "Hành khách",
+          "Đồng/lượt",
+          "3.000"
+        ],
+        [
+          "2",
+          "Xe đạp",
+          "Đồng/lượt",
+          "1.000"
+        ],
+        [
+          "3",
+          "Xe máy",
+          "Đồng/lượt",
+          "3.000"
+        ],
+        [
+          "4",
+          "Hàng hoá từ 20kg - dưới 50kg",
+          "Đồng/lượt",
+          "2.000"
+        ],
+        [
+          "5",
+          "Hàng hoá từ 50kg trở lên",
+          "Đồng/50kg/lượt",
+          "4.000"
+        ]
+      ]
+    },
+    {
+      "table_id": "bang_2",
+      "title": "Mức thu phí qua phà do địa phương quản lý",
+      "unit": null,
+      "header_rows": [
+        [
+          "TT",
+          "Đối tượng thu",
+          "Đơn vị tính",
+          "Mức thu"
+        ]
+      ],
+      "rows": [
+        [
+          "1",
+          "Hành khách",
+          "Đồng/lượt",
+          "3.000"
+        ],
+        [
+          "2",
+          "Xe đạp",
+          "Đồng/lượt",
+          "1.000"
+        ],
+        [
+          "3",
+          "Xe máy",
+          "Đồng/lượt",
+          "3.000"
+        ],
+        [
+          "4",
+          "Hàng hoá từ 20kg - dưới 50kg",
+          "Đồng/lượt",
+          "2.000"
+        ],
+        [
+          "5",
+          "Hàng hoá từ 50kg trở lên",
+          "Đồng/50kg/lượt",
+          "3.000"
+        ],
+        [
+          "6",
+          "Xe ô tô < 7 chỗ",
+          "Đồng/lượt",
+          "30.000"
+        ],
+        [
+          "7",
+          "Xe ô tô > 7 chỗ",
+          "Đồng/lượt",
+          "35.000"
+        ],
+        [
+          "8",
+          "Xe ô tô tải (không có hàng hóa)",
+          "Đồng/lượt",
+          "30.000"
+        ],
+        [
+          "9",
+          "Xe ô tô tải (có hàng hóa)",
+          "Đồng/lượt",
+          "45.000"
+        ]
+      ]
+    }
+  ],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Lê Phước Thanh"
+  },
+  "legal_effect": {
+    "effective_from": "2012-07-07",
+    "supersedes": [],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 27 tháng 6 năm 2012",
+        "normalized_text": "2012-06-27",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      },
+      {
+        "source_text": "sau 10 ngày, kể từ ngày ký",
+        "normalized_text": "2012-07-07",
+        "reason": "Chuẩn hóa ngày có hiệu lực sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "Nghị định số 57/2002/NĐ-CP ;",
+        "note": "Có khoảng trắng thừa trước dấu chấm phẩy và chữ 'quy sửa đổi' nghi thừa chữ; giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "Tờ trình số 229/TTr-STC ngày 23/5 /2012",
+        "note": "Có khoảng trắng thừa trong ngày; giữ nguyên theo nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Bảng đò ngang nằm sau khoản 1, bảng phà nằm sau khoản 3 của Điều 1.",
+      "Quyết định chỉ sửa đổi, bổ sung nên supersedes để trống.",
+      "Ngày có hiệu lực tính bằng ngày ký cộng 10 ngày."
+    ]
+  }
+}

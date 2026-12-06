@@ -1,0 +1,37 @@
+{
+  "sample_id": "hg_258",
+  "source_id": "71003",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "rejected_quality",
+  "source_tokens": 1018,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": true,
+    "issuer": "UBND tỉnh Bình Phước"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 66/1998/QĐ-UB V/v: Phê duyệt kế hoạch triển khai Chương trình Công nghệ thông tin tỉnh Bình phước năm 1998",
+    "document_number": "66/1998/QĐ-UB",
+    "issuing_date": "26/05/1998",
+    "issuer": "UBND tỉnh Bình Phước"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_258.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2812,
+  "rejected_reason": "sót dòng nguồn: \"a/ Dự án tin học hoá quản lý Nhà nước tại Văn phòng UBND Tỉnh (tiếp th\" | sót dòng nguồn: \"b/ Dự án tin học hóa tại Văn phòng Tỉnh Ủy . Kinh phí 180 triệu đồng, \" | sót dòng nguồn: \"c/ Dự án tin học hóa tại sở Khoa học - Công nghệ và Môi trường. Kinh p\" | sót dòng nguồn: \"d/ Chương trình đào tạo CNTT của Tỉnh. Kinh phí 160,5 triệu đồng, tron\""
+}

@@ -1,0 +1,148 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": "1",
+          "text": "Cây giống xoài 10TCN 473-2001"
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "Cây giống chôm chôm 10TCN 474-2001"
+        },
+        {
+          "children": [],
+          "number": "3",
+          "text": "Cây giống măng cụt 10TCN 475-2001"
+        },
+        {
+          "children": [],
+          "number": "4",
+          "text": "Cây giống nhãn Nam 10TCN 476-2001"
+        },
+        {
+          "children": [],
+          "number": "5",
+          "text": "Cây giống sầu riêng 10TCN 477-2001"
+        }
+      ],
+      "heading": "Nay ban hành các Tiêu chuẩn cây giống cây ăn quả sau:",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực sau 15 ngày kể từ ngày ký",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Các Ông Chánh văn phòng Bộ, Vụ trưởng Vụ Khoa học công nghệ và CLSP, Viện trưởng Viện Cây ăn quả miền Nam, Thủ trưởng các đơn vị liên quan chịu trách nhiệm thi hành Quyết định này.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "attachment_1",
+      "included_in_source": false,
+      "source_reference": "Điều 1, khoản 1",
+      "title": "Cây giống xoài 10TCN 473-2001"
+    },
+    {
+      "id": "attachment_2",
+      "included_in_source": false,
+      "source_reference": "Điều 1, khoản 2",
+      "title": "Cây giống chôm chôm 10TCN 474-2001"
+    },
+    {
+      "id": "attachment_3",
+      "included_in_source": false,
+      "source_reference": "Điều 1, khoản 3",
+      "title": "Cây giống măng cụt 10TCN 475-2001"
+    },
+    {
+      "id": "attachment_4",
+      "included_in_source": false,
+      "source_reference": "Điều 1, khoản 4",
+      "title": "Cây giống nhãn Nam 10TCN 476-2001"
+    },
+    {
+      "id": "attachment_5",
+      "included_in_source": false,
+      "source_reference": "Điều 1, khoản 5",
+      "title": "Cây giống sầu riêng 10TCN 477-2001"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "106/2001/QĐ-BNN",
+    "issue_date": "2001-11-12",
+    "issue_date_text": "Hà Nội, ngày 12 tháng 11 năm 2001",
+    "issue_place": "Hà Nội",
+    "issuer": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ nghị định số 73/CP ngày 01 tháng 11 năm 1995 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy của Bộ Nông nghiệp và Phát triển nông thôn;",
+    "Căn cứ nghị định 86/CP ngày 8 tháng 12 năm 1995 của Chính phủ “Quy định phân công trách nhiệm quản lý nhà nước về chất lượng hàng hoá”;",
+    "Căn cứ Quyết định số 135/QĐ-BNN-KHCN của Bộ trưởng Bộ Nông nghiệp và phát triển nông thôn ban hành ngày 1/10/1999 về việc ban hành Quy chế lập, xét duyệt và ban hành tiêu chuẩn ngành;",
+    "Xét đề nghị của ông Vụ trưởng vụ Khoa học Công nghệ và CLSP,"
+  ],
+  "legal_effect": {
+    "effective_from": "2001-11-27",
+    "review_note": "Ngày hiệu lực được tính từ ngày ký theo Điều 2. Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2001-11-12",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601.",
+        "source_text": "Hà Nội, ngày 12 tháng 11 năm 2001"
+      },
+      {
+        "normalized_text": "2001-11-27",
+        "reason": "Tính ngày hiệu lực sau 15 ngày kể từ ngày ký 2001-11-12 theo Điều 2.",
+        "source_text": "Quyết định này có hiệu lực sau 15 ngày kể từ ngày ký"
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": []
+  },
+  "recipients": [],
+  "sample_id": "hf_092",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "delegation": "KT. BỘ TRƯỞNG BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "position": "THỨ TRƯỞNG",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Bùi Bá Bổng"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "22723"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc Ban hành Tiêu chuẩn cây giống cây ăn quả"
+  }
+}
