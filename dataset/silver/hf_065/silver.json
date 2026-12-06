@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_065",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "34134",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "UỶ BAN NHÂN DÂN TỈNH ĐIỆN BIÊN",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "document_number": "49/2004/QĐ-UBND",
+    "issue_place": "Điện Biên",
+    "issue_date": "2004-08-12",
+    "issue_date_text": "Điện Biên, ngày 12 tháng 8 năm 2004"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc phê duyệt Đề án cải cách thủ tục hành chính theo cơ chế \"một cửa\" của Ủy ban Nhân dân huyện Tủa Chùa"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức HĐND và UBND ngày 10/12/2003;",
+    "Căn cứ Quyết định số 181/2003/QĐ-TTg ngày 01/9/2003 của Thủ tướng Chính phủ về việc ban hành Quy chế thực hiện cơ chế \"một cửa\" tại cơ quan hành chính Nhà nước ở địa phương;",
+    "Xét đề nghị của UBND huyện Tủa Chùa tại Tờ trình số 112/TT-UB ngày 02/ 8/2004 về việc đề nghị phê duyệt Đề án thực hiện cơ chế \"một cửa\" tại UBND huyện Tủa Chùa;",
+    "Xét đề nghị của Giám đốc Sở Nội vụ,"
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Phê duyệt Đề án cải cách thủ tục hành chính theo cơ chế \"một cửa\" của UBND huyện Tủa Chùa (kèm theo Đề án).",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Chủ tịch UBND huyện Tủa Chùa có trách nhiệm phối hợp với các Sở, Ban, Ngành của tỉnh tổ chức thực hiện Đề án được phê duyệt.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Quyết định này có hiệu lực kể từ ngày 15/8/2004.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 4,
+      "heading": "Chánh Văn phòng UBND tỉnh, Giám đốc Sở Nội vụ, các thành viên Ban Chỉ đạo cải cách hành chính của tỉnh, Chủ tịch UBNĐ huyện Tủa Chùa, Thủ trưởng các cơ quan liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "clauses": [],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [
+    {
+      "id": "att_1",
+      "title": "Đề án cải cách thủ tục hành chính theo cơ chế \"một cửa\" của UBND huyện Tủa Chùa",
+      "source_reference": "Điều 1",
+      "included_in_source": false
+    }
+  ],
+  "recipients": [],
+  "signature": {
+    "authority": "T/M ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Quàng Văn Binh"
+  },
+  "legal_effect": {
+    "effective_from": "2004-08-15",
+    "supersedes": [],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 12 tháng 8 năm 2004",
+        "normalized_text": "2004-08-12",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      },
+      {
+        "source_text": "ngày 15/8/2004",
+        "normalized_text": "2004-08-15",
+        "reason": "Chuẩn hóa ngày có hiệu lực sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "Tờ trình số 112/TT-UB ngày 02/ 8/2004",
+        "note": "Có khoảng trắng thừa trong ngày; giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "Chủ tịch UBNĐ huyện Tủa Chùa",
+        "note": "Nghi lỗi gõ 'UBNĐ' (UBND); giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "T/M ỦY BAN NHÂN DÂN",
+        "note": "Nguồn viết 'T/M' thay cho 'TM.'; giữ nguyên theo nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn có lỗi gõ nghi ngờ 'UBNĐ' và khoảng trắng thừa trong ngày '02/ 8/2004'.",
+      "Đề án kèm theo không có nội dung trong nguồn."
+    ]
+  }
+}

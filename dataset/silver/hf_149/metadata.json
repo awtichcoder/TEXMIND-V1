@@ -1,0 +1,38 @@
+{
+  "sample_id": "hf_149",
+  "source_id": "83608",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 547,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": true,
+    "issuer": "Bộ Tài chính"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 1116/QĐ-BTC Về việc xuất 630 tấn gạo dự trữ quốc gia cứu đói ở tỉnh Nghệ An",
+    "document_number": "1116/QĐ-BTC",
+    "issuing_date": "24/08/2001",
+    "issuer": "Bộ Tài chính"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_2/clean_text/hf_149.txt"
+  },
+  "extracted_by": "claude-opus-5-5 (Claude Code)",
+  "extracted_on": "2026-11-24",
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 1701
+}

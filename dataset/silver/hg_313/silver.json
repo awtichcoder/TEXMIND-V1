@@ -1,0 +1,125 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": "+",
+          "text": "Thôn Yít Le 2 gồm 64 hộ, 253 nhân khẩu."
+        },
+        {
+          "children": [],
+          "number": null,
+          "text": "Địa giới:"
+        },
+        {
+          "children": [],
+          "number": "-",
+          "text": "Phía Đông giáp xã Bình Giáo huyện Chư Prông."
+        },
+        {
+          "children": [],
+          "number": "-",
+          "text": "Phía Tây giáp làng Plei Hre (suối Ia BLét)."
+        },
+        {
+          "children": [],
+          "number": "-",
+          "text": "Phía Nam giáp làng Yít Le (đường cấp phối vào trụ sở UBND xã Ia Lang)."
+        },
+        {
+          "children": [],
+          "number": "-",
+          "text": "Phía Bắc giáp xã Ia Din huyện Đức Cơ."
+        }
+      ],
+      "heading": "Nay thành lập thôn Yít Le 2 thuộc xã Ia Lang, huyện Đức Cơ:",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Ủy ban nhân dân huyện Đức Cơ có trách nhiệm hướng dẫn cho xã Ia Lang triển khai thực hiện, sớm ổn định tổ chức, nhân sự và mọi hoạt động của khu dân cư mới.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Quyết định này có hiệu lực thi hành kể từ ngày ký."
+        }
+      ],
+      "heading": "Chánh Văn phòng UBND tỉnh, Trưởng ban Tổ chức chính quyền tỉnh, Chủ tịch UBND huyện Đức Cơ và Chủ tịch UBND xã Ia Lang chịu trách nhiệm thi hành quyết định này.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH",
+  "header": {
+    "document_number": "05/1999/QĐ-UB",
+    "issue_date": "1999-01-09",
+    "issue_date_text": "Pleiku, ngày 09 tháng 01 năm 1999",
+    "issue_place": "Pleiku",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH GIA LAI",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "- Căn cứ Điều 41, 44 Luật Tổ chức HĐND và UBND năm 1994;",
+    "- Căn cứ Pháp lệnh về nhiệm vụ, quyền hạn cụ thể của HĐND, UBND ở mỗi cấp;",
+    "- Căn cứ Quyết định số 164/TCCP-CCVC ngày 29-6-1995 của Trưởng ban Ban Tổ chức - Cán bộ Chính phủ về việc ban hành \"quy chế tạm thời về tổ chức bản ở các xã miền núi, chức năng, nhiệm vụ, quyền hạn của Trưởng bản\".",
+    "- Căn cứ Quyết định số 480/QĐ-UB ngày 20-5-1997 của Ủy ban nhân dân tỉnh Gia Lai về việc \"quy định tạm thời việc thành lập, sát nhập, chia tách và đặt tên, đổi tên thôn, tổ dân phố của các xã, phường, thị trấn trong tỉnh\";",
+    "- Xét Tờ trình số 62/TT-UB ngày 30-11-1998 của Ủy ban nhân dân huyện Đức Cơ tại điểm 2 về việc xin thành lập thôn Yít Le 2 thuộc xã Ia Lang gồm một số hộ khẩu và nhân khẩu của đội 8, Công ty 75, Binh đoàn 15;",
+    "- Theo đề nghị của Trưởng ban Tổ chức chính quyền tỉnh."
+  ],
+  "legal_effect": {
+    "effective_from": "1999-01-09",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "1999-01-09",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601; ngày hiệu lực được xác định theo quy định có hiệu lực kể từ ngày ký.",
+        "source_text": "Pleiku, ngày 09 tháng 01 năm 1999"
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": []
+  },
+  "recipients": [],
+  "sample_id": "hg_313",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN TỈNH",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Đào Quang Phổ"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "69261"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "CỦA ỦY BAN NHÂN DÂN TỈNH GIA LAI Về việc thành lập thôn Yít Le 2 thuộc xã Ia Lang huyện Đức Cơ"
+  }
+}

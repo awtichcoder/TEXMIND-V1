@@ -1,0 +1,100 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Bãi bỏ toàn bộ Quyết định số 01/2016/QĐ-UBND ngày 25 tháng 01 năm 2016 của Ủy ban nhân dân tỉnh về việc ban hành quy định đơn giá bồi thường giải phóng mặt bằng đối với cây trồng, vật nuôi khi nhà nước thu hồi đất trên địa bàn tỉnh Bắc Kạn.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực từ ngày 15 tháng 01 năm 2022.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc Sở Tài chính; Giám đốc Sở Tư pháp; Thủ trưởng các sở, ban, ngành cấp tỉnh; Chủ tịch Ủy ban nhân dân các huyện, thành phố và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "02/2022/QĐ-UBND",
+    "issue_date": "2022-01-06",
+    "issue_date_text": "Bắc Kạn, ngày 06 tháng 01 năm 2022",
+    "issue_place": "Bắc Kạn",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH BẮC KẠN",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức ch í nh quyền địa phương ngày 19 tháng 6 năm 2015;Luật sửa đổi bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+    "Căn cứ Luật Đất đai ngày 29 tháng 11 năm 2013;",
+    "Theo đề nghị của Sở Tài chính."
+  ],
+  "legal_effect": {
+    "effective_from": "2022-01-15",
+    "review_note": "Kết quả trích xuất chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 01/2016/QĐ-UBND ngày 25 tháng 01 năm 2016 của Ủy ban nhân dân tỉnh"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2022-01-06",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601.",
+        "source_text": "ngày 06 tháng 01 năm 2022"
+      },
+      {
+        "normalized_text": "2022-01-15",
+        "reason": "Chuyển ngày có hiệu lực sang định dạng ISO 8601.",
+        "source_text": "ngày 15 tháng 01 năm 2022"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Có khoảng trắng bất thường trong từ và thiếu khoảng trắng sau dấu chấm phẩy; giữ nguyên nguồn.",
+        "source_text": "ch í nh quyền địa phương ngày 19 tháng 6 năm 2015;Luật"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn có cụm 'ch í nh' và '2015;Luật' nghi lỗi OCR hoặc lỗi gõ; đã giữ nguyên.",
+      "Nguồn không có dòng ký (kiểu \"(Đã ký)\"); signature.signed_status = null."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_421",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": null,
+    "signer_name": "Nguyễn Đăng Bình"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "153003"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Bãi bỏ Quyết định số 01/2016/QĐ-UBND ngày 25 tháng 01 năm 2016 của Ủy ban nhân dân tỉnh về việc ban hành Quy định đơn giá bồi thường giải phóng mặt bằng đối với cây trồng, vật nuôi khi Nhà nước thu hồi đất trên địa bàn tỉnh Bắc Kạn"
+  }
+}

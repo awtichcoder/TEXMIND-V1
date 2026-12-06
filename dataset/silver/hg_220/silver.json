@@ -1,0 +1,141 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Sửa đổi, bổ sung Khoản 1 Điều 1 như sau:"
+        },
+        {
+          "children": [],
+          "number": null,
+          "text": "Văn bản này quy định về trách nhiệm của Ủy ban nhân dân các cấp, trách nhiệm của các cơ quan quản lý giáo dục và các sở, ngành liên quan trong việc quản lý dạy thêm, học thêm; trách nhiệm của học sinh và cha, mẹ hoặc người giám hộ của học sinh tham gia học thêm; việc thu, quản lý và sử dụng tiền học thêm; công tác thanh tra, kiểm tra và xử lý vi phạm trong hoạt động dạy thêm, học thêm trên địa bàn tỉnh."
+        },
+        {
+          "children": [],
+          "number": null,
+          "text": "Sửa đổi điểm b Khoản 1 Điều 7 như sau:"
+        },
+        {
+          "children": [],
+          "number": null,
+          "text": "Mức thu tiền học thêm do thỏa thuận giữa cha mẹ học sinh với nhà trường."
+        }
+      ],
+      "heading": "Sửa đổi, bổ sung một số Điều tại Quy định về dạy thêm, học thêm trên địa bàn tỉnh Lai Châu ban hành kèm theo Quyết định số 32/2013/QĐ-UBND ngày 14/11/2013 của Ủy ban nhân dân tỉnh Lai Châu:",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Bãi bỏ Điều 6, Điều 8, Điều 9, Điều 10, Điều 11, Điều 12. Điều 13, điều 14, Khoản 2 Điều 15, Khoản 1 Điều 17 tại Quy định về dạy thêm, học thêm trên địa bàn tỉnh Lai Châu ban hành kèm theo Quyết định số 32/2013/QĐ-UBND ngày 14/11/2013 của Ủy ban nhân dân tỉnh Lai Châu.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày 10 tháng 7 năm 2020. Chánh Văn phòng Ủy ban nhân dân tỉnh, Thủ trưởng các sở, ngành tỉnh, Chủ tịch Ủy ban nhân dân các huyện, thành phố và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "20/2020 / QĐ-UBND",
+    "issue_date": "2020-06-24",
+    "issue_date_text": "Số: 20/2020 / QĐ-UBND Lai Châu, ngày 24 tháng 6 năm 2020",
+    "issue_place": "Lai Châu",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH LAI CHÂU",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19/6/2015;",
+    "Căn cứ Luật Giáo dục ngày 14/6/2005;",
+    "Căn cứ Luật Đầu tư ngày 26/11/2014;",
+    "Căn cứ Nghị định số 118/2015/NĐ-CP ngày 12/11/2015 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đầu tư;",
+    "Căn cứ Thông tư số 17/2012/TT-BGDĐT ngày 16/5/2012 của Bộ trưởng Bộ Giáo dục và Đào tạo ban hành Quy định về dạy thêm, học thêm;",
+    "Theo đề nghị của Giám đốc Sở Giáo dục và Đào tạo tại Tờ trình số 694/TTr-SGDĐT ngày 22/4/2020."
+  ],
+  "legal_effect": {
+    "effective_from": "2020-07-10",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2020-06-24",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601.",
+        "source_text": "ngày 24 tháng 6 năm 2020"
+      },
+      {
+        "normalized_text": "2020-07-10",
+        "reason": "Chuyển ngày có hiệu lực sang định dạng ISO 8601.",
+        "source_text": "ngày 10 tháng 7 năm 2020"
+      },
+      {
+        "normalized_text": "Sửa đổi, bổ sung một số Điều tại Quy định về dạy thêm, học thêm trên địa bàn tỉnh Lai Châu ban hành kèm theo Quyết định số 32/2013/QĐ-UBND ngày 14/11/2013 của Ủy ban nhân dân tỉnh Lai Châu",
+        "reason": "Nối các dòng trình bày của trích yếu bằng khoảng trắng.",
+        "source_text": "Sửa đổi, bổ sung một số Điều tại Quy định về dạy thêm, học thêm trên địa\n\nbàn tỉnh Lai Châu ban hành kèm theo Quyết định số 32/2013/QĐ-UBND\n\nngày 14/11/2013 của Ủy ban nhân dân tỉnh Lai Châu"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Số hiệu có khoảng trắng bất thường quanh dấu gạch chéo; giữ nguyên nguồn.",
+        "source_text": "20/2020 / QĐ-UBND"
+      },
+      {
+        "note": "Danh sách tại Điều 2 có dấu chấm sau Điều 12 và viết thường từ 'điều' trước số 14; giữ nguyên nguồn.",
+        "source_text": "Điều 12. Điều 13, điều 14"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Số hiệu '20/2020 / QĐ-UBND' có khoảng trắng bất thường, được giữ nguyên.",
+      "Điều 2 ghi 'Điều 12. Điều 13, điều 14', được giữ nguyên.",
+      "Nguồn không có dòng ký (kiểu \"(Đã ký)\"); signature.signed_status = null."
+    ]
+  },
+  "recipients": [
+    "Như Điều 3;",
+    "Bộ Giáo dục và Đào tạo;",
+    "Cục KT VBQPPL - Bộ Tư Pháp;",
+    "TT.Tỉnh ủy;",
+    "TT.HĐND tỉnh;",
+    "Đoàn ĐBQH tỉnh;",
+    "Chủ tịch, các PCT UBND tỉnh;",
+    "Công báo tỉnh, Cổng thông tin điện tử tỉnh;"
+  ],
+  "sample_id": "hg_220",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": null,
+    "signer_name": "Trần Tiến Dũng"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "142683"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Sửa đổi, bổ sung một số Điều tại Quy định về dạy thêm, học thêm trên địa bàn tỉnh Lai Châu ban hành kèm theo Quyết định số 32/2013/QĐ-UBND ngày 14/11/2013 của Ủy ban nhân dân tỉnh Lai Châu"
+  }
+}

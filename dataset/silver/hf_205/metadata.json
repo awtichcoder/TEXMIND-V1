@@ -1,0 +1,36 @@
+{
+  "sample_id": "hf_205",
+  "source_id": "88560",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "rejected_manual",
+  "source_tokens": 882,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND QUẬN 10"
+  },
+  "source_metadata": {
+    "title": "Quyết định 6116/QĐ-UBND năm 2013 công bố văn bản hết hiệu lực thi hành do Ủy ban nhân dân Quận 10 - thành phố Hồ Chí Minh ban hành",
+    "document_number": "6116/QĐ-UBND",
+    "issuing_date": "05/08/2013",
+    "issuer": "UBND QUẬN 10"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_2/clean_text/hf_205.txt"
+  },
+  "rejected_reason": "không tạo silver: nguồn kèm Danh mục có khối tiêu đề/ngày/người lập bảng riêng (\"PHÒNG TƯ PHÁP\", \"Người lập bảng\", \"TRƯỞNG PHÒNG\") mà schema không có chỗ chứa",
+  "rejected_on": "2026-11-24"
+}

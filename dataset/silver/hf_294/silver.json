@@ -1,0 +1,148 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [
+            {
+              "children": [],
+              "number": "a",
+              "text": "Đối với Phó Chủ tịch Hội cấp tỉnh được hưởng phụ cấp bằng 4,0 lần so với mức lương tối thiểu chung;"
+            },
+            {
+              "children": [],
+              "number": "b",
+              "text": "Đối với Chánh văn phòng Hội cấp tỉnh và tương đương được hưởng mức phụ cấp bằng 3,2 lần so với mức lương tối thiểu chung;"
+            },
+            {
+              "children": [],
+              "number": "c",
+              "text": "Đối với Phó Chủ tịch Hội cấp huyện được hưởng mức phụ cấp bằng 2,0 lần so với mức lương tối thiểu chung;"
+            },
+            {
+              "children": [],
+              "number": "d",
+              "text": "Đối với Phó Chủ tịch Hội cấp xã được hưởng mức phụ cấp bằng 0,5 lần so với mức lương tối thiểu chung;"
+            }
+          ],
+          "number": "1",
+          "text": "Mức thù lao hàng tháng:"
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "Đối với người đã nghỉ hưu giữ chức danh lãnh đạo tại nhiều Hội thì được hưởng chế độ thù lao tại một Hội mà người đó giữ chức vụ cao nhất."
+        },
+        {
+          "children": [],
+          "number": "3",
+          "text": "Kinh phí thực hiện chế độ thù lao cho đối tượng đã nghỉ hưu, giữ chức danh lãnh đạo chuyên trách tại các Hội có tính chất đặc thù trên, được ngân sách Nhà nước cấp hàng năm theo quy định của pháp luật về ngân sách Nhà nước."
+        },
+        {
+          "children": [],
+          "number": "4",
+          "text": "Thời điểm áp dụng: Thực hiện từ ngày 01/08/2012."
+        }
+      ],
+      "heading": "Quy định mức thù lao hàng tháng đối với người đã nghỉ hưu giữ chức danh Phó Chủ tịch Hội cấp tỉnh, huyện, xã và Chánh văn phòng Hội cấp tỉnh và tương đương tại các Hội có tính chất đặc thù trên địa bàn tỉnh Điện Biên, cụ thể như sau:",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành sau 10 ngày kể từ ngày ký.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh văn phòng UBND tỉnh; Giám đốc các Sở: Nội vụ, Tài chính, Chủ tịch UBND các huyện, thị xã, thành phố thuộc tỉnh, Chủ tịch các Hội có tính chất đặc thù trên địa bàn tỉnh, Thủ trưởng các cơ quan, đơn vị liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "17/2012/QĐ-UBND",
+    "issue_date": "2012-07-26",
+    "issue_date_text": "Điện Biên, ngày 26 tháng 7 năm 2012",
+    "issue_place": "Điện Biên",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH ĐIỆN BIÊN",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Hội đồng nhân dân và Ủy ban nhân dân và UBND số 11/2003/QH11 ngày 26 tháng 11 năm 2003;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật của Hội đồng nhân dân, Ủy ban nhân dân số 31/2004/QH11 ngày 03 tháng 12 năm 2004;",
+    "Căn cứ Nghị định số 45/2010/NĐ-CP ngày 21 tháng 4 năm 2010 của Chính phủ quy định về tổ chức, hoạt động và quản lý Hội;",
+    "Căn cứ Thông tư số 11/2010/TT-BNV ngày 26 tháng 11 năm 2010 của Bộ Nội vụ quy định chi tiết thi hành Nghị định số 45/2010/NĐ-CP ngày 21 tháng 4 năm 2010 của Chính phủ quy định về tổ chức, hoạt động và quản lý Hội;",
+    "Căn cứ Quyết định số 30/2011/QĐ-TTg ngày 01 tháng 6 năm 2011 của Thủ tướng Chính phủ về chế độ thù lao đối với người đã nghỉ hưu giữ chức danh lãnh đạo chuyên trách tại các Hội có tính chất đặc thù trên địa bàn tỉnh Điện Biên;",
+    "Thực hiện Nghị quyết số 249/2011/NQ-HĐND ngày 30/12/2011 của Hội đồng nhân dân tỉnh Điện Biên quy định mức thù lao đối với người đã nghỉ hưu giữ chức danh lãnh đạo chuyên trách tại các Hội có tính chất đặc thù trên địa bàn tỉnh Điện Biên;",
+    "Xét đề nghị của Giám đốc Sở Nội vụ, Giám đốc Sở Tài chính tại tờ trình số 448/TTr-NV-TC ngày 20/6/2012 về việc cho hưởng chế độ thù lao đối với người đã nghỉ hưu giữ chức danh lãnh đạo chuyên trách tại các Hội có tính chất đặc thù trên địa bàn tỉnh Điện Biên; Báo cáo số 352/BCTĐ-STP ngày 27/6/2012 thẩm định dự thảo Quyết định của UBND tỉnh về việc cho hưởng chế độ thù lao đối với người đã nghỉ hưu giữ chức danh lãnh đạo chuyên trách tại các Hội có tính chất đặc thù trên địa bàn tỉnh Điện Biên,"
+  ],
+  "legal_effect": {
+    "effective_from": "2012-08-05",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2012-07-26",
+        "reason": "Biểu diễn ngày ký theo định dạng ISO.",
+        "source_text": "Điện Biên, ngày 26 tháng 7 năm 2012"
+      },
+      {
+        "normalized_text": "2012-08-05",
+        "reason": "Tính ngày có hiệu lực sau 10 ngày kể từ ngày ký 26/7/2012 theo Điều 2.",
+        "source_text": "Quyết định này có hiệu lực thi hành sau 10 ngày kể từ ngày ký."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Cụm 'và UBND' có dấu hiệu lặp; giữ nguyên nguồn.",
+        "source_text": "Luật Tổ chức Hội đồng nhân dân và Ủy ban nhân dân và UBND"
+      },
+      {
+        "note": "Thời điểm áp dụng tại khoản 4 Điều 1 sớm hơn ngày có hiệu lực tính theo Điều 2; giữ nguyên cả hai quy định.",
+        "source_text": "Thời điểm áp dụng: Thực hiện từ ngày 01/08/2012."
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Căn cứ đầu tiên có cụm 'và UBND' nghi lặp; đã giữ nguyên.",
+      "Thời điểm áp dụng 01/08/2012 sớm hơn ngày có hiệu lực 05/08/2012 tính theo Điều 2."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hf_294",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(đã ký)",
+    "signer_name": "Mùa A Sơn"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "101072"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Quy định mức thù lao đối với người đã nghỉ hưu giữ chức danh Phó Chủ tịch Hội cấp tỉnh, huyện, xã và Chánh văn phòng Hội cấp tỉnh và tương đương tại các Hội có tính chất đặc thù trên địa bàn tỉnh Điện Biên"
+  }
+}

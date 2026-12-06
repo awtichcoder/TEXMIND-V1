@@ -1,0 +1,36 @@
+{
+  "sample_id": "hf_090",
+  "source_id": "163862",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 820,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND Tỉnh Lào Cai"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 36/2023/QĐ-UBND Bãi bỏ Quyết định số 38/2022/QĐ-UBND ngày 10 tháng 10 năm 2022 của Ủy ban nhân dân tỉnh Lào Cai về việc phân cấp thẩm quyền phê duyệt hồ sơ khai thác lâm sản từ rừng trồng sản xuất, rừng trồng phòng hộ bằng nguồn vốn ngân sách Nhà nước trên địa bàn tỉnh Lào Cai",
+    "document_number": "36/2023/QĐ-UBND",
+    "issuing_date": "30/11/2023",
+    "issuer": "UBND Tỉnh Lào Cai"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_2/clean_text/hf_090.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2273
+}

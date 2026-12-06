@@ -1,0 +1,124 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Ban hành kèm theo Quyết định này Quy định về quy trình luân chuyển hồ sơ xác định nghĩa vụ tài chính về đất đai trên địa bàn tỉnh Điện Biên.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực kể từ ngày 15 tháng 01 năm 2025 và thay thế Quyết định số 37/2019/QĐ-UBND ngày 06 tháng 11 năm 2019 của Ủy ban nhân dân tỉnh Điện Biên ban hành Quy định về quy trình luân chuyển hồ sơ xác định nghĩa vụ tài chính về đất đai của người sử dụng đất trên địa bàn tỉnh Điện Biên.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc các sở: Tài nguyên và Môi trường, Tài chính; Cục trưởng Cục Thuế tỉnh; Giám đốc Kho bạc Nhà nước Điện Biên; Giám đốc Ngân hàng Nhà nước Chi nhánh tỉnh Điện Biên; Chủ tịch Ủy ban nhân dân các huyện, thị xã, thành phố; Giám đốc Văn phòng đăng ký đất đai; Chi cục trưởng các Chi cục Thuế khu vực, huyện; Chủ tịch Ủy ban nhân dân các xã, phường, thị trấn và các cơ quan, tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "quy_dinh_kem_theo",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "Quy định về quy trình luân chuyển hồ sơ xác định nghĩa vụ tài chính về đất đai trên địa bàn tỉnh Điện Biên"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "61/2024/QĐ-UBND",
+    "issue_date": "2024-12-31",
+    "issue_date_text": "Điện Biên, ngày 31 tháng 12 năm 2024",
+    "issue_place": "Điện Biên",
+    "issuer": "Uỷ ban nhân dân TỈNH ĐIỆN BIÊN",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015; Luật Sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015 ; Luật Sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật ngày 18 tháng 6 năm 2020;",
+    "Căn cứ Luật Đất đai ngày 18 tháng 01 năm 2024; Luật Sửa đổi, bổ sung một số điều của Luật Đất đai số 31/2024/QH15 , Luật Nhà ở số 27/2023/QH15 , Luật Kinh doanh bất động sản số 29/2023/QH15 và Luật Các tổ chức tín dụng số 32/2024/QH15 ngày 29 tháng 6 năm 2024;",
+    "Căn cứ Nghị định số 71/2024/NĐ-CP ngày 27 tháng 6 năm 2024 của Chính phủ Quy định về giá đất;",
+    "Căn cứ Nghị định số 101/2024/NĐ-CP ngày 29 tháng 7 năm 2024 của Chính phủ quy định về điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất và Hệ thống thông tin đất đai;",
+    "Căn cứ Nghị định số 102/2024/NĐ-CP ngày 30 tháng 7 năm 2024 của Chính phủ quy định chi tiết thi hành một số điều của Luật Đất đai;",
+    "Căn cứ Nghị định số 103/2024/NĐ-CP ngày 30 tháng 7 năm 2024 của Chính phủ quy định về tiền sử dụng đất, tiền thuê đất;",
+    "Theo đề nghị của Giám đốc Sở Tài nguyên và Môi trường."
+  ],
+  "legal_effect": {
+    "effective_from": "2025-01-15",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 37/2019/QĐ-UBND ngày 06 tháng 11 năm 2019 của Ủy ban nhân dân tỉnh Điện Biên"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2024-12-31",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601.",
+        "source_text": "ngày 31 tháng 12 năm 2024"
+      },
+      {
+        "normalized_text": "2025-01-15",
+        "reason": "Chuyển ngày có hiệu lực sang định dạng ISO 8601.",
+        "source_text": "ngày 15 tháng 01 năm 2025"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Nguồn thiếu khoảng trắng sau dấu gạch nối trước 'Nhà'; giữ nguyên văn.",
+        "source_text": "Trung tâm Thông tin - Hội nghị -Nhà khách tỉnh;"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn ghi 'Trung tâm Thông tin - Hội nghị -Nhà khách tỉnh;' với khoảng trắng không đồng nhất quanh dấu gạch nối; đã giữ nguyên văn.",
+      "Quy định ban hành kèm theo được nhắc tại Điều 1 nhưng không có nội dung trong nguồn."
+    ]
+  },
+  "recipients": [
+    "- Như Điều 3;",
+    "- Văn phòng Chính phủ;",
+    "- Vụ Pháp chế - Bộ Tài nguyên và Môi trường;",
+    "- Cục Kiểm tra VBQPPL - Bộ Tư pháp;",
+    "- TT Tỉnh uỷ, TT HĐND tỉnh, Đoàn ĐBQH tỉnh;",
+    "- Ủy ban MTTQ Việt Nam tỉnh Điện Biên;",
+    "- Chủ tịch, các Phó Chủ tịch UBND tỉnh;",
+    "- HĐND các huyện, thị xã, thành phố;",
+    "- Đài PTTH tỉnh, Báo Điện Biên Phủ;",
+    "- Trung tâm Thông tin - Hội nghị -Nhà khách tỉnh;",
+    "- Lưu: VT, KTN."
+  ],
+  "sample_id": "hg_294",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. UỶ BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Lê Thành Đô"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "174176"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Ban hành Quy định về quy trình luân chuyển hồ sơ xác định nghĩa vụ tài chính về đất đai trên địa bàn tỉnh Điện Biên"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Quy định giá thóc để tính thuế sử dụng đất nông nghiệp năm 2025 trên địa bàn tỉnh Nghệ An là: 7.500 đồng/kg (Bảy nghìn năm trăm đồng/một ki lô gam).",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": "1",
+          "text": "Quyết định này có hiệu lực thi hành kể từ ngày 10 tháng 01 năm 2025."
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "Bãi bỏ Quyết định số 41/2023/QĐ-UBND ngày 28 tháng 12 năm 2023 của UBND tỉnh Nghệ An về việc quy định giá thóc tính thuế sử dụng đất nông nghiệp năm 2024 trên địa bàn tỉnh Nghệ An."
+        }
+      ],
+      "heading": "Hiệu lực thi hành",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Chánh Văn phòng UBND tỉnh, Giám đốc Sở Tài chính, Cục trưởng Cục Thuế tỉnh, Giám đốc Kho bạc Nhà nước Nghệ An, Giám đốc các Sở, Thủ trưởng các Ban, Ngành cấp tỉnh có liên quan; Chủ tịch UBND các huyện, thành phố, thị xã và các tổ chức, cá nhân có liên quan căn cứ Quyết định thi hành./."
+        }
+      ],
+      "heading": "Tổ chức thực hiện",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "73/2024/QĐ-UBND",
+    "issue_date": "2024-12-27",
+    "issue_date_text": "Nghệ An, ngày 27 tháng 12 năm 2024",
+    "issue_place": "Nghệ An",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH NGHỆ AN",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Chính quyền địa phương ngày 19/6/2015;",
+    "Căn cứ Luật Sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22/11/2019;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22/6/2015; Luật Sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật ngày 18/6/2020;",
+    "Căn cứ Luật Thuế sử dụng đất nông nghiệp ngày 10/7/1993;",
+    "Căn cứ Nghị định số 74/CP ngày 25/10/1993 của Chính phủ quy định chi tiết thi hành Luật Thuế sử dụng đất nông nghiệp;",
+    "Căn cứ Thông tư số 89-TC/TCT ngày 09/11/1993 của Bộ Tài chính hướng dẫn thi hành Nghị định số 74/CP ngày 25/10/1993 của Chính phủ Quy định chi tiết thi hành Luật Thuế sử dụng đất nông nghiệp;",
+    "Theo đề nghị của Cục trưởng Cục Thuế tỉnh Nghệ An tại tờ Trình số 6550/TTr-CT ngày 20/12/2024."
+  ],
+  "legal_effect": {
+    "effective_from": "2025-01-10",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 41/2023/QĐ-UBND ngày 28 tháng 12 năm 2023 của UBND tỉnh Nghệ An về việc quy định giá thóc tính thuế sử dụng đất nông nghiệp năm 2024 trên địa bàn tỉnh Nghệ An"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2024-12-27",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "ngày 27 tháng 12 năm 2024"
+      },
+      {
+        "normalized_text": "2025-01-10",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "ngày 10 tháng 01 năm 2025"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Nghi lỗi khoảng trắng trong các từ ở trích yếu; giữ nguyên văn.",
+        "source_text": "Về việc quy định giá thóc tính thuế sử dụng đất nông nghiệp n ă m 2025 trên địa bàn tỉnh N ghệ A n"
+      },
+      {
+        "note": "Nghi bất thường về viết hoa trong cụm 'tờ Trình'; giữ nguyên văn.",
+        "source_text": "tờ Trình số 6550/TTr-CT"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn có khoảng trắng bất thường trong 'n ă m', 'N ghệ A n' ở trích yếu; đã giữ nguyên văn.",
+      "Nguồn viết 'tờ Trình' với cách viết hoa bất thường; đã giữ nguyên văn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_320",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Bùi Thanh An"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "174127"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc quy định giá thóc tính thuế sử dụng đất nông nghiệp n ă m 2025 trên địa bàn tỉnh N ghệ A n"
+  }
+}

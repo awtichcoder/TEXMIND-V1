@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_081",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "96864",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH BẾN TRE",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "21/2012/QĐ-UBND",
+    "issue_place": "Bến Tre",
+    "issue_date": "2012-08-03",
+    "issue_date_text": "Bến Tre, ngày 03 tháng 8 năm 2012"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc sửa đổi, bổ sung Quyết định số 02/2011/QĐ-UBND ngày 17 tháng 01 năm 2011 của Uỷ ban nhân dân tỉnh Bến Tre ban hành Quy định số lượng, chức vụ, chức danh, chế độ chính sách đối với cán bộ, công chức và những người hoạt động không chuyên trách ở xã, phường, thị trấn; ấp, khu phố trên địa bàn tỉnh Bến Tre"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Hội đồng nhân dân và Uỷ ban nhân dân ngày 26 tháng 11 năm 2003;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật của Hội đồng nhân dân, Uỷ ban nhân dân ngày 03 tháng 12 năm 2004;",
+    "Căn cứ Luật Cán bộ, công chức ngày 13 ngày 11 tháng 2008;",
+    "Căn cứ Nghị định số 92/2009/NĐ-CP ngày 22 tháng 10 năm 2009 của Chính phủ về chức danh, số lượng, một số chế độ, chính sách đối với cán bộ, công chức ở xã, phường, thị trấn và những người hoạt động không chuyên trách ở cấp xã;",
+    "Căn cứ Thông tư liên tịch số 03/2010/TTLT-BNV-BTC-BLĐTB&XH ngày 27 tháng 5 năm 2010 của Bộ Nội vụ - Bộ Tài chính - Bộ Lao động - Thương binh và Xã hội hướng dẫn thực hiện Nghị định số 92/2009/NĐ-CP ngày 22 tháng 10 năm 2009 của Chính phủ;",
+    "Căn cứ Nghị quyết số 06/2012/NQ-HĐND ngày 10 tháng 7 năm 2012 của Hội đồng nhân dân tỉnh về việc sửa đổi, bổ sung Nghị quyết số 22/2010/NQ-HĐND ngày 09 tháng 12 năm 2010 của Hội đồng nhân dân tỉnh về quy định số lượng, các chức danh, chế độ chính sách đối với những người hoạt động không chuyên trách ở xã, phường, thị trấn; ấp, khu phố trên địa bàn tỉnh Bến Tre;",
+    "Theo đề nghị của Giám đốc Sở Nội vụ tại Tờ trình số 337/TTr-SNV ngày 25 tháng 7 năm 2012,"
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Sửa đổi, bổ sung Khoản 1, Điều 4 Quy định về số lượng, chức vụ, chức danh, chế độ chính sách đối với cán bộ, công chức và những người hoạt động không chuyên trách ở xã, phường, thị trấn; ấp, khu phố trên địa bàn tỉnh Bến Tre ban hành kèm theo Quyết định số 02/2011/QĐ-UBND ngày 17 tháng 01 năm 2011 của Uỷ ban nhân dân tỉnh Bến Tre, cụ thể như sau:",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Sửa đổi Điểm a, Khoản 1, Điều 4 như sau:",
+          "children": [
+            {
+              "number": "a",
+              "text": "Số lượng:",
+              "children": [
+                {
+                  "number": "-",
+                  "text": "Xã, phường, thị trấn loại 1, 2 được bố trí 20 người."
+                },
+                {
+                  "number": "-",
+                  "text": "Xã, phường, thị trấn loại 3 được bố trí 19 người."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": "2",
+          "text": "Bổ sung Điểm b, Khoản 1, Điều 4 như sau:",
+          "children": [
+            {
+              "number": "b",
+              "text": "Chức danh:",
+              "children": [
+                {
+                  "number": "-",
+                  "text": "Xây dựng nông thôn mới."
+                },
+                {
+                  "number": "-",
+                  "text": "Xây dựng đô thị."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Giao Giám đốc Sở Nội vụ hướng dẫn, chủ trì, phối hợp với các ngành chức năng tỉnh và Uỷ ban nhân dân các huyện, thành phố tổ chức triển khai thực hiện Quyết định này.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Chánh Văn phòng Uỷ ban nhân dân tỉnh, Giám đốc Sở Nội vụ, Thủ trưởng các sở, ban ngành tỉnh, Chủ tịch Uỷ ban nhân dân các huyện, thành phố và Chủ tịch Uỷ ban nhân dân các xã, phường, thị trấn chịu trách nhiệm thi hành Quyết định này.",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Quyết định này có hiệu lực thực hiện sau 10 (mười) ngày kể từ ngày ký./."
+        }
+      ],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": null,
+    "signer_name": "Nguyễn Văn Hiếu"
+  },
+  "legal_effect": {
+    "effective_from": "2012-08-13",
+    "supersedes": [],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 03 tháng 8 năm 2012",
+        "normalized_text": "2012-08-03",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      },
+      {
+        "source_text": "sau 10 (mười) ngày kể từ ngày ký",
+        "normalized_text": "2012-08-13",
+        "reason": "Chuẩn hóa ngày có hiệu lực sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "Luật Cán bộ, công chức ngày 13 ngày 11 tháng 2008",
+        "note": "Ngày của Luật bị ghi sai dạng ('ngày 13 ngày 11 tháng 2008'); giữ nguyên theo nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Căn cứ Luật Cán bộ, công chức ghi ngày sai dạng.",
+      "Ngày có hiệu lực tính bằng ngày ký cộng 10 ngày.",
+      "Nguồn không có dòng ký (kiểu \"(Đã ký)\"); signature.signed_status = null."
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Ban hành kèm theo Quyết định này Quy định về phòng cháy, chữa cháy rừng trên địa bàn tỉnh Thừa Thiên Huế.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành sau 10 ngày kể từ ngày ký.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng UBND tỉnh; Giám đốc các Sở: Nông nghiệp và PTNT, Tài nguyên và Môi trường, Kế hoạch và Đầu tư, Tài chính, Giao thông vận tải, Xây dựng, Giáo dục và Đào tạo, Khoa học và Công nghệ, Lao động Thương binh và Xã hội, Công Thương; Công an tỉnh; Bộ chỉ huy Quân sự tỉnh; Chi cục trưởng Chi cục Kiểm lâm tỉnh; Chủ tịch UBND các huyện, thị xã, thành phố Huế; Thủ trưởng các cơ quan, tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Quyết định này.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "quy_dinh_01",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "Quy định về phòng cháy, chữa cháy rừng trên địa bàn tỉnh Thừa Thiên Huế"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "09/2013/QĐ-UBND",
+    "issue_date": "2013-02-23",
+    "issue_date_text": "Thừa Thiên Huế, ngày 23 tháng 02 năm 2013",
+    "issue_place": "Thừa Thiên Huế",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH THỪA THIÊN HUẾ",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Hội đồng nhân dân và Ủy ban nhân dân ngày 26 tháng 11 năm 2003;",
+    "Căn cứ Luật Bảo vệ và Phát triển rừng ngày 03 tháng 12 năm 2004;",
+    "Căn cứ Luật Phòng cháy và chữa cháy ngày 29 tháng 6 năm 2001;",
+    "Căn cứ Nghị định số 09/2006/NĐ-CP ngày 16 tháng 01 năm 2006 của Chính phủ ban hành Quy định về phòng cháy, chữa cháy rừng;",
+    "Căn cứ Nghị định số 35/2003/NĐ-CP ngày 04 tháng 4 năm 2003 của Chính phủ quy định chi tiết thi hành một số điều Luật Phòng cháy, chữa cháy;",
+    "Căn cứ Thông tư liên tịch số 144/2002/TTLT-BNNPTNT-BCA-BQP ngày 06 tháng 12 năm 2002 của liên Bộ Nông nghiệp và Phát triển nông thôn - Bộ Công an - Bộ Quốc phòng hướng dẫn việc phối hợp giữa các lực lượng kiểm lâm, công an, quân đội trong công tác bảo vệ rừng;",
+    "Căn cứ Quyết định số 127/2000/QĐ-BNN-KL ngày 11 tháng 12 năm 2000 của Bộ Nông nghiệp và PTNT ban hành Quy định về cấp dự báo, báo động và biện pháp tổ chức thực hiện phòng cháy, chữa cháy rừng;",
+    "Xét đề nghị của Giám đốc Sở Nông nghiệp và Phát triển nông thôn tại Tờ trình số 85/TTr-SNNPTNT ngày 01 tháng 02 năm 2013,"
+  ],
+  "legal_effect": {
+    "effective_from": "2013-03-05",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý. Ngày hiệu lực được tính từ quy định tại Điều 2 và ngày ký trong nguồn.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2013-02-23",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601.",
+        "source_text": "Thừa Thiên Huế, ngày 23 tháng 02 năm 2013"
+      },
+      {
+        "normalized_text": "2013-03-05",
+        "reason": "Tính ngày hiệu lực sau 10 ngày kể từ ngày ký 23 tháng 02 năm 2013.",
+        "source_text": "Quyết định này có hiệu lực thi hành sau 10 ngày kể từ ngày ký."
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Quy định ban hành kèm theo được tham chiếu tại Điều 1 nhưng không có nội dung trong nguồn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hf_143",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Lê Trường Lưu"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "32844"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Ban hành Quy định về phòng cháy, chữa cháy rừng trên địa bàn tỉnh Thừa Thiên Huế"
+  }
+}

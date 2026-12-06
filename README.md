@@ -204,16 +204,25 @@ Bộ chấm 2.1 (19/11/2026) so thêm `header.issue_date_text`. Lý do: AI hay b
 
 ### Train thử LoRA (Colab) – dữ liệu silver, xuất JSONL, notebook
 
-- **Silver** (`dataset/silver/<mã>/`: `source.txt`, `silver.json`, `metadata.json`): văn bản lấy từ `dataset/hf_quyet_dinh` chưa có trong `dataset/samples`, do gpt-6.1-sol trích xuất, **chưa ai duyệt** – chỉ dùng để train, không bao giờ dùng để chấm. Tiêu chí chọn: không có Chương, 1.200–7.000 ký tự, có số hiệu + quốc hiệu + khối chữ ký, ≥ 2 điều. Bản sai schema bị bỏ.
+- **Silver** (`dataset/silver/<mã>/`: `source.txt`, `silver.json`, `metadata.json`): văn bản lấy từ `dataset/hf_quyet_dinh`, `dataset/hf_quyet_dinh_2` (300 Quyết định tải thêm 20/11/2026, mã `hf_*`) và `dataset/hf_quyet_dinh_3` (600 Quyết định tải thêm 05/12/2026, mã `hg_*`), cùng bộ HF `th1nhng0/vietnamese-legal-documents`, CC BY 4.0, không trùng văn bản đã có, chưa có trong `dataset/samples`, do AI trích xuất, **chưa ai duyệt** – chỉ dùng để train, không bao giờ dùng để chấm. Người tạo ghi ở `metadata.extracted_by`: không có trường này = gpt-6.1-sol qua Codex CLI; `claude-opus-5-5 (Claude Code)` = Claude soạn (24/11/2026, khi máy chủ gpt-6.1-sol báo lỗi 503 nhiều ngày). Hiện có 251/284 silver đạt (196 gpt-6.1-sol, 55 Claude); `notebooks/data/train.jsonl` có 259 mẫu (8 gold + 251 silver). Chạy trích xuất song song: `node src/silver.mjs --extract --shard 0/3` (và `1/3`, `2/3` ở hai cửa sổ khác).
+  - Lọc trước khi gọi AI: không có Chương; có số hiệu, quốc hiệu, khối chữ ký, dòng "địa danh, ngày", ngày hiệu lực xác định được; ≥ 2 điều; nguồn ≤ 1.950 token Qwen2.5. Chọn đa dạng (bảng, phụ lục, nơi nhận, khoản lồng nhau, gạch đầu dòng, nhiều cơ quan ban hành).
+  - Ngưỡng độ dài: tổng hội thoại (system + nguồn + JSON) ≤ 6.000 token Qwen2.5 – để Qwen2.5-3B 4-bit train vừa GPU T4 16 GB, còn khoảng trống dưới `MAX_SEQ_LEN` 8.192; JSON dài 1,26–2,0 lần nguồn (đo trên 26 mẫu). Đếm token bằng `src/count_tokens.py` với tokenizer Qwen2.5 tải về `work/tokenizer/qwen2.5_tokenizer.json` (cần `pip install tokenizers` trong `.venv`).
+  - Kiểm chất lượng tự động mọi silver (`src/silver_quality.mjs`): hợp lệ schema; mọi chuỗi trích có nguyên văn trong nguồn; mọi dòng nội dung nguồn có trong JSON; số điều khớp; đoạn không số đúng quy ước; không cảnh báo lỗi thời; ≤ ngưỡng token. Bộ kiểm chạy trên 16 gold không báo nhầm. Kết quả: `metadata.silver_status` (`accepted` / `rejected_*` + lý do) và báo cáo `dataset/silver/QUALITY.md`. Chỉ `accepted` vào `export:train`.
 
   ```powershell
-  npm run silver -- --select 20     # xem danh sách đủ điều kiện
-  npm run silver -- --prepare 20    # tạo thư mục silver
-  npm run silver -- --extract       # gọi gpt-6.1-sol (file phụ ở work/silver/)
+  npm run silver -- --select 60     # xem danh sách sẽ chọn
+  npm run silver -- --prepare 60    # tạo thêm thư mục silver
+  npm run silver -- --extract       # gọi gpt-6.1-sol; chạy lại được (bỏ qua mẫu đã xong/đã loại)
+  npm run silver -- --quality       # chuẩn hóa lại từ raw + kiểm chất lượng + QUALITY.md
+  node src/silver_import.mjs --by "claude-opus-5-5 (Claude Code)" hf_011 hf_015   # nạp silver soạn sẵn, không gọi máy chủ AI
   ```
 
+  `silver_import.mjs` dùng khi không gọi được máy chủ AI: đọc bản soạn gọn `work/silver/<mã>/<mã>.spec.json` (hoặc bản thô đầy đủ `<mã>.raw.json`), mở rộng thành JSON đúng schema, chuẩn hóa bằng normalizer hiện tại, ghi `silver.json` + `metadata.extracted_by`, rồi in kết quả kiểm chất lượng. Văn bản mà schema chưa chứa được (ví dụ phụ lục kèm có khối chữ ký riêng) để `silver_status: rejected_manual` kèm lý do. Quy ước 24/11: dòng "Điều N." đứng riêng ⇒ `heading = null`, nội dung vào `clauses`; "Điều I" (số La Mã) ⇒ `number = 1`.
+
+  Tải thêm Quyết định từ Hugging Face mà không đè đợt cũ: `node src/collect_hf_samples.mjs --count 300 --output-dir dataset/hf_quyet_dinh_3 --prefix hg_ --exclude-manifest dataset/hf_quyet_dinh/manifest.jsonl --exclude-manifest dataset/hf_quyet_dinh_2/manifest.jsonl`.
+
 - **Xuất JSONL**: `npm run export:train` → `notebooks/data/train.jsonl` (gold split **train** + silver, định dạng chat system/user/assistant) và `notebooks/data/test_inputs.jsonl` (chỉ văn bản nguồn của mẫu test, không có gold). Script dừng nếu có mẫu dev/test (theo mã hoặc theo nội dung văn bản) lọt vào train – có test `tests/training_export.mjs`.
-- **Notebook** `notebooks/TexMind_LoRA.ipynb` (sinh bằng `npm run build:colab:lora`): Qwen2.5-1.5B (hoặc 3B) 4-bit + LoRA bằng unsloth trên GPU T4, sinh dự đoán 5 mẫu test, chấm bằng `src/score_predictions.mjs` (cùng chuẩn hóa + bộ chấm của pipeline; JSON hỏng tính 0 điểm), xuất `runs_colab/` để chép vào `runs/` rồi `npm run scoreboard`. Mỗi ô có giải thích tiếng Việt.
+- **Notebook** `notebooks/TexMind_LoRA.ipynb` (sinh bằng `npm run build:colab:lora`): Qwen2.5-3B (hoặc 1.5B) 4-bit + LoRA bằng unsloth trên GPU T4, sinh dự đoán 5 mẫu test, chấm bằng `src/score_predictions.mjs` (cùng chuẩn hóa + bộ chấm của pipeline; JSON hỏng tính 0 điểm), xuất `runs_colab/` để chép vào `runs/` rồi `npm run scoreboard`. Mỗi ô có giải thích tiếng Việt.
 - Colab lấy mã nguồn bằng `git clone` nhánh `feature-texmind-codex-samples` (repo công khai – cần push trước), hoặc tải lên `work/texmind_colab_bundle.zip` tạo bằng `npm run build:colab:lora -- --bundle` (gói chỉ gồm danh sách file cố định, **không có `.env`**; đừng tự nén cả thư mục dự án).
 
 #### Hướng dẫn từng bước: chạy `TexMind_LoRA.ipynb` trên Google Colab

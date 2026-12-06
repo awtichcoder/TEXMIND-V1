@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hg_390",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "13306",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "UBND TỈNH BẮC NINH",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "169/2005/QĐ-UBND",
+    "issue_place": "Bắc Ninh",
+    "issue_date": "2005-12-22",
+    "issue_date_text": "Bắc Ninh, ngày 22 tháng 12 năm 2005"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "về việc ban hành quy định thủ tục, trình tự, thời gian giải quyết đối với các lĩnh vực công việc áp dụng thực hiện cơ chế “một cửa” tại Sở Công nghiệp tỉnh Bắc Ninh"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức HĐND và UBND ngày 26/11/2003;",
+    "Căn cứ Quyết định số 181/2003/QĐ-TTg ngày 04/9/2003 của Thủ tướng Chính phủ, về việc ban hành Quy chế thực hiện cơ chế “một cửa” tại các cơ quan hành chính Nhà nước ở địa phương;",
+    "Xét đề nghị của Sở Công nghiệp và Ban chỉ đạo cải cách hành chính tỉnh,"
+  ],
+  "enactment": "QUYẾT ĐỊNH :",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Ban hành kèm theo quyết định này quy định về thủ tục, trình tự, thời gian giải quyết đối với các lĩnh vực công việc áp dụng cơ chế \"một cửa\" tại Sở Công nghiệp tỉnh Bắc Ninh, bao gồm:",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Thẩm định thiết kế dự toán xây dựng công trình điện lực;"
+        },
+        {
+          "number": "2",
+          "text": "Thẩm định hồ sơ cấp giấy phép hoạt động điện lực;"
+        },
+        {
+          "number": "3",
+          "text": "Thẩm định về máy móc, thiết bị, vật tư của các dự án đầu tư trên địa bàn tỉnh xin miễn thuế nhập khẩu theo ủy quyền của UBND tỉnh do Sở Công nghiệp quyết định."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Ban chỉ đạo cải cách hành chính tỉnh có trách nhiệm chỉ đạo, hướng dẫn, đôn đốc, kiểm tra việc triển khai, tổ chức thực hiện các qui định đối với các lĩnh vực công việc thực hiện cơ chế \"một cửa\" tại Sở Công nghiệp; định kỳ báo cáo kết quả với UBND tỉnh.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Quyết định này có hiệu lực thi hành sau 15 ngày, kể từ ngày ký.",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Thủ trưởng các cơ quan: Văn phòng UBND tỉnh, Giám đốc Sở Công nghiệp, Thủ trưởng các cơ quan, đơn vị có liên quan; Ban chỉ đạo cải cách hành chính tỉnh, Chủ tịch UBND các huyện, thị xã chịu trách nhiệm thi hành Quyết định này./."
+        }
+      ],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [
+    {
+      "id": "attachment_1",
+      "title": "quy định về thủ tục, trình tự, thời gian giải quyết đối với các lĩnh vực công việc áp dụng cơ chế \"một cửa\" tại Sở Công nghiệp tỉnh Bắc Ninh",
+      "source_reference": "Điều 1",
+      "included_in_source": false
+    }
+  ],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Nguyễn Công Ngọ"
+  },
+  "legal_effect": {
+    "effective_from": "2006-01-06",
+    "supersedes": [],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 22 tháng 12 năm 2005",
+        "normalized_text": "2005-12-22",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601."
+      },
+      {
+        "source_text": "Quyết định này có hiệu lực thi hành sau 15 ngày, kể từ ngày ký.",
+        "normalized_text": "2006-01-06",
+        "reason": "Tính ngày hiệu lực bằng cách cộng 15 ngày vào ngày ký 22/12/2005."
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Quy định ban hành kèm theo được nhắc tại Điều 1 nhưng không có nội dung trong nguồn.",
+      "Ngày hiệu lực 2006-01-06 được tính từ thời hạn tại Điều 3, không phải ngày được ghi trực tiếp trong nguồn."
+    ]
+  }
+}

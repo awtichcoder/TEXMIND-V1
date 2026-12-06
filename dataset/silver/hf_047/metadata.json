@@ -1,0 +1,38 @@
+{
+  "sample_id": "hf_047",
+  "source_id": "160900",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1852,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": true,
+    "dashes": false,
+    "issuer": "UBND Thành phố Cần Thơ"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 12/2023/QĐ-UBND Về chế độ khuyến khích cán bộ, công chức, viên chức học tập nâng cao trình độ chuyên môn sau đại học",
+    "document_number": "12/2023/QĐ-UBND",
+    "issuing_date": "27/06/2023",
+    "issuer": "UBND Thành phố Cần Thơ"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_2/clean_text/hf_047.txt"
+  },
+  "extracted_by": "claude-opus-5-5 (Claude Code)",
+  "extracted_on": "2026-11-24",
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 4530
+}

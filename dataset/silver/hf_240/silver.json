@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_240",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "c2b724b0-6b89-11f1-9fe2-39de0fd69996",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH AN GIANG",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "document_number": "32/2026/QĐ-UBND",
+    "issue_place": "An Giang",
+    "issue_date": "2026-05-21",
+    "issue_date_text": "An Giang, ngày 21 tháng 5 năm 2026"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Bãi bỏ các Quyết định ban hành Quy chế hoạt động của Hệ thống thông tin giải quyết thủ tục hành chính tỉnh An Giang"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15 được sửa đổi, bổ sung bởi Luật số 87/2025/QH15;",
+    "Căn cứ Nghị định số 118/2025/NĐ-CP của Chính phủ về thực hiện thủ tục hành chính theo cơ chế một cửa, một cửa liên thông tại Bộ phận Một cửa và Cổng Dịch vụ công quốc gia;",
+    "Căn cứ Thông tư số 03/2025/TT-VPCP của Bộ trưởng, Chủ nhiệm Văn pḥng Chính phủ hướng dẫn thi hành một số nội dung của Nghị định số 118/2025/NĐ-CP ngày 09 tháng 6 năm 2025 của Chính phủ về thực hiện thủ tục hành chính theo cơ chế một cửa, một cửa liên thông tại Bộ phận Một cửa và Cổng Dịch vụ công quốc gia.",
+    "Theo đề nghị của Giám đốc Sở Khoa học và Công nghệ tại Tờ trình số 1085/TTr-SKHCN ngày 02 tháng 3 năm 2026;"
+  ],
+  "enactment": "Ủy ban nhân dân ban hành Quyết định bãi bỏ các Quyết định ban hành Quy chế hoạt động của hệ thống thông tin giải quyết thủ tục hành chính tỉnh An Giang.",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Bãi bỏ toàn bộ các Quyết định",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Quyết định số 03/2023/QĐ-UBND ngày 17 tháng 01 năm 2023 của Ủy ban nhân dân tỉnh ban hành Quy chế hoạt động của Hệ thống thông tin giải quyết thủ tục hành chính tỉnh An Giang."
+        },
+        {
+          "number": "2",
+          "text": "Quyết định số 51/2024/QĐ-UBND ngày 18 tháng 10 năm 2024 của Ủy ban nhân dân tỉnh sửa đổi, bổ sung một số điều của Quy chế ban hành kèm theo Quyết định số 03/2023/QĐ-UBND ngày 17 tháng 01 năm 2023 của Ủy ban nhân dân tỉnh ban hành Quy chế hoạt động của Hệ thống thông tin giải quyết thủ tục hành chính tỉnh An Giang."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Điều khoản thi hành",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Quyết định này có hiệu lực thi hành kể từ ngày 21 tháng 5 năm 2026."
+        },
+        {
+          "number": "2",
+          "text": "Chánh Văn phòng Ủy ban nhân dân tỉnh, Thủ trưởng các sở, ban, ngành tỉnh và các cơ quan, đơn vị, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này."
+        }
+      ],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [
+    "Như Điều 2;",
+    "Văn phòng Chính phủ (b/c);",
+    "Bộ Khoa học và Công nghệ (b/c);",
+    "Cục Kiểm tra văn bản và Tổ chức thi hành pháp luật - Bộ Tư pháp;",
+    "TT TU, HĐND tỉnh (b/c);",
+    "Chủ tịch và các PCT. UBND tỉnh;",
+    "UBND xã, phường, đặc khu;",
+    "Báo và Phát thanh - Truyền hình tỉnh An Giang;",
+    "Cổng thông tin điện tử tỉnh;",
+    "Trung tâm Công báo - Tin học;",
+    "VP.UBND: LĐVP, KGVX, TTPVHCC;",
+    "Lưu: VT, nthuy “HT”."
+  ],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": null,
+    "signer_name": "Nguyễn Thanh Phong"
+  },
+  "legal_effect": {
+    "effective_from": "2026-05-21",
+    "supersedes": [
+      "Quyết định số 03/2023/QĐ-UBND ngày 17 tháng 01 năm 2023 của Ủy ban nhân dân tỉnh",
+      "Quyết định số 51/2024/QĐ-UBND ngày 18 tháng 10 năm 2024 của Ủy ban nhân dân tỉnh"
+    ],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 21 tháng 5 năm 2026",
+        "normalized_text": "2026-05-21",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "Văn pḥng Chính phủ",
+        "note": "Ký tự lạ trong chữ 'pḥng' (phòng); giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "Ủy ban nhân dân ban hành Quyết định bãi bỏ các Quyết định",
+        "note": "Văn bản không có dòng 'QUYẾT ĐỊNH:' và không có dòng cơ quan ban hành trước căn cứ; câu ban hành viết thành một đoạn (thể thức mới)."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Căn cứ thứ tư có ký tự lạ ('pḥng').",
+      "Nguồn không có dòng ký (kiểu \"(Đã ký)\"); signature.signed_status = null."
+    ]
+  }
+}

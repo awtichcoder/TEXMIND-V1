@@ -270,7 +270,8 @@ def add_articles(document, data):
     for article in data["articles"]:
         add_text_paragraph(
             document,
-            f'Điều {article["number"]}. {article["heading"]}',
+            # heading null: nguồn chỉ có dòng "Điều N." đứng riêng.
+            f'Điều {article["number"]}. {article["heading"]}' if article.get("heading") else f'Điều {article["number"]}.',
             bold=True,
             keep=True,
         )

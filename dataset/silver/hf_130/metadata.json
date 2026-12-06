@@ -1,0 +1,38 @@
+{
+  "sample_id": "hf_130",
+  "source_id": "154077",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 882,
+  "source_features": {
+    "table": false,
+    "appendix": true,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND Tỉnh Sơn La"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 04/2022/QĐ-UBND Bãi bỏ một phần Quyết định số 46/2020/QĐ-UBND ngày 26/11/2020 về việc ban hành giá dịch vụ sự nghiệp công sử dụng ngân sách nhà nước thuộc lĩnh vực lưu trữ trên địa bàn tỉnh Sơn La",
+    "document_number": "04/2022/QĐ-UBND",
+    "issuing_date": "23/02/2022",
+    "issuer": "UBND Tỉnh Sơn La"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_2/clean_text/hf_130.txt"
+  },
+  "extracted_by": "claude-opus-5-5 (Claude Code)",
+  "extracted_on": "2026-11-24",
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2553
+}

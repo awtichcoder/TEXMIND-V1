@@ -1,0 +1,38 @@
+{
+  "sample_id": "hf_051",
+  "source_id": "161773",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 708,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND Tỉnh An Giang"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 29/2023/QĐ-UBND Bãi bỏ Quyết định số 76/2017/QĐ-UBND ngày 02 tháng 11 năm 2017 của Ủy ban nhân dân tỉnh ban hành Quy chế xây dựng và ban hành văn bản quy phạm pháp luật trên địa bàn tỉnh An Giang",
+    "document_number": "29/2023/QĐ-UBND",
+    "issuing_date": "12/07/2023",
+    "issuer": "UBND Tỉnh An Giang"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_2/clean_text/hf_051.txt"
+  },
+  "extracted_by": "claude-opus-5-5 (Claude Code)",
+  "extracted_on": "2026-11-24",
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2153
+}

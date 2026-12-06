@@ -1,0 +1,140 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Ban hành kèm theo Quyết định này Quy chế hoạt động của Bộ phận Tiếp nhận và Trả kết quả giải quyết thủ tục hành chính theo cơ chế một cửa, một cửa liên thông trên địa bàn Thành phố Hồ Chí Minh."
+        }
+      ],
+      "heading": "Ban hành Quy chế",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Quyết định này có hiệu lực thi hành kể từ ngày 01 tháng 3 năm 2023."
+        }
+      ],
+      "heading": "Hiệu lực thi hành",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Chánh Văn phòng Ủy ban nhân dân Thành phố Hồ Chí Minh, thủ trưởng các sở, ban, ngành, Ủy ban nhân dân thành phố Thủ Đức, quận, huyện, xã, phường, thị trấn, cơ quan ngành dọc đóng tại Thành phố Hồ Chí Minh, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./."
+        }
+      ],
+      "heading": "Trách nhiệm tổ chức thực hiện",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "hg_307_attachment_1",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "Quy chế hoạt động của Bộ phận Tiếp nhận và Trả kết quả giải quyết thủ tục hành chính theo cơ chế một cửa, một cửa liên thông trên địa bàn Thành phố Hồ Chí Minh"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "09/2023/QĐ-UBND",
+    "issue_date": "2023-02-15",
+    "issue_date_text": "Thành phố Hồ Chí Minh, ngày 15 tháng 02 năm 2023",
+    "issue_place": "Thành phố Hồ Chí Minh",
+    "issuer": "ỦY BAN NHÂN DÂN THÀNH PHỐ HỒ CHÍ MINH",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quy ề n địa p hươn g ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật ngày 18 tháng 6 năm 2020;",
+    "Căn cứ Nghị quyết số 131 /2020/QH 1 4 ngày 16 tháng 11 năm 2020 của Quốc hội về tổ chức chính quyền đô thị tại Thành phố Hồ Chí Minh;",
+    "Căn cứ Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật; Nghị định số 154/2020/NĐ-CP ngày 31 tháng 12 năm 2020 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 34/2016/NĐ-CP;",
+    "Căn cứ Nghị định số 33/202 1 /NĐ-CP ngày 29 tháng 3 năm 2021 của Chính phủ quy định chi tiết và biện pháp thi hành Nghị quyết số 131 /2020/QH 1 4 ngày 16 tháng 11 năm 2020 của Quốc hội về tổ chức ch í nh quyền đô thị tại Thành phố Hồ Chí Minh;",
+    "Căn cứ Nghị định số 61/2018/NĐ-CP ngày 23 tháng 4 năm 2018 của Chính phủ thực hiện cơ chế một cửa, một cửa li ên thông trong giải quyết thủ tục hành chính; Nghị định số 107/202 1 /NĐ-CP ngày 06 tháng 12 năm 2021 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 6 1 /2018/NĐ-CP;",
+    "Căn cứ Nghị định số 45/2020/NĐ-CP ngày 08 tháng 4 năm 2020 của Chính phủ về thực hiện thủ tục hành chính trên môi trường điện tử;",
+    "Căn cứ Quyết định số 45/2016/QĐ-TTg ngày 19 tháng 10 năm 20 16 của Thủ tướng Chính phủ về việc tiếp nhận hồ sơ, trả kết quả giải q u yết thủ tục hành chính qua dịch vụ bưu chính công ích;",
+    "Thực hiện Quyết định số 468/QĐ-TTg ngày 27 tháng 3 năm 2021 của Thủ tướng Chính phủ phê duyệt Đ ề án Đ ổ i mới việc thực hiện cơ chế một cửa, một cửa liên thông trong giải quy ế t thủ tục hành chính;",
+    "Căn cứ Thông tư số 01/2018/TT-VPCP ngày 23 tháng 11 năm 2018 của Bộ trưởng, Chủ nhiệm Văn phòng Chính phủ hướng dẫn thi hành một số quy định của Nghị định số 61/2018/NĐ-CP ngày 23 tháng 4 năm 2018 của Chính phủ về thực hiện cơ chế một cửa, một cửa liên thông trong giải quyết thủ tục hành chính;",
+    "Theo đề nghị của Chánh Văn phòng Ủy ban nhân dân Thành phố Hồ Chí Minh tại Tờ trình số 1029/TTr-VP ngày 14 tháng 02 năm 2023 và kết quả thẩm định của Sở Tư pháp tại Báo cáo s ố 6498/BC-STP-VP ngày 21 tháng 12 năm 2022."
+  ],
+  "legal_effect": {
+    "effective_from": "2023-03-01",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2023-02-15",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "ngày 15 tháng 02 năm 2023"
+      },
+      {
+        "normalized_text": "2023-03-01",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "ngày 01 tháng 3 năm 2023"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Nguồn có khoảng trắng bất thường nghi lỗi OCR trong tiêu đề; giữ nguyên văn.",
+        "source_text": "B an hành Q uy chế hoạt động của Bộ phận T iếp nhận và T rả kết quả"
+      },
+      {
+        "note": "Nguồn có khoảng trắng bất thường nghi lỗi OCR trong tiêu đề; giữ nguyên văn.",
+        "source_text": "trên địa bàn T hành phố H ồ C hí M inh"
+      },
+      {
+        "note": "Nguồn có khoảng trắng bất thường nghi lỗi OCR trong các căn cứ; giữ nguyên văn.",
+        "source_text": "chính quy ề n địa p hươn g; 131 /2020/QH 1 4; 33/202 1 /NĐ-CP; ch í nh; li ên; 107/202 1 /NĐ-CP; 6 1 /2018/NĐ-CP; 20 16; giải q u yết; Đ ề án Đ ổ i; giải quy ế t; s ố"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn có khoảng trắng bất thường nghi lỗi OCR trong tiêu đề và các căn cứ; đã giữ nguyên văn.",
+      "Nguồn chỉ tham chiếu Quy chế ban hành kèm theo, không cung cấp nội dung Quy chế.",
+      "source_id sử dụng mã hg_307 theo ngữ cảnh công việc."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_307",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Phan Văn Mãi"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "159497"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "B an hành Q uy chế hoạt động của Bộ phận T iếp nhận và T rả kết quả giải quyết thủ tục hành chính theo cơ chế một cửa, một cửa liên thông trên địa bàn T hành phố H ồ C hí M inh"
+  }
+}

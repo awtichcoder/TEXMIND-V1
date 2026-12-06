@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_022",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "7200",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "THỦ TƯỚNG CHÍNH PHỦ",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "21/1999/QĐ-TTg",
+    "issue_place": "Hà Nội",
+    "issue_date": "1999-02-13",
+    "issue_date_text": "Hà Nội, ngày 13 tháng 2 năm 1999"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc thành lập Ban chỉ đạo xây dựng, điều hành Quỹ \"Đền ơn đáp nghĩa\""
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992;",
+    "Căn cứ Điều 3, Điều 26 Pháp lệnh ''Ưu đãi người hoạt động cách mạng, liệt sĩ và gia đình liệt sĩ, thương binh, bệnh binh, người hoạt động kháng chiến, người có công giúp đỡ cách mạng'' ngày 29 tháng 8 năm 1994;",
+    "Căn cứ Nghị định số 91/1998/NĐ-CP ngày 09 tháng 11 năm 1998 của Chính phủ ban hành Điều lệ xây dựng và quản lý Quỹ \"Đền ơn đáp nghĩa\";",
+    "Sau khi thỏa thuận với Ban thường trực Đoàn Chủ tịch ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;",
+    "Theo đề nghị của Bộ trưởng Bộ Lao động - Thương binh và Xã hội và Bộ trưởng, Trưởng ban Tổ chức Cán bộ Chính phủ,"
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Thành lập Ban chỉ đạo xây dựng, điều hành Qũy \"Đền ơn đáp nghĩa\" ở Trung ương gồm các thành viên sau đây:",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Bà Nguyễn Thị Hằng, Bộ trưởng Bộ Lao động - Thương binh và Xã hội, Trưởng ban."
+        },
+        {
+          "number": "2",
+          "text": "Ông Nguyễn Đình Liêu, Thứ trưởng Bộ Lao động - Thương binh và Xã hội, Phó trưởng ban thường trực."
+        },
+        {
+          "number": "3",
+          "text": "Ông Lê Truyền, ủy viên thường trực Đoàn Chủ tịch ủy ban Trung ương Mặt trận Tổ quốc Việt Nam, Phó trưởng ban."
+        },
+        {
+          "number": "4",
+          "text": "Bà Trương Thị Khuê, Phó Chủ tịch Hội Liên hiệp Phụ nữ Việt Nam, Phó trưởng ban."
+        },
+        {
+          "number": "5",
+          "text": "Bà Nguyễn Thị Kim Ngân, Thứ trưởng Bộ Tài chính, ủy viên."
+        },
+        {
+          "number": "6",
+          "text": "Ông Nguyễn Trọng Xuyên, Thứ trưởng Bộ Quốc phòng, ủy viên."
+        },
+        {
+          "number": "7",
+          "text": "Ông Đặng Ngọc Chiến, Phó Chủ tịch Tổng Liên đoàn Lao động Việt Nam, ủy viên."
+        },
+        {
+          "number": "8",
+          "text": "Bà Hoàng Thị Diệu Tuyết, Phó Chủ tịch Hội Nông dân Việt Nam, ủy viên."
+        },
+        {
+          "number": "9",
+          "text": "Ông Hứa Khắc Thưởng, ủy viên Ban chấp hành Trung ương Hội Cựu chiến binh Việt Nam, ủy viên."
+        },
+        {
+          "number": "10",
+          "text": "Ông Vũ Văn Tám, Bí thư Trung ương Đoàn thanh niên Cộng sản Hồ Chí Minh, ủy viên."
+        },
+        {
+          "number": "11",
+          "text": "Ông Trương Đức Anh, Phó Tổng giám đốc Thông tấn xã Việt Nam, ủy viên."
+        },
+        {
+          "number": "12",
+          "text": "Bà Nguyễn Thị Kim Cúc, Phó Tổng giám đốc Đài Tiếng nói Việt Nam, ủy viên."
+        },
+        {
+          "number": "13",
+          "text": "Hòa thượng Thích Thanh Tứ, Phó Chủ tịch Hội đồng trị sự Trung ương Giáo hội phật giáo Việt Nam, ủy viên."
+        },
+        {
+          "number": "14",
+          "text": "Bà Trịnh Kim Anh, Trưởng ban chính trị - xã hội, Báo Nhân dân, ủy viên."
+        },
+        {
+          "number": "15",
+          "text": "Ông Nguyễn Đình Thanh, Trưởng ban thư ký biên tập Đài Truyền hình Việt Nam, ủy viên."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": null,
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Thường trực của Ban chỉ đạo xây dựng, điều hành Quỹ \"Đền ơn đáp nghĩa\" ở Trung ương gồm Trưởng ban và các Phó trưởng ban."
+        },
+        {
+          "number": "2",
+          "text": "Ban chỉ đạo xây dựng, điều hành Qũy \"Đền ơn đáp nghĩa\" ở Trung ương có bộ phận giúp việc đặt tại Bộ Lao động - Thương binh và Xã hội."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Trưởng ban chỉ đạo xây dựng, điều hành Qũy \"Đền ơn đáp nghĩa\" có trách nhiệm xây dựng và ban hành quy chế hoạt động của Ban chỉ đạo, quyết định thành lập bộ phận giúp việc để Ban chỉ đạo, Thường trực Ban chỉ đạo thực hiện tốt chức năng, nhiệm vụ đã được quy định tại Điều lệ xây dựng và quản lý Qũy \"Đền ơn đáp nghĩa\" ban hành kèm theo Nghị định số 91/1998/NĐ-CP ngày 09 tháng 11 năm 1998.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 4,
+      "heading": "Quyết định này có hiệu lực sau 15 ngày kể từ ngày ký.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 5,
+      "heading": "Các Bộ trưởng, Thủ trưởng các cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương các thành viên có tên tại Điều 1 chịu trách nhiệm thi hành Quyết định này.",
+      "clauses": [],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "THỦ TƯỚNG CHÍNH PHỦ",
+    "delegation": "KT. THỦ TƯỚNG",
+    "position": "PHÓ THỦ TƯỚNG",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Phạm Gia Khiêm"
+  },
+  "legal_effect": {
+    "effective_from": "1999-02-28",
+    "supersedes": [],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 13 tháng 2 năm 1999",
+        "normalized_text": "1999-02-13",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      },
+      {
+        "source_text": "sau 15 ngày kể từ ngày ký",
+        "normalized_text": "1999-02-28",
+        "reason": "Chuẩn hóa ngày có hiệu lực sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "Điều 2.",
+        "note": "Điều 2 chỉ có dòng 'Điều 2.' đứng riêng, không có tiêu đề; heading=null (quy ước 24/11)."
+      },
+      {
+        "source_text": "Qũy \"Đền ơn đáp nghĩa\"",
+        "note": "Nguồn viết lẫn 'Qũy' và 'Quỹ'; giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "Pháp lệnh ''Ưu đãi người hoạt động cách mạng",
+        "note": "Dùng hai dấu nháy đơn thay cho ngoặc kép; giữ nguyên theo nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Điều 2 không có tiêu đề.",
+      "Cách viết 'Qũy'/'Quỹ' không thống nhất.",
+      "Ngày có hiệu lực tính bằng ngày ký cộng 15 ngày."
+    ]
+  }
+}

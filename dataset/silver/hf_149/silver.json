@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_149",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "83608",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "BỘ TÀI CHÍNH",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "1116/QĐ-BTC",
+    "issue_place": "Hà Nội",
+    "issue_date": "2001-08-24",
+    "issue_date_text": "Hà Nội, ngày 24 tháng 8 năm 2001"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc xuất 630 tấn gạo dự trữ quốc gia cứu đói ở tỉnh Nghệ An"
+  },
+  "legal_bases": [
+    "Căn cứ Nghị định số 15/CP ngày 02/3/1993 của Chính phủ về nhiệm vụ quyền hạn và trách nhiệm quản lý Nhà nước của Bộ và cơ quan ngang Bộ;",
+    "Căn cứ Nghị định số 178/CP ngày 28/10/1994 của Chính phủ về nhiệm vụ, quyền hạn và tổ chức bộ máy của Bộ Tài chính;",
+    "Căn cứ Quyết định số 1079/QĐ-TTg ngày 21/8/2001 của Thủ tướng Chính phủ về việc xuất 630 tấn gạo Dự trữ Quốc gia cứu đói ở tỉnh Nghệ An;",
+    "Theo đề nghị của Vụ trưởng Vụ Ngân sách Nhà nước và Cục trưởng Cục Dữ trữ Quốc gia,"
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Giao nhiệm vụ cho Cục Dự trữ Quốc gia xuất 630 tấn gạo 10% tấm hiện có trong kho Dự trữ Quốc gia cấp không thu tiền, để hỗ trợ khắc phục thiếu đói tại các huyện miền núi tỉnh Nghệ An.",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Số gạo trên giao cho tỉnh tại cửa kho Dự trữ Quốc gia."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Cục Dữ trữ Quốc gia phối hợp với Uỷ ban nhân dân tỉnh Nghệ An để xuất gạo kịp thời cứu đói ở địa phương.",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Chi phí xuất kho số gạo cứu trợ nói trên theo quy định hiện hành. Cục Dự trữ Quốc gia được hạch toán giảm vốn Dự trữ Quốc gia theo giá hạch toán."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày ký. Vụ trưởng các Vụ: Ngân sách Nhà nước, Hành chính sự nghiệp, Cục trưởng Cục Dự trữ Quốc gia và Chánh Văn phòng Bộ chịu trách nhiệm thi hành Quyết định này.",
+      "clauses": [],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "BỘ TÀI CHÍNH",
+    "delegation": "KT. BỘ TRƯỞNG",
+    "position": "THỨ TRƯỞNG",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Phạm Văn Trọng"
+  },
+  "legal_effect": {
+    "effective_from": "2001-08-24",
+    "supersedes": [],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 24 tháng 8 năm 2001",
+        "normalized_text": "2001-08-24",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "Cục Dữ trữ Quốc gia",
+        "note": "Nghi lỗi gõ 'Dữ trữ' (Dự trữ); giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "- Căn cứ Nghị định số 15/CP",
+        "note": "Các căn cứ mở đầu bằng gạch đầu dòng '-'; dấu gạch không đưa vào legal_bases."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn viết 'Dữ trữ' ở hai chỗ, 'Dự trữ' ở các chỗ khác."
+    ]
+  }
+}

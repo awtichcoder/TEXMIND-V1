@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_077",
+  "source_id": "182247",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1621,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": true,
+    "dashes": false,
+    "issuer": "UBND Tỉnh Sơn La"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 95/2025/QĐ-UBND Phân cấp chấp thuận vị trí, hướng tuyến, tổng mặt bằng của dự án đầu tư xây dựng tại khu vực không có yêu cầu lập quy hoạch xây dựng, quy hoạch có tính chất kỹ thuật chuyên ngành khác",
+    "document_number": "95/2025/QĐ-UBND",
+    "issuing_date": "08/09/2025",
+    "issuer": "UBND Tỉnh Sơn La"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_077.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 4139
+}

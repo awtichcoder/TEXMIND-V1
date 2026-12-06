@@ -1,0 +1,122 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": "1",
+          "text": "Quyết định số 88/2009/QĐ-UBND ngày 07 tháng 12 năm 2009 của Ủy ban nhân dân tỉnh ban hành Quy định trách nhiệm quản lý chất lượng sản phẩm, hàng hóa trên địa bàn tỉnh Lâm Đồng;"
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "Quyết định số 08/2014/QĐ-UBND ngày 26 tháng 3 năm 2014 của Ủy ban nhân dân tỉnh về việc sửa đổi, bổ sung một số điều của Quy định trách nhiệm quản lý chất lượng sản phẩm, hàng hóa trên địa bàn tỉnh Lâm Đồng ban hành kèm theo Quyết định số 88/2009/QĐ-UBND ngày 07 tháng 12 năm 2009 của Ủy ban nhân dân tỉnh Lâm Đồng."
+        }
+      ],
+      "heading": "Bãi bỏ 02 (hai) văn bản quy phạm pháp luật do Ủy ban nhân dân tỉnh ban hành thuộc lĩnh vực quản lý nhà nước của Sở Khoa học và Công nghệ, cụ thể như sau:",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực kể từ ngày 15 tháng 9 năm 2020.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng Đoàn Đại biểu Quốc hội, Hội đồng nhân dân và Ủy ban nhân dân tỉnh; Giám đốc Sở Khoa học và Công nghệ; Giám đốc Sở Tư pháp; Chủ tịch Ủy ban nhân dân các huyện, thành phố; Thủ trưởng các sở, ban, ngành, cơ quan, đơn vị, tổ chức và các cá nhân liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "33/2020/QĐ-UBND",
+    "issue_date": "2020-08-28",
+    "issue_date_text": "Lâm Đồng, ngày 28 tháng 8 năm 2020",
+    "issue_place": "Lâm Đồng",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH LÂM ĐỒNG",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 ngày 11 năm 2019;",
+    "Căn cứ Luật C hất lượng sản phẩm, hàng hóa ngày 21 tháng 11 năm 2007;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015;",
+    "Căn cứ Nghị định số 132/2008/NĐ-CP ngày 31/12/2008 của Chính phủ quy định chi tiết thi hành một số điều của Luật Chất lượng sản phẩm, hàng hóa; được sửa đổi, bổ sung bởi Nghị định số 74/2018/NĐ-CP ngày 15 tháng 5 năm 2018 của Chính phủ;",
+    "Căn cứ Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật;",
+    "Theo đề nghị của Sở Khoa học và Công nghệ tại Tờ trình số 861/TTr-SKHCN ngày 18 tháng 8 năm 2020."
+  ],
+  "legal_effect": {
+    "effective_from": "2020-09-15",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 88/2009/QĐ-UBND",
+      "Quyết định số 08/2014/QĐ-UBND"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2020-08-28",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "ngày 28 tháng 8 năm 2020"
+      },
+      {
+        "normalized_text": "2020-09-15",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "ngày 15 tháng 9 năm 2020"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Nghi có khoảng trắng thừa trong từ; giữ nguyên văn.",
+        "source_text": "N hà nước"
+      },
+      {
+        "note": "Nghi lỗi ghi ngày tháng; giữ nguyên văn.",
+        "source_text": "ngày 22 ngày 11 năm 2019"
+      },
+      {
+        "note": "Nghi có khoảng trắng thừa trong từ; giữ nguyên văn.",
+        "source_text": "C hất lượng"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn có các chuỗi nghi lỗi OCR hoặc lỗi gõ: 'N hà nước', 'ngày 22 ngày 11 năm 2019', 'C hất lượng'; đã giữ nguyên văn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hf_213",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Đoàn Văn Việt"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "143946"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Bãi bỏ văn bản quy phạm pháp luật do Ủy ban nhân dân tỉnh ban hành thuộc lĩnh vực quản lý N hà nước của Sở Khoa học và Công nghệ"
+  }
+}

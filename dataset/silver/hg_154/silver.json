@@ -1,0 +1,233 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [
+            {
+              "children": [],
+              "number": null,
+              "text": "(Chi tiết tại Phụ lục số I ban hành kèm theo Quyết định này)"
+            }
+          ],
+          "number": "1",
+          "text": "Bổ sung các tuyến đường, ngõ, phố vào bảng giá đất:"
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "number": null,
+              "text": "(Chi tiết tại Phụ lục số II ban hành kèm theo Quyết định này)."
+            }
+          ],
+          "number": "2",
+          "text": "Điều chỉnh tên các tuyến đường, ngõ, phố trong bảng giá đất do điều chỉnh mốc giới."
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "number": null,
+              "text": "(Chi tiết tại Phụ lục số III ban hành kèm theo Quyết định này)."
+            }
+          ],
+          "number": "3",
+          "text": "Điều chỉnh tên các tuyến đường, ngõ, phố và điều chỉnh giá đất trong bảng giá đất."
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "number": null,
+              "text": "(Chi tiết tại Phụ lục số IV ban hành kèm theo Quyết định này)"
+            }
+          ],
+          "number": "4",
+          "text": "Điều chỉnh vị trí và giá đất của các tuyến đường, ngõ, phố do sắp xếp lại các đơn vị hành chính cấp xã, huyện."
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "number": null,
+              "text": "(Chi tiết tại Phụ lục số V ban hành kèm theo Quyết định)"
+            }
+          ],
+          "number": "5",
+          "text": "Điều chỉnh tách, nhập, mốc xác định và điều chỉnh giá các đoạn tách, nhập trong bảng giá đất."
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "number": null,
+              "text": "(Chi tiết tại Phụ lục số VI ban hành kèm theo Quyết định)"
+            }
+          ],
+          "number": "6",
+          "text": "Điều chỉnh giá các loại đất của các tuyến đường, ngõ, phố trong bảng giá đất."
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "number": null,
+              "text": "(Chi tiết tại Phụ lục số VII ban hành kèm theo Quyết định)"
+            }
+          ],
+          "number": "7",
+          "text": "Bãi bỏ các tuyến đường, ngõ, phố trong bảng giá đất"
+        }
+      ],
+      "heading": "Bổ sung, điều chỉnh, bãi bỏ một nội dung của Bảng giá đất 05 năm (2020-2024) trên địa bàn tỉnh Lào Cai như sau:",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": "1",
+          "text": "Quyết định này có hiệu lực từ ngày 01/01/2022."
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "Chánh Văn phòng UBND tỉnh; Giám đốc các sở: Tài nguyên và Môi trường, Tài chính, Giao thông vận tải - Xây dựng, Tư pháp; Cục trưởng Cục Thuế tỉnh; Chủ tịch UBND các huyện, thị xã, thành phố và các tổ chức, hộ gia đình, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./."
+        }
+      ],
+      "heading": "Trách nhiệm và hiệu lực thi hành",
+      "number": 2,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "phu_luc_I",
+      "included_in_source": false,
+      "source_reference": "Điều 1, khoản 1",
+      "title": "Phụ lục số I"
+    },
+    {
+      "id": "phu_luc_II",
+      "included_in_source": false,
+      "source_reference": "Điều 1, khoản 2",
+      "title": "Phụ lục số II"
+    },
+    {
+      "id": "phu_luc_III",
+      "included_in_source": false,
+      "source_reference": "Điều 1, khoản 3",
+      "title": "Phụ lục số III"
+    },
+    {
+      "id": "phu_luc_IV",
+      "included_in_source": false,
+      "source_reference": "Điều 1, khoản 4",
+      "title": "Phụ lục số IV"
+    },
+    {
+      "id": "phu_luc_V",
+      "included_in_source": false,
+      "source_reference": "Điều 1, khoản 5",
+      "title": "Phụ lục số V"
+    },
+    {
+      "id": "phu_luc_VI",
+      "included_in_source": false,
+      "source_reference": "Điều 1, khoản 6",
+      "title": "Phụ lục số VI"
+    },
+    {
+      "id": "phu_luc_VII",
+      "included_in_source": false,
+      "source_reference": "Điều 1, khoản 7",
+      "title": "Phụ lục số VII"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "65/2021/QĐ-UBND",
+    "issue_date": "2021-12-31",
+    "issue_date_text": "Lào Cai, ngày 31 tháng 12 năm 2021",
+    "issue_place": "Lào Cai",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH LÀO CAI",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+    "Căn cứ Luật ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015; Luật Sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật ngày 18/6/2020;",
+    "Căn cứ Luật Đất đai ngày 29 tháng 11 năm 2013;",
+    "Căn cứ Nghị định số 43/2014/NĐ-CP ngày 15 tháng 5 năm 2014 của Chính phủ quy định chi tiết thi hành một số điều của Luật Đất đai;",
+    "Căn cứ Nghị định số 44/2014/NĐ-CP ngày 15 tháng 5 năm 2014 của Chính phủ quy định về giá đất;",
+    "Căn cứ Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật ban hành văn bản quy phạm pháp luật;",
+    "Căn cứ Nghị định số 154/2020/NĐ-CP ngày 31/12/2020 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 34/2016/NĐ-CP ngày 14/5/2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật;",
+    "Căn cứ Nghị định số 01/2017/NĐ-CP ngày 06 tháng 01 năm 2017 của Chính phủ sửa đổi, bổ sung một số nghị định quy định chi tiết thi hành Luật Đất đai;",
+    "Căn cứ Nghị định số 96/2019/NĐ-CP ngày 19 tháng 12 năm 2019 của Chính phủ quy định về khung giá đất;",
+    "Căn cứ Thông tư 36/2014/TT-BTNMT ngày 30 tháng 6 năm 2014 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết phương pháp định giá đất; xây dựng, điều chỉnh bảng giá đất; định giá đất cụ thể và tư vấn xác định giá đất;",
+    "Căn cứ Nghị quyết số 27/2021/NQ-HĐND ngày 08 tháng 12 năm 2021 của Hội đồng nhân dân tỉnh bổ sung, điều chỉnh, bãi bỏ một số nội dung trong Bảng giá đất 5 năm (2020-2024) trên địa bàn tỉnh Lào Cai;",
+    "Theo đề nghị của Giám đốc Sở Tài nguyên và Môi trường tại Tờ trình số 777/TTr-STNMT ngày 21 tháng 12 năm 2021."
+  ],
+  "legal_effect": {
+    "effective_from": "2022-01-01",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2021-12-31",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO 8601.",
+        "source_text": "Lào Cai, ngày 31 tháng 12 năm 2021"
+      },
+      {
+        "normalized_text": "2022-01-01",
+        "reason": "Chuẩn hóa ngày có hiệu lực sang định dạng ISO 8601.",
+        "source_text": "01/01/2022"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Cụm 'một nội dung' tại Điều 1 khác với 'một số nội dung' trong trích yếu; giữ nguyên nguồn.",
+        "source_text": "Bổ sung, điều chỉnh, bãi bỏ một nội dung"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Điều 1 ghi 'một nội dung', trong khi trích yếu ghi 'một số nội dung'; đã giữ nguyên văn.",
+      "Các Phụ lục số I đến VII được tham chiếu nhưng không có nội dung trong nguồn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_154",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Nguyễn Trọng Hài"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "164794"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Bổ sung, điều chỉnh, bãi bỏ một số nội dung trong Bảng giá đất 05 năm (2020-2024) trên địa bàn tỉnh Lào Cai"
+  }
+}

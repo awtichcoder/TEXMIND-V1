@@ -1,0 +1,37 @@
+{
+  "sample_id": "hg_033",
+  "source_id": "162610",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "rejected_quality",
+  "source_tokens": 1532,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": true,
+    "dashes": false,
+    "issuer": "UBND Tỉnh Điện Biên"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 16/2023/QĐ-UBND Sửa đổi, bổ sung một số điều của Quy định phân công, phân cấp thẩm định Báo cáo nghiên cứu khả thi, Báo cáo kinh tế - kỹ thuật, thiết kế triển khai sau thiết kế cơ sở của dự án đầu tư xây dựng trên địa bàn tỉnh Điện Biên",
+    "document_number": "16/2023/QĐ-UBND",
+    "issuing_date": "19/09/2023",
+    "issuer": "UBND Tỉnh Điện Biên"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_033.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 4016,
+  "rejected_reason": "không nguyên văn: Điều 1, khoản 1, điểm a, khoản 1 [1] = \"‘‘Cơ quan chuyên môn về xây dựng cấp tỉnh:\" | không nguyên văn: Điều 1, khoản 1, điểm b, điểm b [b] = \"‘‘Dự án đầu tư xây dựng công trình dân dụng và công nghiệp (trừ công t\" | không nguyên văn: Điều 1, khoản 1, điểm c, khoản 4 [4] = \"‘‘Trường hợp điều chỉnh Báo cáo kinh tế - kỹ thuật thuộc phạm vi quy đ\" | không nguyên văn: Điều 1, khoản 2, điểm a, điểm d [d] = \"‘‘Công trình xây dựng ảnh hưởng lớn đến an toàn, lợi ích cộng đồng sử \" | không nguyên văn: Điều 1, khoản 2, điểm b, điểm b [b] = \"‘‘Công trình xây dựng dân dụng và công nghiệp (trừ công trình năng lượ\" | sót dòng nguồn: \"‘‘1. Cơ quan chuyên môn về xây dựng cấp tỉnh:\" | sót dòng nguồn: \"‘‘b) Dự án đầu tư xây dựng công trình dân dụng và công nghiệp (trừ côn\" | sót dòng nguồn: \"‘‘4. Trường hợp điều chỉnh Báo cáo kinh tế - kỹ thuật thuộc phạm vi qu\" | sót dòng nguồn: \"‘‘b) Công trình xây dựng dân dụng và công nghiệp (trừ công trình năng \""
+}

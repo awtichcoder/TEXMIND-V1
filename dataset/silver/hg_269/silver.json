@@ -1,0 +1,137 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Bãi bỏ Quyết định số 54/2005/QĐ-UBND ngày 05 tháng 7 năm 2005 của UBND tỉnh Khánh Hòa ban hành Quy định tạm thời về quản lý tài nguyên san hô.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày 10/6/2022.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng UBND tỉnh; Thủ trưởng các sở, ban, ngành; Chủ tịch UBND các huyện, thị xã, thành phố; Chủ tịch UBND các xã, phường, thị trấn; Thủ trưởng các cơ quan, đơn vị và cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "09/2022/QĐ-UBND",
+    "issue_date": "2022-05-20",
+    "issue_date_text": "Khánh Hòa, ngày 20 tháng 5 năm 2022",
+    "issue_place": "Khánh Hòa",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH KHÁNH HÒA",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19/6/2015;",
+    "Căn cứ Luật sửa đổi bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22/11/2019;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22/6/2015;",
+    "Căn cứ Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật ngày 18/6/2020;",
+    "Căn cứ Luật Khoáng sản ngày 30/11/2010;",
+    "Căn cứ Luật Tài nguyên, môi trường biển và hải đảo ngày 25/6/2015;",
+    "Căn cứ Luật Thủy sản ngày 21/11/2017;",
+    "Căn cứ Nghị định số 26/2019/NĐ-CP ngày 08/6/2019 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Thủy sản;",
+    "Căn cứ Luật Bảo vệ môi trường ngày 1 7/11/2020;",
+    "Căn cứ Nghị định số 11/2021/NĐ-CP ngày 10/02/2021 của Chính phủ Quy định việc giao các khu vực biển nhất định cho tổ chức, cá nhân khai thác, sử dụng tài nguyên biển;",
+    "Theo đề nghị của Giám đốc Sở Tài nguyên và Môi trường tại Tờ trình số 141/TTr-STNMT ngày 15 tháng 4 năm 2022."
+  ],
+  "legal_effect": {
+    "effective_from": "2022-06-10",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 54/2005/QĐ-UBND ngày 05 tháng 7 năm 2005 của UBND tỉnh Khánh Hòa ban hành Quy định tạm thời về quản lý tài nguyên san hô"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2022-05-20",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "ngày 20 tháng 5 năm 2022"
+      },
+      {
+        "normalized_text": "2022-06-10",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "10/6/2022"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Ngày có khoảng trắng bất thường trong chữ số; giữ nguyên văn.",
+        "source_text": "1 7/11/2020"
+      },
+      {
+        "note": "Tên cơ quan có khoảng trắng bất thường; giữ nguyên văn.",
+        "source_text": "C ụ c Kiểm tra VBQPPL (Bộ Tư pháp)"
+      },
+      {
+        "note": "Tên cơ quan có khoảng trắng bất thường; giữ nguyên văn.",
+        "source_text": "UB MTT Q VN tỉnh KH"
+      },
+      {
+        "note": "Có khoảng trắng bất thường trong từ; giữ nguyên văn.",
+        "source_text": "TT Công báo t ỉ nh"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Ngày '1 7/11/2020' có khoảng trắng bất thường; đã giữ nguyên.",
+      "Các cụm 'C ụ c Kiểm tra VBQPPL (Bộ Tư pháp)', 'UB MTT Q VN tỉnh KH' và 'TT Công báo t ỉ nh' có khoảng trắng nghi lỗi nguồn; đã giữ nguyên.",
+      "Nguồn không có dòng ký (kiểu \"(Đã ký)\"); signature.signed_status = null."
+    ]
+  },
+  "recipients": [
+    "(VBĐT) - Như Điều 3;",
+    "UBTV Quốc hội (báo cáo);",
+    "Văn phòng Chính phủ (báo cáo);",
+    "C ụ c Kiểm tra VBQPPL (Bộ Tư pháp);",
+    "Vụ Pháp chế (Bộ Tài nguyên và Môi trường);",
+    "Thường trực HĐND tỉnh;",
+    "Đoàn đại biểu QH tỉnh KH;",
+    "CT và các PCT UBND tỉnh;",
+    "UB MTT Q VN tỉnh KH;",
+    "Sở Tư pháp;",
+    "Ban Pháp chế HĐND tỉnh;",
+    "Đài PTTH Khánh Hòa, Báo Khánh Hòa;",
+    "TT Cổng thông tin điện tử tỉnh;",
+    "TT Công báo t ỉ nh;",
+    "Lưu: VP, TL."
+  ],
+  "sample_id": "hg_269",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": null,
+    "signer_name": "Nguyễn Tấn Tuân"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "155747"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "BÃI BỎ QUYẾT ĐỊNH SỐ 54/2005/QĐ-UBND NGÀY 05 THÁNG 7 NĂM 2005 CỦA UBND TỈNH KHÁNH HÒA BAN HÀNH QUY ĐỊNH TẠM THỜI VỀ QUẢN LÝ TÀI NGUYÊN SAN HÔ"
+  }
+}

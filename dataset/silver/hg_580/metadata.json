@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_580",
+  "source_id": "154095",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 931,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND Tỉnh Sơn La"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 13/2022/QĐ-UBND Ban hành quy định cụ thể về bảo đảm yêu cầu phòng, chống thiên tai đối với việc quản lý, vận hành và sử dụng công trình trên địa bàn tỉnh Sơn La",
+    "document_number": "13/2022/QĐ-UBND",
+    "issuing_date": "20/04/2022",
+    "issuer": "UBND Tỉnh Sơn La"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_580.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2655
+}

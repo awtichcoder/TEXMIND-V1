@@ -1,0 +1,107 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Ủy quyền cho Sở Tài nguyên và Môi trường tổ chức thẩm định và phê duyệt Đề án bảo vệ môi trường chi tiết của cơ sở sản xuất, kinh doanh, dịch vụ thuộc thẩm quyền của UBND tỉnh Nam Định.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Giao Sở Tài nguyên & Môi trường có trách nhiệm phối hợp với Sở Tư pháp rà soát, trình Chủ tịch UBND tỉnh công bố thủ tục hành chính có liên quan theo quy định. Chánh Văn phòng UBND tỉnh; Giám đốc Sở Tài nguyên & Môi trường; Thủ trưởng các Sở, Ban, ngành của tỉnh; Chủ tịch UBND các huyện, thành phố; các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này."
+        },
+        {
+          "children": [],
+          "number": null,
+          "text": "Chánh Văn phòng UBND tỉnh; Giám đốc Sở Tài nguyên & Môi trường; Thủ trưởng các Sở, Ban, ngành của tỉnh; Chủ tịch UBND các huyện, thành phố; các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./."
+        }
+      ],
+      "heading": "Quyết định này có hiệu lực thi hành sau 10 ngày kể từ ngày ký. Quyết định số 15/2012/QĐ-UBND ngày 18/7/2012 của UBND tỉnh Nam Định về việc giao phê duyệt báo cáo đánh giá tác động môi trường của các dự án đầu tư; thẩm định, phê duyệt đề án bảo vệ môi trường chi tiết của cơ sở sản xuất, kinh doanh, dịch vụ thuộc thẩm quyền của UBND tỉnh hết hiệu lực thi hành kể từ ngày Quyết định này có hiệu lực thi hành.",
+      "number": 2,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "30/2015/QĐ-UBND",
+    "issue_date": "2015-09-07",
+    "issue_date_text": "Nam Định, ngày 07 tháng 9 năm 2015",
+    "issue_place": "Nam Định",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH NAM ĐỊNH",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức HĐND và UBND ngày 26/11/2003;",
+    "Căn cứ Luật Bảo vệ Môi trường ngày 23/6/2014;",
+    "Căn cứ Nghị định số 18/2015/NĐ-CP ngày 14/02/2015 của Chính phủ quy định về quy hoạch bảo vệ môi trường, đánh giá môi trường chiến lược, đánh giá tác động môi trường và kế hoạch bảo vệ môi trường;",
+    "Căn cứ Thông tư số 26/2015/TT-BTNMT ngày 28/5/2015 của Bộ Tài nguyên và Môi trường quy định đề án bảo vệ môi trường chi tiết, đề án bảo vệ môi trường đơn giản;",
+    "Xét Văn bản số 144/BC-STP ngày 19/8/2015 của Sở Tư pháp về báo cáo thẩm định dự thảo Quyết định ủy quyền tổ chức thẩm định và phê duyệt đề án bảo vệ môi trường chi tiết của cơ sở sản xuất, kinh doanh, dịch vụ thuộc thẩm quyền của UBND tỉnh Nam Định;",
+    "Xét đề nghị của Sở Tài nguyên và Môi trường tại Tờ trình số 1767/TTr-STNMT ngày 06/8/2015 về việc ủy quyền tổ chức thẩm định và phê duyệt đề án bảo vệ môi trường chi tiết của cơ sở sản xuất, kinh doanh, dịch vụ thuộc thẩm quyền của UBND tỉnh Nam Định,"
+  ],
+  "legal_effect": {
+    "effective_from": "2015-09-17",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý. Ngày hiệu lực được tính từ ngày ký và quy định tại Điều 2.",
+    "supersedes": [
+      "Quyết định số 15/2012/QĐ-UBND ngày 18/7/2012 của UBND tỉnh Nam Định"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2015-09-07",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601.",
+        "source_text": "ngày 07 tháng 9 năm 2015"
+      },
+      {
+        "normalized_text": "2015-09-17",
+        "reason": "Tính ngày hiệu lực bằng ngày ký 2015-09-07 cộng 10 ngày.",
+        "source_text": "Quyết định này có hiệu lực thi hành sau 10 ngày kể từ ngày ký."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Nội dung trách nhiệm thi hành được lặp lại ở hai đoạn liên tiếp; giữ nguyên cả hai đoạn.",
+        "source_text": "Chánh Văn phòng UBND tỉnh; Giám đốc Sở Tài nguyên & Môi trường; Thủ trưởng các Sở, Ban, ngành của tỉnh; Chủ tịch UBND các huyện, thành phố; các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./."
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn lặp lại nội dung trách nhiệm thi hành ở hai đoạn liên tiếp trong Điều 2."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_066",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Đoàn Hồng Phong"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "86443"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc ủy quyền tổ chức thẩm định và phê duyệt đề án bảo vệ môi trường chi tiết của cơ sở sản xuất, kinh doanh, dịch vụ thuộc thẩm quyền của UBND tỉnh Nam Định"
+  }
+}

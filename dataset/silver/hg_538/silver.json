@@ -1,0 +1,128 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Quy định tạm thời mức thu phí dịch vụ kiểm nghiệm dược phẩm của Trạm kiểm nghiệm dược phẩm thuộc Sở Y tế Hải Phòng có bảng giá kèm theo.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": "-",
+          "text": "Đăng ký với Cục thuế thành phố về việc thu phí kiểm nghiệm này;"
+        },
+        {
+          "children": [],
+          "number": "-",
+          "text": "Dùng hoá đơn thu phí do Cục thuế ấn hành theo Quyết định số 276/CT của chủ tịch Hội đồng Bộ trưởng (nay là Thủ tướng Chính phủ) về thông tư số 48 của Bộ Tài chính quy định."
+        },
+        {
+          "children": [],
+          "number": "-",
+          "text": "Thực hiện việc quản lý và sử dụng phí kiểm nghiệm này theo các quy định tại các quyết định số 43/HĐBT ngày 24/9/1989 và 276/CT ngày 28/7/1992 của Hội đồng Bộ trưởng (nay là Chính phủ) đã ban hành."
+        }
+      ],
+      "heading": "Trạm kiểm nghiệm dược phẩm thuộc Sở Y tế Hải Phòng có nhiệm vụ:",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Các ông bà Chánh văn phòng UBND thành phố, Giám đốc Sở Y tế, Tài chính, Cục thuế và Trạm kiểm nghiệm dược phẩm Hải Phòng, các đối tượng phải kiểm nghiệm dược phẩm căn cứ quyết định thi hành./."
+        }
+      ],
+      "heading": "Quyết định này có hiệu lực từ ngày 13/9/1993.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "bang_gia",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "bảng giá kèm theo"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "1505 QĐ/TCTN",
+    "issue_date": "1993-09-09",
+    "issue_date_text": "Hải Phòng, ngày 09 tháng 09 năm 1993",
+    "issue_place": "Hải Phòng",
+    "issuer": "ỦY BAN NHÂN DÂN THÀNH PHỐ HẢI PHÒNG",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Quyết định số 45/HĐBT ngày 24/4/1989 của Hội đồng Bộ trưởng (nay là Chính phủ) về thu một phần viện phí;",
+    "Căn cứ Quyết định số 276/CT ngày 26/7/1992 của Chủ tịch Hội đồng Bộ trưởng (nay là Thủ tướng) về việc thống nhất quản lý các loại phí, lệ phí;",
+    "Căn cứ Công văn số 125/VKN-KH ngày 29/4/1992 của Trạm kiểm nghiệm quy định mức thu lệ phí;",
+    "Xét Tờ trình số 07/CV-KNDP ngày 24/7/1993 của Trạm kiểm nghiệm dược phẩm và ý kiến đề nghị của Sở Y tế và Sở Tài chính,"
+  ],
+  "legal_effect": {
+    "effective_from": "1993-09-13",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "1993-09-09",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "ngày 09 tháng 09 năm 1993"
+      },
+      {
+        "normalized_text": "1993-09-13",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "13/9/1993"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Ngày của Quyết định số 276/CT không thống nhất: phần căn cứ ghi 26/7/1992, Điều 2 ghi 28/7/1992; giữ nguyên nội dung nguồn.",
+        "source_text": "276/CT ngày 28/7/1992"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Ngày của Quyết định số 276/CT không thống nhất giữa phần căn cứ (26/7/1992) và Điều 2 (28/7/1992).",
+      "Bảng giá được nhắc tại Điều 1 nhưng không có nội dung trong nguồn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_538",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Đỗ Gia Phách"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "34278"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Tạm thời về phí kiểm nghiệm dược phẩm"
+  }
+}

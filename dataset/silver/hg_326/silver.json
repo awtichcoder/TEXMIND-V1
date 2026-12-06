@@ -1,0 +1,253 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [
+            {
+              "children": [],
+              "number": "a",
+              "text": "Đối với ngoại tỉnh: Mức thu theo sự thỏa thuận giữa Xí nghiệp bến xe khách Nghệ An với chủ phương tiện các tỉnh, thành phố trực thuộc Trung ương."
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "number": "-",
+                  "text": "Mường Xén: 1.500đ/h.khách"
+                },
+                {
+                  "children": [],
+                  "number": "-",
+                  "text": "Quỳ Hợp: 1.000đ/h.khách"
+                },
+                {
+                  "children": [],
+                  "number": "-",
+                  "text": "Phúc Sơn: 900đ/h.khách"
+                },
+                {
+                  "children": [],
+                  "number": "-",
+                  "text": "Quỳ Châu: 1.000đ/h.khách"
+                },
+                {
+                  "children": [],
+                  "number": "-",
+                  "text": "Hòa Bình: 1.500đ/h.khách"
+                },
+                {
+                  "children": [],
+                  "number": "-",
+                  "text": "Quế Phong: 800đ/h.khách"
+                },
+                {
+                  "children": [],
+                  "number": "-",
+                  "text": "Con Cuông: 1.000đ/h.khách"
+                },
+                {
+                  "children": [],
+                  "number": "-",
+                  "text": "Yên Thành: 500đ/h.khách"
+                },
+                {
+                  "children": [],
+                  "number": "-",
+                  "text": "Đô Lương: 500đ/h.khách"
+                },
+                {
+                  "children": [],
+                  "number": "-",
+                  "text": "Nghĩa Đàn: 600đ/h.khách"
+                },
+                {
+                  "children": [],
+                  "number": "-",
+                  "text": "Dùng: 200đ/h.khách"
+                },
+                {
+                  "children": [],
+                  "number": "-",
+                  "text": "Quỳnh Lưu: 500đ/h.khách"
+                },
+                {
+                  "children": [],
+                  "number": "-",
+                  "text": "Cừa: 700đ/h.khách - Lạt: 500đ/h.khách"
+                }
+              ],
+              "number": "b",
+              "text": "Đối với nội tỉnh: Mức thu lệ phí xây dụng bến của khách được kết cấu vào giá cước vận tải hành khách theo từng luồng tuyến, từng chuyến. Từ bến xe Vinh đi các bến xe trong tỉnh, và ngược lại như sau:"
+            }
+          ],
+          "number": "1",
+          "text": "Lệ phí xây dựng bến của khách."
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "number": "+",
+              "text": "Cự ly dưới 60km: 350đ/ghế xe"
+            },
+            {
+              "children": [],
+              "number": "+",
+              "text": "Cự ly từ 60km đến 250km: 550đ/ghế xe"
+            },
+            {
+              "children": [],
+              "number": "+",
+              "text": "Cự ly trên 250km: 800đ/ghế xe."
+            },
+            {
+              "children": [],
+              "number": null,
+              "text": "Từ các bến xe Huyện về Vinh thu bằng 60% mức thu lệ phí trên."
+            }
+          ],
+          "number": "2",
+          "text": "Lệ phí xây dựng bến của chủ phương tiện: Trích theo số ghế xe thiết kế, từng chuyến, từ bến xe Vinh đi các bến xe trong tỉnh như sau:"
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "number": "-",
+              "text": "Nếu vé bán dưới 50% số ghế xe, mức lộ phí là 3%"
+            },
+            {
+              "children": [],
+              "number": "-",
+              "text": "Nếu vé bán trên 50% số ghế xe, mức lệ phí là 5%."
+            }
+          ],
+          "number": "3",
+          "text": "Lộ phí bán vé: Trích theo tỷ lệ phần trăm trên doanh thu bán vé, thanh toán theo từng chuyến xe (tính theo giá vé mới)."
+        },
+        {
+          "children": [],
+          "number": "4",
+          "text": "Lệ phí trông giữ xe qua đêm: 6.000đ/xe đêm."
+        }
+      ],
+      "heading": "Quy định mức thu lệ phí bến xe như sau:",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Căn cứ mức thu lệ phí bến xe theo quyết định này, Sở Giao thông vận tải quy định mức giá cước cụ thể cho từng tuyến sau khi trao đổi thống nhất với Sở Tài chính vật giá - Theo nguyên tắc không vượt giá hiệp thương thời điểm hiện nay là: 110đ/người km.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Xí nghiệp bến xe khách Nghệ An chịu trách nhiệm quản lý và sử dụng nguồn thu theo đúng chế độ Nhà nước ban hành; Sở Tài chính vật giá và Cục thuế Nhà nước tỉnh Nghệ An hướng dẫn và giám sát việc thu chi đúng quy định của Nhà nước."
+        }
+      ],
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 1998. Các quy định trước đây trái với quyết định này đều bãi bỏ.",
+      "number": 3,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Các ông Chánh Văn phòng UBND tỉnh, Giám đốc Xí nghiệp bến xe khách Nghệ An, Công ty vận tải hành khách Nghệ An, Giám đốc các Sở, Thủ trưởng các ngành liên quan chịu trách nhiệm thi hành quyết định này.",
+      "number": 4,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH",
+  "header": {
+    "document_number": "5293/QĐ.UB",
+    "issue_date": "1997-12-17",
+    "issue_date_text": "Nghệ An, ngày 17 tháng 12 năm 1997",
+    "issue_place": "Nghệ An",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH NGHỆ AN",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "- Căn cứ Luật tổ chức HĐND và UBND (sửa đổi) ngày 21 tháng 6 năm 1994.",
+    "- Căn cứ Nghị định số 56/CP ngày 2 tháng 10 năm 1996 của Chính phủ và thông tư số 06/TC- TCDN ngày 24 tháng 2 năm 1997 của Bộ Tài chính và Doanh nghiệp nhà nước hoạt động công ích.",
+    "- Căn cứ quyết định số 3765 UB/QĐ ngày 17 tháng 9 năm 1997 của UBND tỉnh Nghệ An về việc xử lý kết quả tài chính đối với Xí nghiệp bến xe khách Nghệ An.",
+    "- Xét đề nghị của Xí nghiệp bến xe khách Nghệ An tại tờ trình số 44 TT/QĐ ngày 10 tháng 10 năm 1997, tờ trinh số 618/PC.VT ngày 2 tháng 12 năm 1997 của Sở Giao thông vận tải, và tờ trình số 567 TC/VG ngày 6 tháng 12 năm 1997 của Sở Tài chính về việc điều chỉnh mức thu lệ phí bến xe."
+  ],
+  "legal_effect": {
+    "effective_from": "1998-01-01",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "1997-12-17",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "ngày 17 tháng 12 năm 1997"
+      },
+      {
+        "normalized_text": "1998-01-01",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "ngày 01 tháng 01 năm 1998"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Nghi lỗi gõ; giữ nguyên văn.",
+        "source_text": "tờ trinh"
+      },
+      {
+        "note": "Nghi lỗi gõ; giữ nguyên văn.",
+        "source_text": "xây dụng"
+      },
+      {
+        "note": "Nguồn dùng không thống nhất 'lộ phí' và 'lệ phí'; giữ nguyên văn.",
+        "source_text": "Lộ phí bán vé"
+      },
+      {
+        "note": "Nguồn không quy định rõ mức thu khi vé bán bằng 50% số ghế xe.",
+        "source_text": "Nếu vé bán dưới 50% số ghế xe, mức lộ phí là 3%\n\n- Nếu vé bán trên 50% số ghế xe, mức lệ phí là 5%."
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Giữ nguyên các chỗ nghi lỗi gõ 'tờ trinh', 'xây dụng' và cách dùng không thống nhất 'lộ phí'/'lệ phí'.",
+      "Nguồn không quy định rõ mức thu khi vé bán bằng 50% số ghế xe."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_326",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Nguyễn Hoàng Kim"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "59451"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH CỦA UBND TỈNH NGHỆ AN",
+    "subject": "\"V/v thu lệ phí Bến xe\""
+  }
+}

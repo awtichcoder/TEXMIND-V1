@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_224",
+  "source_id": "152152",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1458,
+  "source_features": {
+    "table": true,
+    "appendix": false,
+    "recipients": true,
+    "nested": false,
+    "dashes": true,
+    "issuer": "UBND tỉnh Nam Định"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 58/2021/QĐ-UBND Quy định giá bán lẻ nước sạch sinh hoạt do Hợp tác xã sản xuất kinh doanh dịch vụ nông nghiệp Hành Thiện, xã Xuân Hồng, huyện Xuân Trường sản xuất",
+    "document_number": "58/2021/QĐ-UBND",
+    "issuing_date": "16/12/2021",
+    "issuer": "UBND tỉnh Nam Định"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_224.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 3712
+}

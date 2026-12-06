@@ -1,0 +1,38 @@
+{
+  "sample_id": "hf_291",
+  "source_id": "57289",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1008,
+  "source_features": {
+    "table": true,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": true,
+    "issuer": "UBND Tỉnh Nghệ An"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 69/1999/QĐ-UB Về việc phê duyệt mức thu lệ phí thẩm định phương án đền bù giải phóng mặt bằng",
+    "document_number": "69/1999/QĐ-UB",
+    "issuing_date": "08/07/1999",
+    "issuer": "UBND Tỉnh Nghệ An"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_2/clean_text/hf_291.txt"
+  },
+  "extracted_by": "claude-opus-5-5 (Claude Code)",
+  "extracted_on": "2026-11-24",
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2867
+}

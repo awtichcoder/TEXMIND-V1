@@ -1,0 +1,108 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Ban hành kèm theo Quyết định này Quy định về công tác quản lý, bảo vệ môi trường trên địa bàn tỉnh Quảng Nam.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực kể từ ngày 05 tháng 11 năm 2022 và thay thế Quyết định số 45/2015/QĐ-UBND ngày 29 tháng 12 năm 2015 của Ủy ban nhân dân tỉnh ban hành Quy định về bảo vệ môi trường trên địa bàn tỉnh Quảng Nam.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc các Sở, Ban, ngành; Chủ tịch Ủy ban nhân dân các huyện, thị xã, thành phố; Thủ trưởng các cơ quan, đơn vị và các tổ chức, hộ gia đình, cá nhân có liên quan trên địa bàn tỉnh chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "attachment_1",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "Quy định về công tác quản lý, bảo vệ môi trường trên địa bàn tỉnh Quảng Nam"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "31/2022/QĐ-UBND",
+    "issue_date": "2022-10-24",
+    "issue_date_text": "Quảng Nam, ngày 24 tháng 10 năm 2022",
+    "issue_place": "Quảng Nam",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH QUẢNG NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+    "Căn cứ Luật Bảo vệ môi trường ngày 17 tháng 11 năm 2020;",
+    "Căn cứ Nghị định số 08/2022/NĐ-CP ngày 10 tháng 01 năm 2022 của Chính phủ quy định chi tiết một số điều của Luật Bảo vệ môi trường;",
+    "Căn cứ Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường;",
+    "Theo đề nghị của Giám đốc Sở Tài nguyên và Môi trường tại Tờ trình số 537/TTr-STNMT ngày 29 tháng 9 năm 2022."
+  ],
+  "legal_effect": {
+    "effective_from": "2022-11-05",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 45/2015/QĐ-UBND ngày 29 tháng 12 năm 2015 của Ủy ban nhân dân tỉnh ban hành Quy định về bảo vệ môi trường trên địa bàn tỉnh Quảng Nam"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2022-10-24",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "ngày 24 tháng 10 năm 2022"
+      },
+      {
+        "normalized_text": "2022-11-05",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "ngày 05 tháng 11 năm 2022"
+      },
+      {
+        "normalized_text": "ỦY BAN NHÂN DÂN TỈNH QUẢNG NAM",
+        "reason": "Ghép các dòng tên cơ quan ban hành bằng khoảng trắng.",
+        "source_text": "ỦY BAN NHÂN DÂN\n\nTỈNH QUẢNG NAM"
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Quy định ban hành kèm theo được tham chiếu tại Điều 1 nhưng không có nội dung trong nguồn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_519",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Lê Trí Thanh"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "156646"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Ban hành Quy định về công tác quản lý, bảo vệ môi trường trên địa bàn tỉnh Quảng Nam"
+  }
+}

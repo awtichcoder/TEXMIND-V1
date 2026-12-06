@@ -1,0 +1,181 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [
+            {
+              "children": [],
+              "number": null,
+              "text": "Mức giá trên chưa bao gồm thuế giá trị gia tăng (VAT), phí bảo vệ môi trường đối với nước thải sinh hoạt và đã khấu trừ tiền đóng góp đối ứng xây dựng công trình của khách hàng là 1.400 đồng/m3 nước tiêu thụ; không khấu trừ đối với nước phục vụ các cơ quan hành chính, đơn vị sự nghiệp công lập, trường học, bệnh viện, cơ sở khám, chữa bệnh (công lập và tư nhân), phục vụ mục đích công cộng (phi lợi nhuận), tổ chức, cá nhân sản xuất vật chất và kinh doanh, dịch vụ."
+            }
+          ],
+          "number": "1",
+          "text": "Giá bán lẻ nước sạch sinh hoạt do Hợp tác xã sản xuất kinh doanh dịch vụ nông nghiệp Hành Thiện, xã Xuân Hồng, huyện Xuân Trường sản xuất:"
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "Hợp tác xã sản xuất kinh doanh dịch vụ nông nghiệp Hành Thiện, xã Xuân Hồng, huyện Xuân Trường có trách nhiệm quản lý và sử dụng khoản khấu trừ tiền đóng góp xây dựng công trình của khách hàng vào giá bán lẻ nước sạch sinh hoạt theo đúng chế độ tài chính quy định hiện hành."
+        }
+      ],
+      "heading": "Quy định giá bán lẻ nước sạch sinh hoạt do Hợp tác xã sản xuất kinh doanh dịch vụ nông nghiệp Hành Thiện, xã Xuân Hồng, huyện Xuân Trường sản xuất; cụ thể như sau:",
+      "number": 1,
+      "related_table_ids": [
+        "table_1"
+      ]
+    },
+    {
+      "clauses": [],
+      "heading": "Sở Tài chính chủ trì, phối hợp với Sở Xây dựng, Sở Nông nghiệp và Phát triển nông thôn, Sở Y tế hướng dẫn, kiểm tra Hợp tác xã sản xuất kinh doanh dịch vụ nông nghiệp Hành Thiện, xã Xuân Hồng, huyện Xuân Trường việc cung cấp nước sạch đảm bảo tiêu chuẩn chất lượng theo quy định hiện hành và thực hiện giá bán lẻ nước sạch sinh hoạt tại Điều 1, Quyết định này.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Chánh Văn phòng UBND tỉnh; Thủ trưởng các cơ quan: Sở Tài chính, Sở Xây dựng, Sở Nông nghiệp và Phát triển nông thôn, Sở Y tế; Chủ tịch UBND các huyện, thành phố Nam Định; Chủ tịch Hội đồng quản trị Hợp tác xã sản xuất kinh doanh dịch vụ nông nghiệp Hành Thiện, xã Xuân Hồng, huyện Xuân Trường và các đơn vị liên quan, các đối tượng sử dụng nước sạch chịu trách nhiệm thi hành Quyết định này./."
+        }
+      ],
+      "heading": "Quyết định này có hiệu lực kể từ ngày 01/01/2022.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [
+    {
+      "header_rows": [
+        [
+          "TT",
+          "Nhóm khách hàng sử dụng nước sạch cho mục đích sinh hoạt",
+          "Giá bán\n(đồng/m³)"
+        ]
+      ],
+      "rows": [
+        [
+          "1",
+          "Hộ dân cư",
+          "8.200"
+        ],
+        [
+          "2",
+          "Cơ quan hành chính; đơn vị sự nghiệp công lập; trường hoc; bệnh viện, cơ sở khám, chữa bệnh (công lập và tư nhân); phục vụ mục đích công cộng ( phi lợi nhuận)",
+          "12.200"
+        ],
+        [
+          "3",
+          "Tổ chức, cá nhân sản xuất vật chất",
+          "13.500"
+        ],
+        [
+          "4",
+          "Tổ chức, cá nhân kinh doanh, dịch vụ",
+          "22.000"
+        ]
+      ],
+      "table_id": "table_1",
+      "title": "Giá bán lẻ nước sạch sinh hoạt do Hợp tác xã sản xuất kinh doanh dịch vụ nông nghiệp Hành Thiện, xã Xuân Hồng, huyện Xuân Trường sản xuất:",
+      "unit": null
+    }
+  ],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "58/2021/QĐ-UBND 58",
+    "issue_date": "2021-12-16",
+    "issue_date_text": "Nam Định, ngày 16 tháng 12 năm 2021",
+    "issue_place": "Nam Định",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH NAM ĐỊNH",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19/6/2015;",
+    "Căn cứ Luật Giá ngày 20/6/2012;",
+    "Căn cứ Nghị định số 177/2013/NĐ-CP ngày 14/11/2013 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Giá; Nghị định số 149/2016/NĐ-CP ngày 11/11/2016 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 177/2013/NĐ-CP ngày 14/11/2013 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Giá;",
+    "Căn cứ Nghị định số 117/2007/NĐ-CP ngày 11/7/2007 của Chính phủ về sản xuất, cung cấp và tiêu thụ nước sạch; Nghị định số 124/2011/NĐ-CP ngày 28/12/2011 của Chính phủ về sửa đổi, bổ sung một số điều của Nghị định số 117/2007/NĐ- CP ngày 11/7/2007 của Chính phủ về sản xuất, cung cấp và tiêu thụ nước sạch;",
+    "Căn cứ Thông tư số 44/2021/TT-BTC ngày 18/6/2021 của Bộ Tài chính quy định về khung giá, nguyên tắc, phương pháp xác định giá nước sạch sinh hoạt;",
+    "Theo đề nghị của Hợp tác xã sản xuất kinh doanh dịch vụ nông nghiệp Hành Thiện, xã Xuân Hồng tại Tờ trình số 02/TTr-HTX ngày 05/8/2021; Sở Tài chính tại Tờ trình số 883/TTr-STC ngày 09/12/2021; Sở Tư pháp tại Báo cáo thẩm định số 921/BC-STP ngày 18/8/2021."
+  ],
+  "legal_effect": {
+    "effective_from": "2022-01-01",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2021-12-16",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601.",
+        "source_text": "ngày 16 tháng 12 năm 2021"
+      },
+      {
+        "normalized_text": "2022-01-01",
+        "reason": "Chuyển ngày có hiệu lực sang định dạng ISO 8601.",
+        "source_text": "01/01/2022"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Số văn bản có thêm số 58 ở cuối; giữ nguyên nguồn.",
+        "source_text": "Số: 58/2021/QĐ-UBND 58"
+      },
+      {
+        "note": "Nghi lỗi gõ thiếu dấu trong bảng; giữ nguyên nguồn.",
+        "source_text": "trường hoc"
+      },
+      {
+        "note": "Có khoảng trắng sau dấu mở ngoặc trong bảng; giữ nguyên nguồn.",
+        "source_text": "( phi lợi nhuận)"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Số văn bản trong nguồn có thêm số 58 ở cuối: '58/2021/QĐ-UBND 58'; đã giữ nguyên.",
+      "Bảng có chữ 'trường hoc' nghi lỗi gõ và khoảng trắng trong '( phi lợi nhuận)'; đã giữ nguyên."
+    ]
+  },
+  "recipients": [
+    "Văn phòng Chính phủ;",
+    "Bộ Tài chính;",
+    "Cục KTrVBQPPL - Bộ Tư pháp;",
+    "Thường trực Tỉnh ủy;",
+    "Thường trực HĐND tỉnh;",
+    "Đoàn đại biểu Quốc hội tỉnh;",
+    "Lãnh đạo UBND tỉnh;",
+    "Như Điều 3;",
+    "Công báo tỉnh",
+    "Cổng TTĐT tỉnh, Trang TTĐT VP UBND tỉnh;",
+    "Lưu: VP1, VP3, VP6."
+  ],
+  "sample_id": "hg_224",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Hà Lan Anh"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "152152"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Quy định giá bán lẻ nước sạch sinh hoạt do Hợp tác xã sản xuất kinh doanh dịch vụ nông nghiệp Hành Thiện, xã Xuân Hồng, huyện Xuân Trường sản xuất"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": "1",
+          "text": "Phạm vi và đối tượng áp dụng: Đoàn Ca múa nhạc dân tộc Nghệ An và Trung tâm Bảo tồn và Phát huy di sản dân ca xứ Nghệ tỉnh Nghệ An."
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "number": "a",
+              "text": "Biểu diễn tại miền núi: Hỗ trợ 5.000.000 đồng/buổi diễn cho mỗi đoàn nghệ thuật chuyên nghiệp khi biểu diễn tại các xã vùng sâu, vùng xa thuộc các huyện miền núi."
+            },
+            {
+              "children": [],
+              "number": "b",
+              "text": "Hỗ trợ chế độ phụ cấp ưu đãi theo nghề đối với diễn viên: Ngân sách hỗ trợ 100% chế độ phụ cấp ưu đãi theo nghề đối với diễn viên được quy định tại Quyết định số 180/2006/QĐ-TTg ngày 09/8/2006 của Thủ tướng Chính phủ."
+            }
+          ],
+          "number": "2",
+          "text": "Mức hỗ trợ"
+        },
+        {
+          "children": [],
+          "number": "3",
+          "text": "Nguồn kinh phí hỗ trợ: Nguồn kinh phí hỗ trợ được bố trí trong dự toán chi ngân sách hàng năm của tỉnh theo quy định hiện hành."
+        }
+      ],
+      "heading": "Quy định chính sách hỗ trợ các đơn vị nghệ thuật chuyên nghiệp tỉnh Nghệ An như sau:",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Chánh Văn phòng Uỷ ban nhân dân tỉnh, Giám đốc các Sở: Văn hóa, Thể thao và Du lịch, Tài chính; Chủ tịch Uỷ ban nhân dân các huyện, thành phố, thị xã; Kho bạc Nhà nước, Thủ trưởng các đơn vị liên quan chịu trách nhiệm thi hành Quyết định này./."
+        }
+      ],
+      "heading": "Quyết định này có hiệu lực sau 10 ngày kể từ ngày ký.",
+      "number": 2,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "51/2012/QĐ-UBND",
+    "issue_date": "2012-07-30",
+    "issue_date_text": "Nghệ An, ngày 30 tháng 7 năm 2012",
+    "issue_place": "Nghệ An",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH NGHỆ AN",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức HĐND và UBND ngày 26/11/2003;",
+    "Căn cứ Luật Ngân sách nhà nước ngày 16/12/2002; Nghị định số 60/2003/NĐ-CP ngày 06/6/2003 của Chính phủ quy định chi tiết và hướng dẫn thi hành Luật Ngân sách nhà nước;",
+    "Căn cứ Quyết định số 180/2006/QĐ-TTg ngày 09/8/2006 của Thủ tướng Chính phủ về Chế độ phụ cấp ưu đãi theo nghề và bồi dưỡng đối với lao động biểu diễn nghệ thuật ngành Văn hoá - Thông tin (nay là ngành Văn hoá, Thể thao và Du lịch).",
+    "Căn cứ Thông tư liên tịch số 94/2006/TTLT-BVHTT-BNV-BTC của Bộ Văn hoá -Thông tin (nay là Bộ Văn hoá, Thể thao và Du lịch), Bộ Nội vụ và Bộ Tài chính về việc hướng dẫn thực hiện Quyết định số 180/2006/QĐ-TTg ngày 09/8/2006 của Thủ tướng Chính phủ về Chế độ phụ cấp ưu đãi theo nghề và bồi dưỡng đối với lao động biểu diễn nghệ thuật ngành Văn hoá - Thông tin.",
+    "Xét đề nghị của Sở Văn hoá, Thể thao và Du lịch tại Tờ trình số 307/TTr-SVHTTDL ngày 08/3/2012,"
+  ],
+  "legal_effect": {
+    "effective_from": "2012-08-09",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2012-07-30",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601.",
+        "source_text": "Nghệ An, ngày 30 tháng 7 năm 2012"
+      },
+      {
+        "normalized_text": "2012-08-09",
+        "reason": "Tính ngày có hiệu lực bằng ngày ký 30/7/2012 cộng 10 ngày theo Điều 2.",
+        "source_text": "Quyết định này có hiệu lực sau 10 ngày kể từ ngày ký."
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": []
+  },
+  "recipients": [],
+  "sample_id": "hg_316",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Nguyễn Xuân Đường"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "50174"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc quy định chính sách hỗ trợ các đơn vị nghệ thuật chuyên nghiệp tỉnh Nghệ An"
+  }
+}

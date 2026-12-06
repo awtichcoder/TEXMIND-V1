@@ -35,14 +35,15 @@
           "text": "Cách tính số học viên bình quân của từng ngành:"
         },
         {
-          "children": [],
+          "children": [
+            {
+              "children": [],
+              "number": null,
+              "text": "Cách tính tỷ lệ hao hụt học viên từng ngành = Số học viên nghỉ học trong năm/Tổng số học viên có mặt đầu năm của ngành đó * 100%."
+            }
+          ],
           "number": "3",
           "text": "Không thực hiện giảm trừ dự toán trong năm đối với các ngành đào tạo, dạy nghề công lập có tỷ lệ hao hụt số học viên dưới 10%."
-        },
-        {
-          "children": [],
-          "number": null,
-          "text": "Cách tính tỷ lệ hao hụt học viên từng ngành = Số học viên nghỉ học trong năm/Tổng số học viên có mặt đầu năm của ngành đó * 100%."
         }
       ],
       "heading": "Quy định về cách tính học viên bình quân, tỷ lệ hao hụt học viên hàng năm và không giảm trừ dự toán đối với tỷ lệ hao hụt số lượng học viên dưới 10% trên địa bàn tỉnh Đồng Nai, cụ thể như sau:",

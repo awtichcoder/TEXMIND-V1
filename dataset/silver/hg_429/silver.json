@@ -1,0 +1,100 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Ban hành kèm theo Quyết định này Quy chế hoạt động, vận hành, khai thác thông tin, dữ liệu từ cơ sở dữ liệu về giá trên địa bàn tỉnh Phú Thọ.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày ký ban hành và bãi bỏ Quyết định số 72/2024/QĐ-UBND ngày 30 tháng 12 năm 2024 của Ủy ban nhân dân tỉnh Hòa Bình về việc ban hành Quy chế quản lý, vận hành Cơ sở dữ liệu về giá trên địa bàn tỉnh Hòa Bình.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh văn phòng Ủy ban nhân dân tỉnh; Giám đốc các Sở, Thủ trưởng các ban, ngành; Chủ tịch Ủy ban nhân dân cấp xã và các cơ quan, đơn vị, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "hg_429_attachment_1",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "Quy chế hoạt động, vận hành, khai thác thông tin, dữ liệu từ cơ sở dữ liệu về giá trên địa bàn tỉnh Phú Thọ"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "Ủy ban nhân dân ban hành Quyết định Quy chế hoạt động, vận hành, khai thác thông tin, dữ liệu từ cơ sở dữ liệu về giá trên địa bàn tỉnh Phú Thọ.",
+  "header": {
+    "document_number": "56/2025/QĐ-UBND",
+    "issue_date": "2025-10-10",
+    "issue_date_text": "Phú Thọ, ngày 10 tháng 10 năm 2025",
+    "issue_place": "Phú Thọ",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH PHÚ THỌ",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15 được sửa đổi bổ sung bởi Luật số 87/2025/QH15 ;",
+    "Căn cứ Luật Giá số 16/2023/QH15;",
+    "Căn cứ Luật Công nghệ thông tin số 67/2006/QH11;",
+    "Căn cứ Luật An toàn thông tin mạng số 86/2015/QH13;",
+    "Căn cứ Nghị định số 85/2024/NĐ-CP ngày 10 tháng 7 năm 2024 của Chính phủ quy định chi tiết một số điều của Luật Giá;",
+    "Theo đề nghị của Giám đốc Sở Tài chính tại Tờ trình số 188/TTr-STC ngày 25 tháng 9 năm 2025 ;"
+  ],
+  "legal_effect": {
+    "effective_from": "2025-10-10",
+    "review_note": "Kết quả trích xuất chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 72/2024/QĐ-UBND ngày 30 tháng 12 năm 2024 của Ủy ban nhân dân tỉnh Hòa Bình về việc ban hành Quy chế quản lý, vận hành Cơ sở dữ liệu về giá trên địa bàn tỉnh Hòa Bình"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2025-10-10",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601; hiệu lực được xác định theo quy định kể từ ngày ký ban hành tại Điều 2.",
+        "source_text": "ngày 10 tháng 10 năm 2025"
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Quy chế ban hành kèm theo được nhắc tại Điều 1 nhưng không có nội dung trong nguồn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_429",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Phan Trọng Tấn"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "183005"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Ban hành Quy chế hoạt động, vận hành, khai thác thông tin, dữ liệu từ Cơ sở dữ liệu về giá trên địa bàn tỉnh Phú Thọ"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "sample_id": "hf_255",
+  "source_id": "183461",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1255,
+  "source_features": {
+    "table": false,
+    "appendix": true,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND Thành phố Hải Phòng"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 205/2025/QĐ-UBND Quy định danh mục tài sản cố định đặc thù; danh mục, thời gian tính hao mòn và tỷ lệ hao mòn tài sản cố định vô hình thuộc phạm vi quản lý của thành phố Hải Phòng",
+    "document_number": "205/2025/QĐ-UBND",
+    "issuing_date": "07/11/2025",
+    "issuer": "UBND Thành phố Hải Phòng"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_2/clean_text/hf_255.txt"
+  },
+  "extracted_by": "claude-opus-5-5 (Claude Code)",
+  "extracted_on": "2026-11-24",
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 3422
+}

@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_140",
+  "source_id": "164404",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1653,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": true,
+    "dashes": false,
+    "issuer": "UBND Tỉnh Cao Bằng"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 38/2022/QĐ-UBND Quy định thời hạn gửi báo cáo quyết toán ngân sách năm và thời gian xét duyệt, thẩm định quyết toán ngân sách năm của các đơn vị dự toán trên địa bàn tỉnh Cao Bằng",
+    "document_number": "38/2022/QĐ-UBND",
+    "issuing_date": "30/12/2022",
+    "issuer": "UBND Tỉnh Cao Bằng"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_140.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 4119
+}

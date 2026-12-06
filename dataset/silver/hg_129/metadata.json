@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_129",
+  "source_id": "141460",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1096,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND tỉnh Trà Vinh"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 35/2019/QĐ-UBND Ban hành Bảng giá đất 05 năm (2020 - 2024) trên địa bàn tỉnh Trà Vinh",
+    "document_number": "35/2019/QĐ-UBND",
+    "issuing_date": "20/12/2019",
+    "issuer": "UBND tỉnh Trà Vinh"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_129.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 3023
+}

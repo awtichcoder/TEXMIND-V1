@@ -174,7 +174,11 @@
       "required": ["number", "heading", "clauses", "related_table_ids"],
       "properties": {
         "number": { "type": "integer", "minimum": 1 },
-        "heading": { "type": "string", "minLength": 1 },
+        "heading": {
+          "description": "Tiêu đề điều chép nguyên văn; null khi nguồn chỉ có dòng 'Điều N.' đứng riêng (nội dung bên dưới nằm trong clauses).",
+          "type": ["string", "null"],
+          "minLength": 1
+        },
         "clauses": {
           "type": "array",
           "items": { "$ref": "#/$defs/clause" }

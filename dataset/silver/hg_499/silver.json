@@ -1,0 +1,108 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Ban hành kèm theo Quyết định này Quy chế phối hợp thực hiện rà soát, hệ thống hóa và cập nhật vào Cơ sở dữ liệu quốc gia về pháp luật các văn bản quy phạm pháp luật của Hội đồng nhân dân và Ủy ban nhân dân tỉnh Cao Bằng.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành sau 10 ngày, kể từ ngày ký.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc Sở Tư pháp; Thủ trưởng các Sở, ban, ngành và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./ .",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "attachment_1",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "Quy chế phối hợp thực hiện rà soát, hệ thống hóa và cập nhật vào Cơ sở dữ liệu quốc gia về pháp luật các văn bản quy phạm pháp luật của Hội đồng nhân dân và Ủy ban nhân dân tỉnh Cao Bằng"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH",
+  "header": {
+    "document_number": "07/2017/QĐ-UBND",
+    "issue_date": "2017-02-16",
+    "issue_date_text": "Cao Bằng, ngày 16 tháng 02 năm 2017",
+    "issue_place": "Cao Bằng",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH CAO BẰNG",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015;",
+    "Căn cứ Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật;",
+    "Căn cứ Nghị định số 52/2015/NĐ-CP ngày 28 tháng 5 năm 2015 của Chính phủ về cơ sở dữ liệu quốc gia về pháp luật;",
+    "Căn cứ Thông tư số 04/2016/TT-BTP ngày 3 tháng 3 năm 2016 của Bộ trưởng Bộ Tư pháp quy định một số nội dung về hoạt động thống kê của ngành tư pháp;",
+    "Theo đề nghị của Giám đốc Sở Tư pháp."
+  ],
+  "legal_effect": {
+    "effective_from": "2017-02-26",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý. Ngày có hiệu lực được tính từ quy định tại Điều 2.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2017-02-16",
+        "reason": "Chuyển ngày ký sang định dạng ISO 8601.",
+        "source_text": "Cao Bằng, ngày 16 tháng 02 năm 2017"
+      },
+      {
+        "normalized_text": "2017-02-26",
+        "reason": "Tính ngày có hiệu lực sau 10 ngày kể từ ngày ký 16 tháng 02 năm 2017.",
+        "source_text": "Quyết định này có hiệu lực thi hành sau 10 ngày, kể từ ngày ký."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Dấu kết thúc có khoảng trắng bất thường; giữ nguyên văn nguồn.",
+        "source_text": "Quyết định này./ ."
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Điều 3 có dấu kết thúc bất thường 'Quyết định này./ .'; đã giữ nguyên văn.",
+      "Quy chế ban hành kèm theo được tham chiếu tại Điều 1 nhưng không có nội dung trong nguồn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_499",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(đã ký)",
+    "signer_name": "Hoàng Xuân Ánh"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "122607"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Ban hành Quy chế phối hợp thực hiện rà soát, hệ thống hóa và cập nhật vào Cơ sở dữ liệu quốc gia về pháp luật các văn bản quy phạm pháp luật của Hội đồng nhân dân và Ủy ban nhân dân tỉnh Cao Bằng"
+  }
+}

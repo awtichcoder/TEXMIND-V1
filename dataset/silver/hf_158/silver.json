@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_158",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "21522",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "BỘ CÔNG NGHIỆP",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "94/2003/QĐ-BCN",
+    "issue_place": "Hà Nội",
+    "issue_date": "2003-05-27",
+    "issue_date_text": "Hà Nội, ngày 27 tháng 05 năm 2003"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc giao kế hoạch năm 2003 cho Công ty Da giầy Việt Nam"
+  },
+  "legal_bases": [
+    "Căn cứ Nghị định 74/CP ngày 01 tháng 11 năm 1995 của Chính phủ về chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy Bộ Công nghiệp;",
+    "Căn cứ Quyết định số 181/2002/QĐ-TTg ngày 23 tháng 12 năm 2002 của Thủ tướng Chính phủ về việc giao chỉ tiêu kế hoạch và dự toán ngân sách Nhà nước năm 2003;",
+    "Căn cứ Quyết định số 84/2002/QĐ-BKH ngày 23 tháng 12 năm 2002 của Bộ trưởng Bộ Kế hoạch và Đầu tư về việc giao chỉ tiêu kế hoạch Nhà nước năm 2003;",
+    "Căn cứ Quyết định số 76/2003/QĐ-BCN ngày 06 tháng 5 năm 2003 của Bộ trưởng Bộ Công nghiệp về việc thành lập Công ty Da giầy Việt Nam;",
+    "Theo đề nghị của Vụ trưởng Vụ Kế hoạch và Đầu tư,"
+  ],
+  "enactment": "QUYẾT ĐỊNH",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Giao kế hoạch năm 2003 cho Công ty Da giầy Việt Nam (có phụ lục kèm theo)",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Giám đốc Công ty Da giầy Việt Nam có trách nhiệm tổ chức và tìm biện pháp thực hiện để hoàn thành tốt kế hoạch được giao.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Quyết định này có hiệu lực từ ngày ký.",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Chánh Văn phòng Bộ, Chánh Thanh tra Bộ, các Vụ trưởng, Cục trưởng thuộc Bộ, Giám đốc Công ty Da giầy Việt Nam có trách nhiệm thi hành Quyết định này./."
+        }
+      ],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [
+    {
+      "id": "att_1",
+      "title": "Phụ lục kế hoạch năm 2003 của Công ty Da giầy Việt Nam",
+      "source_reference": "Điều 1",
+      "included_in_source": false
+    }
+  ],
+  "recipients": [],
+  "signature": {
+    "authority": "BỘ CÔNG NGHIỆP",
+    "delegation": "KT. BỘ TRƯỞNG",
+    "position": "THỨ TRƯỞNG",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Bùi Xuân Khu"
+  },
+  "legal_effect": {
+    "effective_from": "2003-05-27",
+    "supersedes": [],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 27 tháng 05 năm 2003",
+        "normalized_text": "2003-05-27",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "Giao kế hoạch năm 2003 cho Công ty Da giầy Việt Nam (có phụ lục kèm theo)",
+        "note": "Điều 1 không có dấu chấm kết thúc; giữ nguyên theo nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Phụ lục kế hoạch kèm theo không có nội dung trong nguồn.",
+      "Dòng ban hành 'QUYẾT ĐỊNH' không có dấu hai chấm."
+    ]
+  }
+}

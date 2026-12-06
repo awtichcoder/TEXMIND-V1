@@ -1,0 +1,108 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Ban hành kèm theo Quyết định này mẫu Quy ước thôn, bản, tổ dân phố trên địa bàn tỉnh Yên Bái.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Căn cứ mẫu Quy ước do Ủy ban nhân dân tỉnh ban hành, Ủy ban nhân dân các huyện, thị xã, thành phố có trách nhiệm chỉ đạo Ủy ban nhân dân các xã, phường, thị trấn hướng dẫn các thôn, bản, tổ dân phố sửa đổi, bổ sung Quy ước thôn, bản, tổ dân phố tại địa phương mình phù hợp với mẫu Quy ước.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành sau 10 ngày, kể từ ngày ký ban hành.",
+      "number": 3,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc Sở Tư pháp; Giám đốc Sở Văn hóa, Thể thao và Du lịch; Thủ trưởng các sở, ban, ngành, đoàn thể của tỉnh; Chủ tịch Ủy ban nhân dân các huyện, thị xã, thành phố; các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 4,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "attachment_1",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "mẫu Quy ước thôn, bản, tổ dân phố trên địa bàn tỉnh Yên Bái"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "20/2016/QĐ-UBND",
+    "issue_date": "2016-06-27",
+    "issue_date_text": "Yên Bái, ngày 27 tháng 6 năm 2016",
+    "issue_place": "Yên Bái",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH YÊN BÁI",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Chính quyền địa phương năm 2015;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật của Hội đồng nhân dân, Ủy ban nhân dân năm 2004;",
+    "Căn cứ Chỉ thị số 24/1998/CT-TTg ngày 19 tháng 6 năm 1998 của Thủ tướng Chính phủ về việc xây dựng và thực hiện hương ước, quy ước của làng, bản, thôn, ấp, cụm dân cư;",
+    "Căn cứ Thông tư Liên tịch số 03/2000/TTLT-BTP-BVHTT-BTTUBTƯMTTQVN ngày 31 tháng 3 năm 2000 của Bộ Tư pháp, Bộ Văn hóa Thông tin và Ban Thường trực Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam hướng dẫn việc xây dựng và thực hiện hương ước, quy ước của làng, bản, thôn, ấp, cụm dân cư;",
+    "Căn cứ Thông tư Liên tịch số 04/2001/TTLT-BTP-BVHTT-BTTUBTƯMTTQVN-UBQGDS-KHHGĐ ngày 09 tháng 7 năm 2001 của Bộ Tư pháp, Bộ Văn hóa Thông tin, Ban Thường trực Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam và Ủy ban Quốc gia Dân số - Kế hoạch hóa Gia đình hướng dẫn bổ sung Thông tư Liên tịch số 03/2000/TTLT-BTP-BVHTT-BTTUBTƯMTTQVN xây dựng và thực hiện hương ước, quy ước của làng, bản, thôn, ấp, cụm dân cư về việc thực hiện chính sách dân số kế hoạch hóa gia đình;",
+    "Theo đề nghị của Giám đốc Sở Tư pháp tỉnh Yên Bái tại Tờ trình số 27/TTr-STP ngày 22 tháng 4 năm 2016 về việc đề nghị ban hành mẫu Quy ước thôn, bản, tổ dân phố trên địa bàn tỉnh Yên Bái,"
+  ],
+  "legal_effect": {
+    "effective_from": "2016-07-07",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý. Ngày hiệu lực được tính từ ngày ký ban hành theo Điều 3.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2016-06-27",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "Yên Bái, ngày 27 tháng 6 năm 2016"
+      },
+      {
+        "normalized_text": "2016-07-07",
+        "reason": "Tính ngày hiệu lực sau 10 ngày kể từ ngày ký ban hành 2016-06-27.",
+        "source_text": "Quyết định này có hiệu lực thi hành sau 10 ngày, kể từ ngày ký ban hành."
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Mẫu Quy ước được ban hành kèm theo nhưng không có nội dung trong nguồn được cung cấp."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_494",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Phạm Thị Thanh Trà"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "113508"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Ban hành mẫu Quy ước thôn, bản, tổ dân phố trên địa bàn tỉnh Yên Bái"
+  }
+}

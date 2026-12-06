@@ -1,0 +1,121 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Ban hành kèm theo Quyết định này \"Quy định về phân cấp quản lý và ủy quyền quyết định phê duyệt dự án đầu tư xây dựng công trình từ nguồn vốn ngân sách nhà nước trên địa bàn tỉnh Điện Biên\"",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Ngoài việc chấp hành thực hiện quy định này các tổ chức, cá nhân tham gia hoạt động đầu tư và xây dựng trên địa bàn phải tuân thủ các quy định, chế độ, chính sách hiện hành của Nhà nước về quản lý đầu tư và xây dựng.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày 10/10/2010. Chánh Văn phòng UBND tỉnh, Giám đốc Sở Kế hoạch và Đầu tư, Thủ trưởng các Sở, ban ngành, đoàn thể tỉnh, Chủ tịch UBND các huyện, thị xã thành phố và các đơn vị liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "attachment_1",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "Quy định về phân cấp quản lý và ủy quyền quyết định phê duyệt dự án đầu tư xây dựng công trình từ nguồn vốn ngân sách nhà nước trên địa bàn tỉnh Điện Biên"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "20/2010/QĐ-UBND",
+    "issue_date": "2010-09-30",
+    "issue_date_text": "Điện Biên Phủ, ngày 30 tháng 9 năm 2010",
+    "issue_place": "Điện Biên Phủ",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH ĐIỆN BIÊN",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật tổ chức HĐND và UBND ngày 26/11/2003;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật của Hội đồng nhân dân và Ủy ban nhân dân ngày 03/12/2004;",
+    "Căn cứ Luật Xây dựng ngày 26/11/2003; Luật Đấu thầu ngày 29/11/2005; Luật sửa đổi, bổ sung một số điều của các Luật liên quan đến đầu tư xây dựng cơ bản ngày 19/6/2009;",
+    "Căn cứ Nghị định số: 209/2004/NĐ-CP, ngày 16/12/2009 của Chính phủ về Quản lý chất lượng công trình xây dựng; Nghị định 49/2008/NĐ-CP, ngày 18/4/2008 của Chính phủ về sửa đổi, bổ sung một số điều của Nghị định số: 209/2004/NĐ-CP ngày 16/12/2009 của Chính phủ về Quản lý chất lượng công trình xây dựng;",
+    "Căn cứ Nghị định số: 12/2009/NĐ-CP, ngày 12/02/2009 của Chính phủ về quản lý dự án đầu tư xây dựng công trình; Nghị định số: 83/2009/NĐ-CP, ngày 15/10/2009 của Chính phủ về Sửa đổi, bổ sung một số điều Nghị định số: 12/2009/NĐ-CP, ngày 12/02/2009 của Chính phủ về quản lý dự án đầu tư xây dựng công trình;",
+    "Căn cứ Nghị định số: 85/2009/NĐ-CP ngày 15/10/2009 của Chính phủ, về việc hướng dẫn thi hành Luật Đấu thầu và lựa chọn nhà thầu theo Luật Xây dựng; Nghị định: 112/2009/NĐ-CP, ngày 14/12/2009 về Quản lý chi phí đầu tư xây dựng công trình; Nghị định số: 48/NĐ-CP, ngày 07/5/2010 của Chính phủ về hợp đồng trong hoạt động xây dựng;",
+    "Căn cứ Thông tư: 03/2009/TT-BXD ngày 26/3/2009 của Bộ Xây dựng Quy định chi tiết một số nội dung của Nghị định số: 12/2009/NĐ-CP ngày 12/02/2009 của Chính phủ về quản lý dự án đầu tư xây dựng công trình;",
+    "Xét đề nghị của Giám đốc Sở Kế hoạch và Đầu tư,"
+  ],
+  "legal_effect": {
+    "effective_from": "2010-10-10",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2010-09-30",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601.",
+        "source_text": "ngày 30 tháng 9 năm 2010"
+      },
+      {
+        "normalized_text": "2010-10-10",
+        "reason": "Chuyển ngày hiệu lực sang định dạng ISO 8601.",
+        "source_text": "10/10/2010"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Tên tỉnh ở dòng cơ quan ban hành trước phần căn cứ có dấu hiệu lỗi gõ; giữ nguyên nội dung nguồn.",
+        "source_text": "UỶ BAN NHÂN DÂN TỈNH ĐIÊN BIÊN"
+      },
+      {
+        "note": "Năm trong số hiệu và năm của ngày ban hành được dẫn có dấu hiệu không nhất quán; giữ nguyên, chưa xác minh.",
+        "source_text": "209/2004/NĐ-CP, ngày 16/12/2009"
+      },
+      {
+        "note": "Số hiệu được dẫn có dấu hiệu thiếu thành phần năm; giữ nguyên, chưa xác minh.",
+        "source_text": "48/NĐ-CP, ngày 07/5/2010"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn ghi 'UỶ BAN NHÂN DÂN TỈNH ĐIÊN BIÊN', có dấu hiệu lỗi gõ tên tỉnh.",
+      "Nguồn dẫn Nghị định số 209/2004/NĐ-CP với ngày 16/12/2009, có dấu hiệu không nhất quán về năm.",
+      "Nguồn ghi '48/NĐ-CP, ngày 07/5/2010', có dấu hiệu thiếu năm trong số hiệu.",
+      "Nguồn không cung cấp nội dung Quy định ban hành kèm theo.",
+      "Nguồn không có dòng ký (kiểu \"(Đã ký)\"); signature.signed_status = null."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_277",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": null,
+    "signer_name": "Đinh Tiến Dũng"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "33802"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc ban hành Quy định phân cấp quản lý và ủy quyền quyết định phê duyệt dự án đầu tư xây dựng công trình từ nguồn vốn ngân sách nhà nước trên địa bàn tỉnh Điện Biên"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "sample_id": "hf_247",
+  "source_id": "179136",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 821,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": true,
+    "nested": false,
+    "dashes": true,
+    "issuer": "UBND Tỉnh Đồng Nai"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 40/2025/QĐ-UBND Bãi bỏ các Quyết định của Ủy ban nhân dân tỉnh Đồng Nai quy định về lập, thẩm định, phê duyệt và tổ chức thực hiện quy hoạch xây dựng, quy hoạch đô thị trên địa bàn tỉnh Đồng Nai",
+    "document_number": "40/2025/QĐ-UBND",
+    "issuing_date": "30/06/2025",
+    "issuer": "UBND Tỉnh Đồng Nai"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_2/clean_text/hf_247.txt"
+  },
+  "extracted_by": "claude-opus-5-5 (Claude Code)",
+  "extracted_on": "2026-11-24",
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2392
+}

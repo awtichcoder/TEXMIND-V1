@@ -1,0 +1,36 @@
+{
+  "sample_id": "hf_092",
+  "source_id": "22723",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 603,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "Bộ Nông nghiệp và Phát triển nông thôn"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 106/2001/QĐ-BNN Về việc Ban hành Tiêu chuẩn cây giống cây ăn quả",
+    "document_number": "106/2001/QĐ-BNN",
+    "issuing_date": "12/11/2001",
+    "issuer": "Bộ Nông nghiệp và Phát triển nông thôn"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_2/clean_text/hf_092.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2074
+}

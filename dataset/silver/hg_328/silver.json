@@ -1,0 +1,95 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Bãi bỏ toàn bộ Quyết định số 11/2019/QĐ-UBND ngày 12 tháng 02 năm 2019 của UBND thành phố quy định mức thu tiền sử dụng hạ tầng trong Khu công nghệ cao Đà Nẵng.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày 15 tháng 01 năm 2024.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng Ủy ban nhân dân thành phố; Trưởng ban Ban Quản lý Khu công nghệ cao và các khu công nghiệp Đà Nẵng; Thủ trưởng các cơ quan có liên quan; Các chủ đầu tư, các tổ chức, cá nhân có liên quan căn cứ Quyết định thi hành./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "62/2023/QĐ-UBND",
+    "issue_date": "2023-12-28",
+    "issue_date_text": "Đà Nẵng, ngày 28 tháng 12 năm 2023",
+    "issue_place": "Đà Nẵng",
+    "issuer": "ỦY BAN NHÂN DÂN THÀNH PHỐ ĐÀ NẴNG",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015;",
+    "Căn cứ Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật ngày 18 tháng 6 năm 2020;",
+    "Căn cứ Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật;",
+    "Căn cứ Nghị định số 154/2020/NĐ-CP ngày 31 tháng 12 năm 2020 của Chính phủ quy định sửa đổi, bổ sung một số điều của Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật;",
+    "Theo đề nghị của Trưởng Ban Quản lý Khu công nghệ cao và các khu công nghiệp Đà Nẵng tại Tờ trình số 2954/TTr-BQL ngày 22 tháng 12 năm 2023 về việc bãi bỏ Quyết định số 11/2019/QĐ-UBND ngày 12 tháng 02 năm 2019 của UBND thành phố Quy định mức thu tiền sử dụng hạ tầng trong Khu công nghệ cao Đà Nẵng và ý kiến biểu quyết của các thành viên UBND thành phố tại cuộc họp thường kỳ ngày 28 tháng 12 năm 2023."
+  ],
+  "legal_effect": {
+    "effective_from": "2024-01-15",
+    "review_note": "Kết quả trích xuất chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 11/2019/QĐ-UBND ngày 12 tháng 02 năm 2019 của UBND thành phố quy định mức thu tiền sử dụng hạ tầng trong Khu công nghệ cao Đà Nẵng"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2023-12-28",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "ngày 28 tháng 12 năm 2023"
+      },
+      {
+        "normalized_text": "2024-01-15",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "ngày 15 tháng 01 năm 2024"
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "passed",
+    "warnings": []
+  },
+  "recipients": [],
+  "sample_id": "hg_328",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Hồ Kỳ Minh"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "164689"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Bãi bỏ Quyết định số 11/2019/QĐ-UBND ngày 12 tháng 02 năm 2019 của Ủy ban nhân dân thành phố Quy định mức thu tiền sử dụng hạ tầng trong Khu công nghệ cao Đà Nẵng"
+  }
+}

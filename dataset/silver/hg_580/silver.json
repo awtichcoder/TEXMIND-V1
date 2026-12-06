@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hg_580",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "154095",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH SƠN LA",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "13/2022/QĐ-UBND",
+    "issue_place": "Sơn La",
+    "issue_date": "2022-04-20",
+    "issue_date_text": "Sơn La, ngày 20 tháng 4 năm 2022"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Ban hành quy định cụ thể về bảo đảm yêu cầu phòng, chống thiên tai đối với việc quản lý, vận hành và sử dụng công trình trên địa bàn tỉnh Sơn La"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015; Luật Sửa đổi, bổ sung một số điều của Luật Tổ chức chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015; Luật Sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật ngày 18 tháng 6 năm 2020;",
+    "Căn cứ Luật Phòng, chống thiên tai ngày 19 tháng 6 năm 2013; Luật Sửa đổi, bổ sung một số điều của Luật Phòng, chống thiên tai và Luật Đê điều ngày 17 tháng 6 năm 2020;",
+    "Căn cứ Nghị định số 34/2016/NĐ-CP ngày 14/5/2016 của Chính phủ Quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật; Nghị định 154/2020/NĐ-CP ngày 31/12/2020 của Chính phủ Sửa đổi, bổ sung một số điều của Nghị định số 34/2016/NĐ-CP ;",
+    "Căn cứ Khoản 11, Điều 1, Luật Sửa đổi, bổ sung một số điều của Luật Phòng, chống thiên tai và Luật Đê điều bổ sung Điều 18a. Bảo đảm yêu cầu phòng, chống thiên tai đối với việc quản lý, vận hành, sử dụng công trình: \" 4. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình, ban hành quy định cụ thể bảo đảm yêu cầu phòng, chống thiên tai quy định tại khoản 1 Điều này và tổ chức kiểm tra việc thực hiện.\"",
+    "Căn cứ Thông tư số 13/2021/TT-BNNPTNT ngày 27/10/2021 của Bộ Nông nghiệp và PTNT quy định bảo đảm yêu cầu phòng, chống thiên tai trong quản lý, vận hành, sử dụng các khu khai thác khoáng sản, khai thác tài nguyên thiên nhiên khác, đô thị, du lịch, công nghiệp, di tích lịch sử; điểm du lịch; điểm dân cư nông thôn; công trình phòng, chống thiên tai, giao thông, điện lực, viễn thông và hạ tầng kỹ thuật khác;",
+    "Theo đề nghị của Giám đốc Sở Nông nghiệp và Phát triển nông thôn tại Tờ trình số 74 /TTr-SNN ngày 25 tháng 02 năm 2022."
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Ban hành kèm theo Quyết định này Quy định cụ thể về bảo đảm yêu cầu phòng, chống thiên tai đối với việc quản lý, vận hành và sử dụng công trình trên địa bàn tỉnh Sơn La.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Quyết định này có hiệu lực từ ngày 09 tháng 5 năm 2022.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Chánh Văn phòng UBND tỉnh, Thủ trưởng các sở, ban, ngành có liên quan; Chủ tịch UBND các huyện, thành phố; Chủ tịch UBND cấp xã; các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "clauses": [],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [
+    {
+      "id": "attachment_1",
+      "title": "Quy định cụ thể về bảo đảm yêu cầu phòng, chống thiên tai đối với việc quản lý, vận hành và sử dụng công trình trên địa bàn tỉnh Sơn La",
+      "source_reference": "Điều 1",
+      "included_in_source": false
+    }
+  ],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Hoàng Quốc Khánh"
+  },
+  "legal_effect": {
+    "effective_from": "2022-05-09",
+    "supersedes": [],
+    "review_note": "Kết quả trích xuất chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 20 tháng 4 năm 2022",
+        "normalized_text": "2022-04-20",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601 trong trường issue_date."
+      },
+      {
+        "source_text": "ngày 09 tháng 5 năm 2022",
+        "normalized_text": "2022-05-09",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601 trong trường effective_from."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "74 /TTr-SNN",
+        "note": "Số hiệu Tờ trình có khoảng trắng trước dấu gạch chéo, nghi lỗi gõ; giữ nguyên văn nguồn."
+      },
+      {
+        "source_text": "34/2016/NĐ-CP ;",
+        "note": "Có khoảng trắng trước dấu chấm phẩy, nghi lỗi gõ; giữ nguyên văn nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Số hiệu '74 /TTr-SNN' có khoảng trắng trước dấu gạch chéo, nghi lỗi gõ; đã giữ nguyên.",
+      "Cụm '34/2016/NĐ-CP ;' có khoảng trắng trước dấu chấm phẩy, nghi lỗi gõ; đã giữ nguyên.",
+      "Quy định ban hành kèm theo được nhắc tại Điều 1 nhưng không có nội dung trong nguồn."
+    ]
+  }
+}

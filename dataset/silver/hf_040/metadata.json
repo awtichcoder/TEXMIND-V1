@@ -1,0 +1,38 @@
+{
+  "sample_id": "hf_040",
+  "source_id": "20911",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 640,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND Tỉnh Lâm Đồng"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 27/2001/QĐ-UB Về việc thành lập Ban Đại diện Hội thánh Tin lành Việt Nam (Miền Nam) tỉnh Lâm Đồng",
+    "document_number": "27/2001/QĐ-UB",
+    "issuing_date": "10/05/2001",
+    "issuer": "UBND Tỉnh Lâm Đồng"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_2/clean_text/hf_040.txt"
+  },
+  "extracted_by": "claude-opus-5-5 (Claude Code)",
+  "extracted_on": "2026-11-24",
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 1877
+}

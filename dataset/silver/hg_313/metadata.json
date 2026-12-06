@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_313",
+  "source_id": "69261",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 737,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": true,
+    "issuer": "UBND Tỉnh Gia Lai"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 05/1999/QĐ-UB Về việc thành lập thôn Yít Le 2 thuộc xã Ia Lang huyện Đức Cơ",
+    "document_number": "05/1999/QĐ-UB",
+    "issuing_date": "09/01/1999",
+    "issuer": "UBND Tỉnh Gia Lai"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_313.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2053
+}

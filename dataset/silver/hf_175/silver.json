@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_175",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "142482",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH PHÚ YÊN",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "10/2020/QĐ-UBND",
+    "issue_place": "Phú Yên",
+    "issue_date": "2020-04-20",
+    "issue_date_text": "Phú Yên, ngày 20 tháng 4 năm 2020"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Bãi bỏ Quyết định số 29/2012/QĐ-UBND ngày 26/11/2012 của UBND tỉnh Phú Yên về việc ban hành quy định về tổ chức dạy thêm, học thêm trên địa bàn tỉnh Phú Yên"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015 ;",
+    "Căn cứ Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật;",
+    "Trên cơ sở Kết luận kiểm tra số 13/KL-KTrVB ngày 09 tháng 01 năm 2020 của Bộ Tư pháp đối với Quyết định số 29/2012/QĐ-UBND ngày 26 tháng 11 năm 2012 của UBND tỉnh Phú Yên về việc ban hành quy định về tổ chức, quản lý dạy thêm, học thêm trên địa bàn tỉnh Phú Yên;",
+    "Theo đề nghị của Giám đốc Sở Giáo dục và Đào tạo tại Tờ trình số 251/TTr-SGDĐT ngày 08 tháng 4 năm 2020."
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Bãi bỏ Quyết định số 29/2012/QĐ-UBND ngày 26 tháng 11 năm 2012 của UBND tỉnh Phú Yên về việc ban hành quy định về tổ chức dạy thêm, học thêm trên địa bàn tỉnh Phú Yên.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Quyết định này có hiệu lực kể từ ngày 30 tháng 4 năm 2020.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Chánh Văn phòng Ủy ban nhân dân tỉnh, Giám đốc Sở Giáo dục và Đào tạo, Thủ trưởng các sở, ban, ngành tỉnh; Chủ tịch UBND các huyện, thị xã và thành phố; các tổ chức, cá nhân liên quan chịu trách nhiệm thi hành./.",
+      "clauses": [],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Phan Đình Phùng"
+  },
+  "legal_effect": {
+    "effective_from": "2020-04-30",
+    "supersedes": [
+      "Quyết định số 29/2012/QĐ-UBND ngày 26 tháng 11 năm 2012 của UBND tỉnh Phú Yên"
+    ],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 20 tháng 4 năm 2020",
+        "normalized_text": "2020-04-20",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      },
+      {
+        "source_text": "ngày 30 tháng 4 năm 2020",
+        "normalized_text": "2020-04-30",
+        "reason": "Chuẩn hóa ngày có hiệu lực sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "về việc ban hành quy định về tổ chức, quản lý dạy thêm, học thêm",
+        "note": "Căn cứ ghi tên Quyết định 29/2012 có cụm 'tổ chức, quản lý', còn trích yếu và Điều 1 ghi 'tổ chức dạy thêm'; giữ nguyên theo nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Tên Quyết định số 29/2012/QĐ-UBND ghi không thống nhất giữa căn cứ và Điều 1."
+    ]
+  }
+}

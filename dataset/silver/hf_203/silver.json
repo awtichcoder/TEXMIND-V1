@@ -1,0 +1,101 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Ban hành kèm theo Quyết định này Quy định quản lý, sử dụng Trang thông tin điện tử Công báo tỉnh Đồng Nai.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực sau 10 ngày kể từ ngày ký.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng Ủy ban nhân dân tỉnh, Giám đốc Sở Tư pháp, Giám đốc Sở Thông tin và Truyền thông, Thủ trưởng các sở, ngành, Giám đốc Trung tâm Công báo tỉnh Đồng Nai, Chủ tịch Ủy ban nhân dân các huyện, thị xã Long Khánh, thành phố Biên Hòa, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "attachment_1",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "Quy định quản lý, sử dụng Trang thông tin điện tử Công báo tỉnh Đồng Nai"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "35/2009/QĐ-UBND",
+    "issue_date": "2009-05-21",
+    "issue_date_text": "Đồng Nai, ngày 21 tháng 5 năm 2009",
+    "issue_place": "Đồng Nai",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH ĐỒNG NAI",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Hội đồng nhân dân và Ủy ban nhân dân ngày 26/11/2003;",
+    "Căn cứ Nghị định số 104/2004/NĐ-CP ngày 23 tháng 3 năm 2004 của Chính phủ về Công báo nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+    "Căn cứ Nghị định số 64/2007/NĐ-CP ngày 10 tháng 4 năm 2007 của Chính phủ về ứng dụng công nghệ thông tin trong hoạt động của cơ quan Nhà nước;",
+    "Căn cứ Thông tư số 03/2006/TT-VPCP ngày 17/02/2006 của Văn phòng Chính phủ hướng dẫn thi hành Nghị định số 104/2004/NĐ-CP ngày 23 tháng 3 năm 2004 của Chính phủ về Công báo nước Cộng hòa xã hội chủ nghĩa Việt Nam đối với tổ chức và hoạt động của Công báo cấp tỉnh;",
+    "Theo đề nghị của Chánh Văn phòng Ủy ban nhân dân tỉnh Đồng Nai tại Tờ trình số 370/TTr-VP ngày 21 tháng 5 năm 2009 về việc ban hành Quy định quản lý, sử dụng Trang thông tin điện tử Công báo tỉnh Đồng Nai,"
+  ],
+  "legal_effect": {
+    "effective_from": "2009-05-31",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2009-05-21",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601.",
+        "source_text": "Đồng Nai, ngày 21 tháng 5 năm 2009"
+      },
+      {
+        "normalized_text": "2009-05-31",
+        "reason": "Tính ngày có hiệu lực bằng ngày ký 21/5/2009 cộng 10 ngày theo Điều 2.",
+        "source_text": "Quyết định này có hiệu lực sau 10 ngày kể từ ngày ký."
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "passed",
+    "warnings": [
+      "Quy định ban hành kèm theo được tham chiếu tại Điều 1 nhưng không có nội dung trong nguồn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hf_203",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Võ Văn Một"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "81438"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Ban hành Quy định quản lý, sử dụng Trang thông tin điện tử Công báo tỉnh Đồng Nai"
+  }
+}

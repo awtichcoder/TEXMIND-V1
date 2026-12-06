@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_161",
+  "source_id": "176551",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 759,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND Tỉnh Bắc Ninh"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 23/2025/QĐ-UBND Bãi bỏ Quyết định số 24/2023/QĐ-UBND ngày 27/11/2023 của UBND tỉnh về việc ban hành Quy chế tổ chức và hoạt động của Trung tâm Văn hóa - Thể thao cấp xã; Nhà văn hóa - Khu thể thao thôn, làng, khu phố trên địa bàn tỉnh Bắc Ninh",
+    "document_number": "23/2025/QĐ-UBND",
+    "issuing_date": "27/03/2025",
+    "issuer": "UBND Tỉnh Bắc Ninh"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_161.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2410
+}

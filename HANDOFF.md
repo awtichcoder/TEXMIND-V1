@@ -1,4 +1,4 @@
-# HANDOFF – cập nhật 19/11/2026 (giờ VN), phiên Claude Code trên Windows
+# HANDOFF – cập nhật 05/12/2026 (giờ VN), phiên Claude Code trên Windows
 
 File này ghi trạng thái để phiên Claude Code tiếp quản. Đọc hết trước khi làm.
 
@@ -13,7 +13,54 @@ File này ghi trạng thái để phiên Claude Code tiếp quản. Đọc hết
 - Xem DOCX: LibreOffice headless (`C:\Program Files\LibreOffice\program\soffice.exe --headless --convert-to pdf`) chạy tốt. Word COM (automation) bị treo do hộp thoại ẩn → không dùng.
 - Template: `TM-QD-001` (có bảng, mẫu qd_066, nay cả qd_082 nháp), `TM-QD-002` (không bảng; qd_021, qd_014, qd_067).
 
-## 0000. CẬP NHẬT MỚI NHẤT – 20/11/2026 (lần 2, đã commit + push theo yêu cầu)
+## 0000000. CẬP NHẬT MỚI NHẤT – 06/12/2026 (đã push 2b9c5a2; train LoRA 1.5B lần 1 xong; kết quả chưa commit)
+
+1. 06/12 người dùng cho phép commit + push: commit `2b9c5a2` lên `feature-texmind-codex-samples` (không commit `dataset/hf_quyet_dinh_2`, `_3`: dữ liệu tải thô, tải lại được).
+2. Chạy `notebooks/TexMind_LoRA.ipynb` bằng extension Colab trong VS Code (GPU T4, runtime Latest). Unsloth tự ghép mẫu (packing): 259 mẫu → 94 dòng, 282 bước, **train 19 phút**. Loss 0,93 → khoảng 0,05 (giảm đều, không 0/nan).
+3. Điểm test Qwen2.5-1.5B LoRA (bộ chấm 2.1, gold do AI duyệt): qd_035 0,987 · qd_072 0,952 · qd_022 0,668 · qd_042 0 · qd_096 0 → **TB 0,5215** (gpt-6.1-sol: 1,0, nhưng gold làm từ output gpt nên không công bằng).
+4. qd_042 và qd_096 `failed_parse`: chạm đủ 6144 token vì **lặp vô hạn** (gold chỉ khoảng 9.000 ký tự, output 19–23 nghìn): qd_042 bịa 98 mục `source_anomalies` "khoảng trắng thừa"; qd_096 bịa bảng với header "Nguồn","Nguồn",… Tăng MAX_NEW_TOKENS sẽ KHÔNG chữa được. 97/259 đáp án train có ghi chú "khoảng trắng". qd_022 cấu trúc hỏng (điều lồng sai, khoản recall 5%), 19 lỗi schema; điểm 0,67 đánh giá cao hơn thực tế.
+5. `files.download` không chạy trong VS Code. Đã lấy kết quả nhỏ bằng cách in base64 trong notebook rồi giải nén: `runs/2026-12-06_0445_qwen2.5-1.5b-lora_*` + `runs/2026-12-06_0445_predictions_qwen2.5-1.5b-lora.jsonl`; `npm run scoreboard` đã cập nhật. **Adapter LoRA chỉ còn trên Colab** (mất khi tắt runtime; train lại 19 phút).
+6. Notebook trên máy đang chứa output của lần chạy (và 1 ô thêm để in base64) → xóa output trước khi commit. `.vscode/settings.json` (gitignore) bật tự lưu 30s để Claude đọc output.
+7. Lưu ý quy tắc: không chỉnh prompt/normalizer/dữ liệu chỉ dựa trên lỗi 5 mẫu test; muốn chỉnh cách sinh (vd. repetition_penalty) thì nên thử trên dev trước.
+8. Người dùng chọn hướng 1 (thử 3B, KHÔNG đổi dữ liệu): `unsloth/Qwen2.5-3B-Instruct-bnb-4bit`, cùng 259 mẫu, cùng tham số. T4 đủ bộ nhớ; **train 40 phút** (2412 giây), loss 0,91 → khoảng 0,03–0,07. Sinh mỗi mẫu 30–70 giây, **không còn lặp**: độ dài output gần bằng gold.
+9. **Điểm test 3B LoRA: qd_072 1,000 · qd_096 0,979 (tolerant 0,991) · qd_042 0,877 · qd_035 0,868 · qd_022 0,847 → TB strict 0,914, tolerant 0,917** (1.5B: 0,52). 0 lỗi schema, trừ qd_022 (2 lỗi). Điểm yếu còn lại là **cấu trúc khoản**: F1 khoản qd_022 0,08 · qd_035 0,54 · qd_042 0,72 · qd_096 0,87; tiêu đề điều qd_042 0,55 · qd_035 0,67. Các trường đầu/cuối văn bản (scalar, căn cứ, nơi nhận) đều đúng.
+10. Kết quả 3B: `runs/2026-12-06_0613_qwen2.5-3b-lora_*` + `runs/2026-12-06_0613_predictions_qwen2.5-3b-lora.jsonl`; scoreboard đã cập nhật. **Adapter 3B chỉ còn trên Colab** (`/content/texmind/lora_adapter`); chưa lưu về được (files.download không chạy trong VS Code).
+11. Vì `runs/` bị gitignore, bản lưu để commit nằm ở `reports/lora/`: 2 file dự đoán thô (1.5B, 3B) + `score.json` của 10 lần chạy. Notebook: sửa trong `src/build_colab_lora.mjs` rồi `npm run build:colab:lora` (test so notebook với script). Mặc định giờ là **3B**; thêm ô "Bước 12b" in base64 cho người chạy trong VS Code. Bản notebook còn output lần chạy: scratchpad của phiên (không commit). Đã commit + push theo yêu cầu "a" của người dùng 06/12.
+
+## 000000. CẬP NHẬT – 05/12/2026 (silver 251 mẫu đạt; CHƯA commit, CHƯA push, CHƯA train)
+
+Ghi đè số liệu ở mọi mục bên dưới.
+
+1. Người dùng muốn tăng dữ liệu train lên khoảng 200 mẫu. Máy chủ gpt-6.1-sol đã chạy lại (`npm run smoke:codex` passed 05/12), nên đợt này **gpt-6.1-sol làm toàn bộ**, Claude không soạn tay.
+2. Tải thêm 600 Quyết định từ cùng bộ HF (CC BY 4.0) vào `dataset/hf_quyet_dinh_3`, mã `hg_*`: `node src/collect_hf_samples.mjs --count 600 --max-chars 7000 --output-dir dataset/hf_quyet_dinh_3 --prefix hg_ --exclude-manifest dataset/hf_quyet_dinh/manifest.jsonl --exclude-manifest dataset/hf_quyet_dinh_2/manifest.jsonl`. Đã thêm thư mục này vào `SILVER_SOURCES` trong `src/silver.mjs`. Sau khi lọc theo điều kiện còn 204 văn bản đủ điều kiện, chuẩn bị hết (`--prepare 170`, rồi `--prepare 60` lấy nốt 34). **Kho nguồn đủ điều kiện hiện đã dùng hết**; muốn thêm phải tải đợt mới.
+3. `src/silver.mjs --extract` có thêm `--shard k/n` để chạy song song (đã chạy 3 tiến trình: `--shard 0/3`, `1/3`, `2/3`). Mỗi mẫu mất 30 giây đến 5 phút tùy độ tải máy chủ.
+4. Trích xuất: 203/204 ra JSON đúng schema. hg_596 bị `rejected_extract_error` (treo khoảng 95 phút rồi lỗi). Chạy lại bằng `node src/silver.mjs --extract --retry-failed` nếu cần.
+5. Máy lọc (`src/silver_quality.mjs`): dòng kẻ trang trí chỉ gồm `*`, `‾`, `~` được bỏ qua như dòng `-----` (trước đây bị báo nhầm "sót dòng").
+6. Kết quả `--quality`: **251/284 đạt** (196 gpt-6.1-sol + 55 Claude). Bị loại 33: 29 rejected_quality, 2 rejected_schema, 1 rejected_manual, 1 rejected_extract_error. Lỗi gpt hay gặp: thừa hoặc thiếu một điều khi nguồn có dòng "Điều N" đứng riêng, bỏ sót các dòng "a," / "*" / "●", tự thêm ngoặc kép, và ghi supersedes không nguyên văn. Chi tiết trong `dataset/silver/QUALITY.md`.
+7. **`notebooks/data/train.jsonl` = 259 mẫu (8 gold + 251 silver)**; test_inputs vẫn 5 mẫu. Token mỗi mẫu silver: trung bình 2782, trung vị 2585, lớn nhất 4915. Tổng khoảng 0,7 triệu token mỗi epoch, 3 epoch. Thời gian train T4 ước 1–2 giờ cho 1.5B (chưa đo).
+8. 5 mẫu silver để người duyệt nhanh (mới): hg_161, hg_326, hg_233, hg_511, hf_092.
+9. `npm test` 105/105; `git diff --check` sạch.
+10. Hướng dự án người dùng chọn 05/12: **định dạng lại nội dung có sẵn thành văn bản chuẩn** (AI chỉ nhận diện cấu trúc, giữ nguyên văn). Mở rộng dần: Quyết định → Công văn/Thông báo/Tờ trình → đồ án (giai đoạn sau). Chưa làm đồ án trước khi xong LoRA Quyết định. Còn chờ người dùng trả lời: file mẫu trình bày đồ án của trường và hạn chót mới (hạn 30/11 đã qua).
+11. Việc tiếp theo (chờ người dùng): (a) "commit và push" lên `feature-texmind-codex-samples`; (b) chạy Colab `notebooks/TexMind_LoRA.ipynb`, mang zip kết quả về để chấm; (c) duyệt 5 mẫu test qd_042, qd_096, qd_035, qd_022, qd_072.
+
+## 00000. CẬP NHẬT – 24/11/2026 (silver 74 mẫu đạt; CHƯA commit, CHƯA push, CHƯA train)
+
+**Cập nhật cuối 24/11 (ghi đè số liệu ở các mục bên dưới):** người dùng để Claude tự chọn quy ước → chốt **"Điều N." đứng riêng (không chữ nào sau số điều) ⇒ `heading = null`, mọi đoạn bên dưới vào `clauses`; số La Mã "Điều I" ⇒ `number = 1`**. Đã sửa: schema (`heading` cho phép null), renderer (in "Điều N." khi heading null – đã thử DOCX hf_022), prompt (thêm 1 dòng quy ước), máy lọc (nhận "Điều I"). Nhờ vậy làm thêm hf_022, hf_291; hf_284 đổi sang heading=null. Các lựa chọn khác của Claude giữ nguyên (sửa/bãi bỏ một phần → supersedes [] + cảnh báo; "sau N ngày" = ngày ký + N; ô gộp ngang/ô trống trong bảng = ""). Kết quả mới: **74/80 đạt** (19 gpt-6.1-sol + 55 Claude), chỉ hf_205 còn `rejected_manual`; **train.jsonl 82 mẫu = 8 gold + 74 silver**; 5 mẫu duyệt nhanh: hf_164, hf_271, hf_194, qd_033, hf_026; `npm test` 105/105.
+
+Việc người dùng giao (20/11): tạm CHƯA train, tăng silver lên 60–80 mẫu, kiểm chất lượng tự động mọi silver, chọn 5 mẫu ngẫu nhiên để người duyệt nhanh, chạy lại export:train. "Chưa cần push".
+
+1. Nguồn: hết văn bản đủ điều kiện trong `dataset/hf_quyet_dinh` → tải thêm 300 Quyết định vào `dataset/hf_quyet_dinh_2/` (HF `th1nhng0/vietnamese-legal-documents`, CC BY 4.0, mã `hf_001…hf_300`; `collect_hf_samples.mjs` có thêm `--output-dir`, `--prefix`, `--exclude-manifest`). Lọc: 82 đạt, 282 loại; chọn 60 văn bản đa dạng nhất.
+2. Ngưỡng token (Qwen2.5): nguồn ≤ 1.950 trước khi gọi AI; tổng hội thoại ≤ 6.000 (T4 16 GB, Qwen2.5-3B 4-bit, còn khoảng trống dưới MAX_SEQ_LEN 8.192; JSON ≈ 1,26–2,0 lần nguồn). `src/count_tokens.py` + tokenizer ở `work/tokenizer/` (gitignore).
+3. Trích xuất: gpt-6.1-sol qua Codex chỉ làm được 4/60 (hf_002, hf_003, hf_006, hf_013) rồi máy chủ xingchiapi báo **503 Service Unavailable** liên tục 22–23/11 (không phải lỗi code; `silver.mjs --extract` đã có chờ-thử lại cho lỗi tạm thời). 24/11 người dùng đồng ý "tạm thời bạn tự làm": **Claude (claude-opus-5-5) soạn 53 silver còn lại** bằng `src/silver_import.mjs` (bản soạn gọn `work/silver/<mã>/<mã>.spec.json` → JSON đúng schema → normalizer → kiểm chất lượng). Metadata ghi `extracted_by: "claude-opus-5-5 (Claude Code)"`. Vẫn là silver: chưa người duyệt, chỉ để train.
+   - 3 văn bản không làm (`silver_status: rejected_manual`, có lý do): hf_022 (Điều 2 không tiêu đề), hf_205 (Danh mục kèm có khối chữ ký riêng), hf_291 ("Điều I" số La Mã + Điều 2 không tiêu đề). → Câu hỏi quy ước cho người dùng: điều không có tiêu đề thì ghi heading thế nào? (hf_284 có "Điều 1." đứng riêng, Claude lấy đoạn kế tiếp làm heading và ghi bất thường.)
+   - Một số quyết định của Claude khi soạn (người dùng có thể đổi): sửa đổi/bãi bỏ MỘT PHẦN văn bản khác → `supersedes` = [] + cảnh báo; ngày hiệu lực "sau N ngày kể từ ngày ký" = ngày ký + N; bảng có ô gộp ngang → ô gộp ghi chuỗi rỗng "" (hf_292).
+4. Kiểm chất lượng (`node src/silver.mjs --quality`, báo cáo `dataset/silver/QUALITY.md`): **72/80 đạt** (19 gpt-6.1-sol + 53 Claude). Loại 8: hf_003 (thừa 1 điều), qd_070 (sót dòng), qd_078 (bịa trích yếu), qd_027/qd_056 (sai schema từ trước), 3 rejected_manual. Sửa máy lọc: nhận ký hiệu khoản dạng "1/" (`stripMarker`); vẫn 0 báo nhầm trên 16 gold. Sửa lỗi deadlock của `silver.mjs --quality` (import vòng với `silver_quality_report.mjs`). Báo cáo ghi người tạo từng mẫu.
+5. 5 mẫu ngẫu nhiên để người duyệt nhanh (hạt giống cố định): hf_164, hf_271, hf_194, hf_027 (Claude) và qd_033 (gpt-6.1-sol).
+6. `npm run export:train` → `notebooks/data/train.jsonl` **80 mẫu = 8 gold train + 72 silver**; `test_inputs.jsonl` 5 mẫu test. Không rò rỉ dev/test.
+7. `npm test` 104/104, `git diff --check` sạch. Google Docs đã ghi + đọc lại.
+8. Việc tiếp theo (chờ người dùng): (a) duyệt nhanh 5 mẫu ở mục 5; (b) trả lời câu hỏi quy ước điều không tiêu đề; (c) cho phép commit/push để Colab clone được; (d) chạy notebook `TexMind_LoRA.ipynb` trên Colab (train). Khi máy chủ gpt-6.1-sol chạy lại, có thể so một vài mẫu Claude với gpt để kiểm chéo.
+
+## 0000. 20/11/2026 (lần 2, đã commit + push theo yêu cầu)
 
 1. Quy ước mới (người dùng chốt): đoạn không số ngay sau khoản có số (trước khoản kế tiếp hoặc cuối điều) là CON (number=null) của khoản đó; đoạn trước khoản số đầu tiên hoặc ở điều không có khoản số giữ cấp điều. Có trong prompt + normalizer (`nestUnnumberedParagraphs`, luật `nest_unnumbered_paragraph_under_preceding_clause`). Quét 16 gold: sửa qd_040 (Điều 2 → khoản 3), qd_096 (Điều 3 → khoản 5), qd_067 (Điều 3 → khoản 3, sửa cả `structured_03.json`), ghi REVIEW.md. Không có gạch đầu dòng/điểm chữ nào nằm ngang hàng khoản.
 2. `npm run scoreboard -- --rescore true --renormalize true`: áp normalizer hiện tại lên raw.json của mọi run (không gọi AI; normalized cũ lưu `normalized.previous.json`). Kết quả: test 5/5 = 1.0, dev 3/3 = 1.0 (chỉ rescore không renormalize: qd_096 0.994, qd_067 0.993 vì output cũ trước quy ước). Nhắc lại: điểm test KHÔNG độc lập (gold làm từ output gpt-6.1-sol).
@@ -116,11 +163,11 @@ Việc nhỏ còn treo (không gấp):
 - Bộ chấm chưa chấm `data_tables` (bảng) và `signed_status`/`supersedes` → cân nhắc thêm khi có gold có bảng (qd_066, qd_082).
 - Gold cũ có `source.input_file` kiểu cũ ("input_03.txt"), metadata mới là "source.txt" – không ảnh hưởng điểm.
 - 2 dòng config Codex bị bỏ qua (`disable_response_storage`, `network_access`) – Codex 0.169 báo "ignored", vô hại.
-- Google Docs: phiên Claude Code KHÔNG có công cụ Google Docs → người dùng dán tay đoạn báo cáo.
+- Google Docs: từ 22/11/2026 phiên Claude Code ĐÃ có công cụ Google Docs (đọc/ghi) → Claude tự ghi báo cáo vào mục "Lịch sử cập nhật" rồi đọc lại để xác nhận (các ghi chú cũ "người dùng dán tay" ở trên đã lỗi thời).
 
 ## 4. Kiểm tra cuối phiên
 
-- `npm test`: **100/100 đạt** (20/11/2026 lần 2); `git diff --check` sạch.
+- `npm test`: **105/105 đạt** (24/11/2026); `git diff --check` sạch. (Mục này và mục 5 bên dưới là trạng thái cũ 19–20/11; trạng thái mới nhất xem mục "00000" ở đầu file.)
 - Gold: 6 (qd_010, qd_014, qd_021, qd_030, qd_066, qd_067). Draft chờ duyệt: 10. Điểm dev mới nhất (gpt-6.1-sol): qd_021 1.0, qd_067 1.0, qd_014 1.0. Test: chưa có điểm (chưa có gold). Chi tiết: `reports/scoreboard.md` (`runs/` không lên git).
 
 ## 5. Kế hoạch tới 30/11/2026 (người dùng đã đồng ý hướng này)

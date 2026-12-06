@@ -1,0 +1,37 @@
+{
+  "sample_id": "hg_042",
+  "source_id": "94840",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "rejected_quality",
+  "source_tokens": 823,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND Thành phố Cần Thơ"
+  },
+  "source_metadata": {
+    "title": "QUYẾT ĐỊNH SỐ 03/2005/QĐ-UB VỀ VIỆC THÀNH LẬP CÁC CƠ QUAN CHUYÊN MÔN THUỘC ỦY BAN NHÂN DÂN QUẬN BÌNH THỦY",
+    "document_number": "03/2005/QĐ-UB",
+    "issuing_date": "17/01/2005",
+    "issuer": "UBND Thành phố Cần Thơ"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_042.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2411,
+  "rejected_reason": "sót dòng nguồn: \"* Các đơn vị có con dấu và tài khoản riêng:\" | sót dòng nguồn: \"* Các đơn vị có con dấu riêng nhưng không có tài khoản riêng:\""
+}

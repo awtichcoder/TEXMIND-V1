@@ -1,0 +1,172 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Quy định mức thu lệ phí cấp cấp giấy phép xả nước thải vào nguồn nước, áp dụng thống nhất trên địa bàn tỉnh Lạng Sơn như sau:",
+      "number": 1,
+      "related_table_ids": [
+        "table_1"
+      ]
+    },
+    {
+      "clauses": [],
+      "heading": "Đối tượng nộp lệ phí cấp giấy phép xả nước thải vào nguồn nước là các tổ chức, cá nhân được cơ quan Nhà nước có thẩm quyền cấp giấy phép xả nước thải vào nguồn nước theo quy định của pháp luật.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Đơn vị tổ chức thu lệ phí cấp giấy phép xả nước thải vào nguồn nước là cơ quan Nhà nước có thẩm quyền cấp giấy phép xả nước thải vào nguồn nước theo quy định của pháp luật.",
+      "number": 3,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": "1",
+          "text": "Việc thu, nộp lệ phí cấp giấy phép xả nước thải vào nguồn nước Khi thu lệ phí cơ quan, đơn vị cấp giấy phép xả nước thải vào nguồn nước phải lập và giao biên lai thu (hoặc hoá đơn) cho đối tượng nộp lệ phí theo quy định hiện hành của Bộ Tài chính về phát hành, quản lý, sử dụng ấn chỉ thuế."
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "Quản lý, sử dụng lệ phí cấp giấy phép xả nước thải vào nguồn nước Cơ quan, đơn vị tổ chức thu lệ phí được trích 50% (năm mươi phần trăm) trên tổng số tiền lệ phí thu được để trang trải chi phí thực hiện công việc cấp giấy phép xả nước thải vào nguồn nước và thu lệ phí. Phần lệ phí còn lại 50% (năm mươi phần trăm) nộp vào ngân sách Nhà nước."
+        }
+      ],
+      "heading": "Chế độ thu, nộp, quản lý, sử dụng lệ phí cấp giấy phép xả nước thải vào nguồn nước",
+      "number": 4,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Sở Tài chính chủ trì phối hợp với Cục Thuế tỉnh và các ngành chức năng có liên quan tổ chức kiểm tra việc thực hiện thu lệ phí theo các quy định hiện hành.",
+      "number": 5,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành sau 10 ngày kể từ ngày ký. Các quy định trước đây trái với Quyết định đều bãi bỏ.",
+      "number": 6,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng Uỷ ban nhân dân tỉnh; Giám đốc các Sở: Tài chính, Tài nguyên và Môi trường; Cục trưởng Cục Thuế; Giám đốc Kho bạc Nhà nước tỉnh; Chủ tịch Uỷ ban nhân dân các huyện, thành phố chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 7,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [
+    {
+      "header_rows": [
+        [
+          "Số TT",
+          "Nội dung thu lệ phí",
+          "Mức thu"
+        ]
+      ],
+      "rows": [
+        [
+          "1",
+          "Cấp giấy phép xả nước thải vào nguồn nước",
+          "100.000 đồng/01 giấy phép"
+        ],
+        [
+          "2",
+          "Trường hợp gia hạn, điều chỉnh nội dung giấy phép",
+          "Thu bằng 50% (năm mươi phần trăm) mức thu cấp giấy phép lần đầu"
+        ]
+      ],
+      "table_id": "table_1",
+      "title": "Nội dung thu lệ phí",
+      "unit": null
+    }
+  ],
+  "document_type": "quyet_dinh",
+  "enactment": "Quyết định:",
+  "header": {
+    "document_number": "05/2007/QĐ-UBND",
+    "issue_date": "2007-03-15",
+    "issue_date_text": "Lạng Sơn, ngày 15 tháng 3 năm 2007",
+    "issue_place": "Lạng Sơn",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH LẠNG SƠN",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật tổ chức Hội đồng nhân dân và Uỷ ban nhân dân ngày 26 tháng 11 năm 2003;",
+    "Căn cứ Luật Bảo vệ môi trường ngày 29 tháng 11 năm 2005;",
+    "Căn cứ Pháp lệnh phí và lệ phí ngày 28 tháng 8 năm 2001;",
+    "Căn cứ Nghị định số 57/2002/NĐ-CP ngày 03/6/2002 của Chính phủ quy định chi tiết thi hành Pháp lệnh phí và lệ phí; Nghị định số 24/2006/NĐ-CP ngày 06/3/2006 của Chính phủ về sửa đổi, bổ sung một số Điều của Nghị định số 57/2002/NĐ-CP ngày 03/6/2002 của Chính phủ quy định chi tiết thi hành Pháp lệnh phí và lệ phí; Nghị định số 80/2006/NĐ-CP ngày 09/8/2006 của Chính phủ về việc quy định chi tiết và hướng dẫn thi hành một số Điều của Luật Bảo vệ môi trường;",
+    "Căn cứ Thông tư số 97/2006/TT-BTC ngày 16/10/2006 của Bộ Tài chính hướng dẫn về phí và lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân tỉnh, thành phố trực thuộc Trung ương;",
+    "Căn cứ Nghị quyết số 70/2006/NQ-HĐND ngày 22/12/2006 của Hội đồng nhân dân tỉnh Lạng Sơn về Phê chuẩn mức thu và tỷ lệ phần trăm (%) được trích để lại cho đơn vị tổ chức thu đối với một số loại phí, lệ phí trên địa bàn tỉnh Lạng Sơn;",
+    "Xét tờ trình số 235 TTr/STC-QLG&TS ngày 09/3/2007 của Sở Tài chính,"
+  ],
+  "legal_effect": {
+    "effective_from": "2007-03-25",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2007-03-15",
+        "reason": "Chuyển ngày ký sang định dạng ISO 8601.",
+        "source_text": "ngày 15 tháng 3 năm 2007"
+      },
+      {
+        "normalized_text": "2007-03-25",
+        "reason": "Tính ngày hiệu lực sau 10 ngày kể từ ngày ký 15/3/2007.",
+        "source_text": "Quyết định này có hiệu lực thi hành sau 10 ngày kể từ ngày ký."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Nghi lặp từ 'cấp'; giữ nguyên văn nguồn.",
+        "source_text": "cấp cấp giấy phép"
+      },
+      {
+        "note": "Thiếu dấu phân cách giữa tên nội dung và câu tiếp theo; giữ nguyên văn nguồn.",
+        "source_text": "nguồn nước Khi thu lệ phí"
+      },
+      {
+        "note": "Thiếu dấu phân cách giữa tên nội dung và câu tiếp theo; giữ nguyên văn nguồn.",
+        "source_text": "nguồn nước Cơ quan, đơn vị"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Điều 1 có cụm 'cấp cấp giấy phép' nghi lặp từ, đã giữ nguyên.",
+      "Khoản 1 và khoản 2 Điều 4 thiếu dấu phân cách giữa tên nội dung và câu tiếp theo, đã giữ nguyên."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_133",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Phùng Thanh Kiểm"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "79744"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về mức thu, chế độ thu, nộp quản lý và sử dụng lệ phí cấp giấy phép xả nước thải vào nguồn nước trên địa bàn tỉnh Lạng Sơn"
+  }
+}

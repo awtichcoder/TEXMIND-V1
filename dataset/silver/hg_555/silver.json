@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hg_555",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "11713",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "THỦ TƯỚNG CHÍNH PHỦ",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "100/2009/QĐ-TTg",
+    "issue_place": "Hà Nội",
+    "issue_date": "2009-07-30",
+    "issue_date_text": "Hà Nội, ngày 30 tháng 7 năm 2009"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc ban hành Quy chế hoạt động của khu phi thuế quan trong khu kinh tế, khu kinh tế cửa khẩu"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+    "Căn cứ Luật Đầu tư ngày 29 tháng 11 năm 2005;",
+    "Căn cứ Luật Doanh nghiệp ngày 29 tháng 11 năm 2005;",
+    "Căn cứ Luật Thương mại ngày 14 tháng 6 năm 2005;",
+    "Căn cứ Nghị định số 29/2008/NĐ-CP ngày 14 tháng 3 năm 2008 của Chính phủ quy định về khu công nghiệp, khu chế xuất và khu kinh tế;",
+    "Xét đề nghị của Bộ trưởng Bộ Công Thương,"
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Ban hành kèm theo Quyết định này Quy chế hoạt động của khu phi thuế quan trong khu kinh tế, khu kinh tế cửa khẩu.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày 15 tháng 9 năm 2009.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh, thành phố trực thuộc Trung ương, Trưởng Ban Quản lý các khu kinh tế, khu kinh tế cửa khẩu và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "clauses": [],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [
+    {
+      "id": "attachment_1",
+      "title": "Quy chế hoạt động của khu phi thuế quan trong khu kinh tế, khu kinh tế cửa khẩu",
+      "source_reference": "Điều 1",
+      "included_in_source": false
+    }
+  ],
+  "recipients": [],
+  "signature": {
+    "authority": "THỦ TƯỚNG CHÍNH PHỦ",
+    "delegation": "KT. THỦ TƯỚNG",
+    "position": "PHÓ THỦ TƯỚNG",
+    "signed_status": null,
+    "signer_name": "Hoàng Trung Hải"
+  },
+  "legal_effect": {
+    "effective_from": "2009-09-15",
+    "supersedes": [],
+    "review_note": "Kết quả trích xuất chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 30 tháng 7 năm 2009",
+        "normalized_text": "2009-07-30",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601 trong trường issue_date."
+      },
+      {
+        "source_text": "ngày 15 tháng 9 năm 2009",
+        "normalized_text": "2009-09-15",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601 trong trường effective_from."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "KT. THỦ TƯỚNG\n\nPHÓ THỦ TƯỚNG\n\nHoàng Trung Hải",
+        "note": "Nguồn không có dòng thể hiện trạng thái ký; signature.signed_status được đặt là null."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Quy chế ban hành kèm theo được nhắc tại Điều 1 nhưng không có nội dung trong nguồn.",
+      "Nguồn không có dòng ký (kiểu \"(Đã ký)\"); signature.signed_status = null."
+    ]
+  }
+}

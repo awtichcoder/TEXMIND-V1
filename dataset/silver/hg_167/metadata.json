@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_167",
+  "source_id": "156526",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 870,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND tỉnh Ninh Thuận"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 53/2022/QĐ-UBND Bãi bỏ toàn bộ Quyết định số 74/2016/QĐ-UBND ngày 18/10/2016 của Ủy ban nhân dân tỉnh Ninh Thuận về việc quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ban quản lý rừng phòng hộ ven biển Thuận Nam trực thuộc Sở Nông nghiệp và Phát triển nông thôn",
+    "document_number": "53/2022/QĐ-UBND",
+    "issuing_date": "14/09/2022",
+    "issuer": "UBND tỉnh Ninh Thuận"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_167.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2462
+}

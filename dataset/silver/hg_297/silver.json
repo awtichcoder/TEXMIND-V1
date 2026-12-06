@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hg_297",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "169982",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH GIA LAI",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "45/2024/QĐ-UBND",
+    "issue_place": "Gia Lai",
+    "issue_date": "2024-09-23",
+    "issue_date_text": "Gia Lai, ngày 23 tháng 9 năm 2024"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Quy định cụ thể một số tiêu chí, chỉ tiêu thuộc Bộ tiêu chí về huyện nông thôn mới giai đoạn 2021 - 2025 áp dụng trên địa bàn tỉnh Gia Lai"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015;",
+    "Căn cứ Luật Sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015;",
+    "Căn cứ Luật Sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật ngày 18 tháng 6 năm 2020;",
+    "Thực hiện Quyết định số 320/QĐ-TTg ngày 08 tháng 3 năm 2022 của Thủ tướng Chính phủ ban hành Bộ tiêu chí quốc gia về huyện nông thôn mới; quy định thị xã, thành phố trực thuộc cấp tỉnh hoàn thành nhiệm vụ xây dựng nông thôn mới và Bộ tiêu chí quốc gia về huyện nông thôn mới nâng cao giai đoạn 2021 - 2025;",
+    "Thực hiện Quyết định số 211/QĐ-TTg ngày 01 tháng 3 năm 2024 của Thủ tướng Chính phủ sửa đổi một số tiêu chí, chỉ tiêu của Bộ tiêu chí quốc gia xã nông thôn mới, Bộ tiêu chí quốc gia về xã nông thôn mới nâng cao, Bộ tiêu chí quốc gia về huyện nông thôn mới và Bộ tiêu chí quốc gia về huyện nông thôn mới nâng cao giai đoạn 2021 - 2025; bổ sung tiêu chí huyện nông thôn mới đặc thù, không có đơn vị hành chính cấp xã giai đoạn 2021 - 2025;",
+    "Theo đề nghị của Giám đốc Sở Nông nghiệp và Phát triển nông thôn."
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Phạm vi điều chỉnh",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Quyết định này quy định cụ thể một số tiêu chí, chỉ tiêu thuộc Bộ tiêu chí về huyện nông thôn mới giai đoạn 2021 - 2025 áp dụng trên địa bàn tỉnh Gia Lai."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Đối tượng áp dụng",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Các sở, ban, ngành, Ủy ban nhân dân các huyện và các cơ quan, tổ chức, cá nhân khác có liên quan đến tổ chức thực hiện Bộ tiêu chí về huyện nông thôn mới giai đoạn 2021 - 2025."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Một số tiêu chí, chỉ tiêu thuộc Bộ tiêu chí về huyện nông thôn mới giai đoạn 2021-2025 áp dụng trên địa bàn tỉnh Gia Lai",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Một số tiêu chí, chỉ tiêu thuộc Bộ tiêu chí về huyện nông thôn mới giai đoạn 2021 - 2025 áp dụng trên địa bàn tỉnh Gia Lai thực hiện theo quy định tại phụ lục ban hành kèm theo Quyết định này."
+        }
+      ],
+      "related_table_ids": [
+        "table_1"
+      ]
+    },
+    {
+      "number": 4,
+      "heading": "Điều khoản thi hành",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Quyết định này có hiệu lực thi hành kể từ ngày 04 tháng 10 năm 2024 đến hết ngày 31 tháng 12 năm 2025."
+        },
+        {
+          "number": "2",
+          "text": "Quyết định số 468/QĐ-UBND ngày 20 tháng 7 năm 2022 của Ủy ban nhân dân tỉnh ban hành Bộ tiêu chí quốc gia về huyện nông thôn mới áp dụng trên địa bàn tỉnh Gia Lai giai đoạn 2021 - 2025 hết hiệu lực thi hành kể từ ngày Quyết định này có hiệu lực."
+        },
+        {
+          "number": "3",
+          "text": "Sở Nông nghiệp và Phát triển nông thôn chủ trì, phối hợp với các sở, ban, ngành có liên quan hướng dẫn thực hiện các tiêu chí, chỉ tiêu thuộc Bộ tiêu chí về huyện nông thôn mới đảm bảo thống nhất, đồng bộ, phù hợp theo quy định hiện hành và thực tế địa phương; kiểm tra các địa phương trong việc thực hiện Bộ tiêu chí về huyện nông thôn mới."
+        },
+        {
+          "number": "4",
+          "text": "Ủy ban nhân dân các huyện chủ động triển khai thực hiện các tiêu chí, chỉ tiêu theo quy định tại Phụ lục ban hành kèm theo Quyết định này và các văn bản, quy định pháp luật có liên quan."
+        },
+        {
+          "number": "5",
+          "text": "Chánh Văn phòng Ủy ban nhân dân tỉnh; các thành viên Ban Chỉ đạo các chương trình mục tiêu quốc gia tỉnh; Thủ trưởng các sở, ban, ngành, hội, đoàn thể tỉnh; Chánh Văn phòng Điều phối nông thôn mới tỉnh; Chủ tịch Ủy ban nhân dân các huyện; Thủ trưởng các cơ quan, tổ chức, cá nhân khác có liên quan chịu trách nhiệm thi hành Quyết định này./."
+        }
+      ],
+      "related_table_ids": [
+        "table_1"
+      ]
+    }
+  ],
+  "data_tables": [
+    {
+      "table_id": "table_1",
+      "title": "Phụ lục",
+      "unit": null,
+      "header_rows": [
+        [
+          "TT",
+          "Tên tiêu chí",
+          "Nội dung tiêu chí",
+          "Chỉ tiêu"
+        ]
+      ],
+      "rows": [
+        [
+          "1",
+          "Y tế - Văn hoá - Giáo dục",
+          "Trung tâm giáo dục nghề nghiệp - giáo dục thường xuyên đạt kiểm định chất lượng giáo dục cấp độ 1 hoặc đánh giá đạt tiêu chuẩn chất lượng giáo dục thông qua các thiết chế giáo dục khác được giao chức năng, nhiệm vụ giáo dục thường xuyên trên địa bàn",
+          "Đạt"
+        ],
+        [
+          "2",
+          "Kinh tế",
+          "Có Trung tâm kỹ thuật nông nghiệp hoặc đơn vị chuyển giao kỹ thuật nông nghiệp hoạt động hiệu quả",
+          "Đạt"
+        ]
+      ]
+    }
+  ],
+  "attachments": [
+    {
+      "id": "attachment_1",
+      "title": "Phụ lục",
+      "source_reference": "Điều 4, khoản 4",
+      "included_in_source": true
+    }
+  ],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Dương Mah Tiệp"
+  },
+  "legal_effect": {
+    "effective_from": "2024-10-04",
+    "supersedes": [
+      "Quyết định số 468/QĐ-UBND ngày 20 tháng 7 năm 2022 của Ủy ban nhân dân tỉnh ban hành Bộ tiêu chí quốc gia về huyện nông thôn mới áp dụng trên địa bàn tỉnh Gia Lai giai đoạn 2021 - 2025"
+    ],
+    "review_note": "Kết quả trích xuất chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý. Điều 4, khoản 1 quy định thời hạn hiệu lực đến hết ngày 31 tháng 12 năm 2025."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "Gia Lai, ngày 23 tháng 9 năm 2024",
+        "normalized_text": "2024-09-23",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601 cho trường issue_date; giữ nguyên dòng ngày nguồn trong issue_date_text."
+      },
+      {
+        "source_text": "ngày 04 tháng 10 năm 2024",
+        "normalized_text": "2024-10-04",
+        "reason": "Biểu diễn ngày bắt đầu hiệu lực theo định dạng ISO 8601 cho trường effective_from; giữ nguyên nội dung điều khoản."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "(Ban hành kèm theo Quyết định s ố 45 /2024/QĐ-UBND ngày 23 tháng 9 năm 2024 của Ủy ban nhân dân tỉnh Gia Lai)",
+        "note": "Dòng chú thích phụ lục có khoảng trắng bất thường trong 's ố' và '45 /2024/QĐ-UBND'; giữ nguyên văn, không sửa lỗi nghi OCR."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Dòng chú thích phụ lục có khoảng trắng bất thường: '(Ban hành kèm theo Quyết định s ố 45 /2024/QĐ-UBND ngày 23 tháng 9 năm 2024 của Ủy ban nhân dân tỉnh Gia Lai)'; không tự sửa."
+    ]
+  }
+}

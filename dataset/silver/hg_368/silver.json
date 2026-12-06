@@ -1,0 +1,231 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [
+            {
+              "children": [],
+              "number": null,
+              "text": "Quyết định này Quy định danh mục trang cấp đồ dùng cá nhân, học phẩm cho học sinh trường phổ thông dân tộc nội trú trên địa bàn tỉnh Lai Châu."
+            }
+          ],
+          "number": "1",
+          "text": "Phạm vi điều chỉnh"
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "number": "a",
+              "text": "Học sinh trường phổ thông dân tộc nội trú."
+            },
+            {
+              "children": [],
+              "number": "b",
+              "text": "Trường phổ thông dân tộc nội trú."
+            },
+            {
+              "children": [],
+              "number": "c",
+              "text": "Các cơ quan, tổ chức, cá nhân có liên quan."
+            }
+          ],
+          "number": "2",
+          "text": "Đối tượng áp dụng"
+        }
+      ],
+      "heading": "Phạm vi điều chỉnh và đối tượng áp dụng",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [
+            {
+              "children": [],
+              "number": "a",
+              "text": "Chăn mùa đông."
+            },
+            {
+              "children": [],
+              "number": "b",
+              "text": "Màn."
+            },
+            {
+              "children": [],
+              "number": "c",
+              "text": "Chiếu."
+            },
+            {
+              "children": [],
+              "number": "d",
+              "text": "Gối."
+            },
+            {
+              "children": [],
+              "number": "e",
+              "text": "Ô che nắng, mưa."
+            },
+            {
+              "children": [],
+              "number": "g",
+              "text": "Áo khoác."
+            }
+          ],
+          "number": "1",
+          "text": "Đồ dùng cá nhân được trang cấp một lần ở mỗi khóa học"
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "number": "a",
+              "text": "02 bộ quần áo đồng phục."
+            },
+            {
+              "children": [],
+              "number": "b",
+              "text": "Cặp hoặc Ba lô."
+            },
+            {
+              "children": [],
+              "number": "c",
+              "text": "Vở viết."
+            },
+            {
+              "children": [],
+              "number": "d",
+              "text": "Bút bi."
+            },
+            {
+              "children": [],
+              "number": "e",
+              "text": "Bút chì đen."
+            },
+            {
+              "children": [],
+              "number": "g",
+              "text": "Tẩy chì."
+            },
+            {
+              "children": [],
+              "number": "h",
+              "text": "Thước kẻ nhựa 30 cm."
+            },
+            {
+              "children": [],
+              "number": "i",
+              "text": "Bộ eke, compa."
+            }
+          ],
+          "number": "2",
+          "text": "Đồ dùng cá nhân và học phẩm được trang cấp mỗi năm học"
+        }
+      ],
+      "heading": "Danh mục trang cấp đồ dùng cá nhân, học phẩm cho học sinh trường phổ thông dân tộc nội trú",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": "1",
+          "text": "Quyết định này có hiệu lực từ ngày 05 tháng 9 năm 2025."
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc Sở Giáo dục và Đào tạo, Giám đốc Sở Tài chính, Chủ tịch Ủy ban nhân dân các xã, phường, Thủ trưởng các cơ sở giáo dục và các cơ quan, đơn vị có liên quan chịu trách nhiệm thi hành quyết định này./."
+        }
+      ],
+      "heading": "Điều khoản thi hành",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "Ủy ban nhân dân ban hành Quyết định Quy định danh mục trang cấp đồ dùng cá nhân, học phẩm cho học sinh trường phổ thông dân tộc nội trú trên địa bàn tỉnh Lai Châu.",
+  "header": {
+    "document_number": "51/2025/QĐ-UBND",
+    "issue_date": "2025-08-25",
+    "issue_date_text": "Lai Châu, ngày 25 tháng 8 năm 2025",
+    "issue_place": "Lai Châu",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH LAI CHÂU",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15 được sửa đổi, bổ sung bởi Luật số 87/2025/QH15;",
+    "Căn cứ Luật Giáo dục số 43/2019/QH14;",
+    "Căn cứ Nghị định số 78/2025/NĐ-CP ngày 01 tháng 4 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Ban hành văn bản quy phạm pháp luật, được sửa đổi bổ sung bởi Nghị định số 187/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ;",
+    "Căn cứ Nghị định số 66/2025/NĐ-CP ngày 12 tháng 3 năm 2025 của Chính phủ quy định chính sách cho trẻ em nhà trẻ, học sinh, học viên ở vùng đồng bào dân tộc thiểu số và miền núi, vùng bãi ngang, ven biển và hải đảo và cơ sở giáo dục có trẻ em nhà trẻ, học sinh hưởng chính sách;",
+    "Theo đề nghị của Giám đốc Sở Giáo dục và Đào tạo tại Tờ trình số 1897/TTr-SGDĐT ngày 28 tháng 6 năm 2025;"
+  ],
+  "legal_effect": {
+    "effective_from": "2025-09-05",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [],
+    "source_anomalies": [
+      {
+        "note": "Nghi thiếu khoảng trắng giữa 'sinh' và 'trường' trong tiêu đề; giữ nguyên nguồn.",
+        "source_text": "học sinhtrường"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Tiêu đề có cụm 'học sinhtrường' nghi thiếu khoảng trắng; đã giữ nguyên văn.",
+      "Nguồn không có dòng ký (kiểu \"(Đã ký)\"); signature.signed_status = null."
+    ]
+  },
+  "recipients": [
+    "Như Điều 3;",
+    "Văn phòng Chính phủ;",
+    "Bộ Giáo dục và Đào tạo;",
+    "Cục Kiểm tra văn bản và Quản lý xử lý vi phạm hành chính - Bộ Tư pháp;",
+    "Thường trực Tỉnh ủy;",
+    "Thường trực HĐND tỉnh;",
+    "Đoàn Đại biểu Quốc hội tỉnh;",
+    "Ủy ban Mặt trận Tổ quốc tỉnh;",
+    "Chủ tịch, các Phó Chủ tịch UBND tỉnh;",
+    "Các sở, ban, ngành tỉnh;",
+    "UBND các xã, phường;",
+    "VP UBND tỉnh: V, C, CB;",
+    "Lưu: VT, VX4."
+  ],
+  "sample_id": "hg_368",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": null,
+    "signer_name": "Lê Văn Lương"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "181773"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Quy định danh mục trang cấp đồ dùng cá nhân, học phẩm cho học sinhtrường phổ thông dân tộc nội trú trên địa bàn tỉnh Lai Châu"
+  }
+}

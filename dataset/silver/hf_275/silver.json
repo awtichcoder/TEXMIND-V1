@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_275",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "137436",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈ NH SÓC TRĂN G",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "document_number": "18 /2019/QĐ-UBND",
+    "issue_place": "Sóc Trăng",
+    "issue_date": "2019-08-09",
+    "issue_date_text": "Sóc Trăng, ngày 09 tháng 8 năm 2019"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc bãi bỏ Chỉ thị số 01/2003/CT.UBNDT ngày 08 tháng 01 năm 2003 của ủy ban nhân dân tỉnh Sóc Trăng về việc phát triển giáo dục mầm non trên địa bàn tỉnh Sóc Trăng"
+  },
+  "legal_bases": [
+    "Căn cứ Luật tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015;",
+    "Theo đề nghị của Giám đốc Sở Giáo dục và Đào tạo tỉnh Sóc Trăng,"
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Bãi bỏ Chỉ thị số 01/2003/CT.UBNDT ngày 08 tháng 01 năm 2003 của ủy ban nhân dân tỉnh Sóc Trăng về việc phát triển giáo dục mầm non trên địa bàn tỉnh Sóc Trăng.",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Lý do: Nội dung Chỉ thị không còn phù hợp với tình hình thực tế của địa phương."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày 20 tháng 8 năm 2019.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Chánh Văn phòng ủy ban nhân dân tỉnh, Giám đốc Sở Giáo dục và Đào tạo, Chủ tịch ủy ban nhân dân các huyện, thị xã, thành phố và các cơ quan, đơn vị có liên quan chịu trách nhiệm thi hành Quyết định này.",
+      "clauses": [],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [
+    "Như Điều 3;",
+    "Cục Kiểm tra văn bàn QPPL - BTP;",
+    "TT Tỉnh ủy, TT. HĐND tỉnh;",
+    "CT, PCT. UBND tỉnh;",
+    "Sở Tư pháp;",
+    "Cổng TTĐT tinh;",
+    "Công báo tỉnh;",
+    "Htđt: sotp@soctrang.gov.vn",
+    "Lưu: VT"
+  ],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Ngô Hùng"
+  },
+  "legal_effect": {
+    "effective_from": "2019-08-20",
+    "supersedes": [
+      "Chỉ thị số 01/2003/CT.UBNDT ngày 08 tháng 01 năm 2003 của ủy ban nhân dân tỉnh Sóc Trăng"
+    ],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 09 tháng 8 năm 2019",
+        "normalized_text": "2019-08-09",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      },
+      {
+        "source_text": "ngày 20 tháng 8 năm 2019",
+        "normalized_text": "2019-08-20",
+        "reason": "Chuẩn hóa ngày có hiệu lực sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "TỈ NH SÓC TRĂN G",
+        "note": "Tên tỉnh có khoảng trắng thừa trong chữ; giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "Số: 18 /2019/QĐ-UBND",
+        "note": "Số hiệu có khoảng trắng thừa trước dấu '/'; giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "Cục Kiểm tra văn bàn QPPL - BTP;",
+        "note": "Nghi lỗi gõ 'văn bàn' (văn bản) trong nơi nhận; giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "Cổng TTĐT tinh;",
+        "note": "Nghi lỗi gõ 'tinh' (tỉnh) trong nơi nhận; giữ nguyên theo nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Tên tỉnh và số hiệu có khoảng trắng thừa.",
+      "Nơi nhận có lỗi gõ nghi ngờ ('văn bàn', 'tinh')."
+    ]
+  }
+}

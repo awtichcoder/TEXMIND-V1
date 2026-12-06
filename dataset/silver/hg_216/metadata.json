@@ -1,0 +1,37 @@
+{
+  "sample_id": "hg_216",
+  "source_id": "74550",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "rejected_quality",
+  "source_tokens": 1582,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": true,
+    "issuer": "UBND Tỉnh Hà Tĩnh"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 07/2014/QĐ-UBND V/v sửa đổi, bổ sung một số nội dung Quyết định số 02/2013/QĐ-UBND ngày 17/01/2013 của UBND tỉnh Ban hành Quy định về việc hỗ trợ lãi suất cho các khách hàng vay vốn tại các tổ chức tín dụng trên địa bàn tỉnh Hà Tĩnh",
+    "document_number": "07/2014/QĐ-UBND",
+    "issuing_date": "17/02/2014",
+    "issuer": "UBND Tỉnh Hà Tĩnh"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_216.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 4205,
+  "rejected_reason": "không nguyên văn: Điều 1, khoản 1 [-] = \"\"Thu mua, chế biến: Nông sản, thủy sản, muối.\" | không nguyên văn: Điều 1, khoản 2, khoản 4 [4] = \"\"Các Doanh nghiệp thuộc các lĩnh vực khác có sử dụng thường xuyên nhiề\" | không nguyên văn: Điều 1, khoản 3, khoản 1 [1] = \"\"Hỗ trợ lãi suất thời gian tối đa 12 tháng cho các khoản vay mới ngắn \" | không nguyên văn: Điều 1, khoản 4, khoản 1 [1] = \"\"Khi thu lãi tiền vay của khách hàng, các tổ chức tín dụng thu toàn bộ\" | không nguyên văn: Điều 1, khoản 5, điểm b [b] = \"\"Định kỳ (tháng, quý hoặc cuối kỳ) cấp 100% số tiền hỗ trợ lãi suất th\" | sót dòng nguồn: \"\"- Thu mua, chế biến: Nông sản, thủy sản, muối.\" | sót dòng nguồn: \"\"1. Hỗ trợ lãi suất thời gian tối đa 12 tháng cho các khoản vay mới ng\" | sót dòng nguồn: \"\"1. Khi thu lãi tiền vay của khách hàng, các tổ chức tín dụng thu toàn\" | sót dòng nguồn: \"\"b. Định kỳ (tháng, quý hoặc cuối kỳ) cấp 100% số tiền hỗ trợ lãi suất\""
+}

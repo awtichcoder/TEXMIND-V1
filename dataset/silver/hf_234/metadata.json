@@ -1,0 +1,36 @@
+{
+  "sample_id": "hf_234",
+  "source_id": "165952",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1632,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND Thành phố Hồ Chí Minh"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 10/2024/QĐ-UBND Ban hành quy định về hướng dẫn chức năng, nhiệm vụ, quyền hạn và tổ chức (quy chế mẫu) của Văn phòng Hội đồng nhân dân và Ủy ban nhân dân thuộc Ủy ban nhân dân huyện",
+    "document_number": "10/2024/QĐ-UBND",
+    "issuing_date": "08/03/2024",
+    "issuer": "UBND Thành phố Hồ Chí Minh"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_2/clean_text/hf_234.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 4123
+}

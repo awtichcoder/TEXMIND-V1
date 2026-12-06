@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_156",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "29659",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH LÀO CAI",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "199/2005/QĐ-UB",
+    "issue_place": "Lào Cai",
+    "issue_date": "2005-05-25",
+    "issue_date_text": "Lào Cai, ngày 25 tháng 05 năm 2005"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH CỦA ỦY BAN NHÂN DÂN TỈNH LÀO CAI",
+    "subject": "Về việc giao dự toán thu tiền sử dụng đất năm 2005 cho các huyện, thành phố"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức HĐND và UBND ngày 26/11/2003;",
+    "Căn cứ Luật Ngân sách nhà nước số 01/2002/QH11 ngày 16/12/2002;",
+    "Xét đề nghị của Sở Tài chính tại Tờ trình số 48/TT-TC, ngày 13/5/2005 về dự toán thu tiền sử dụng đất năm 2005 của các huyện và thành phố,"
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Nay giao dự toán thu tiền sử dụng đất năm 2005 cho các huyện, thành phố như sau:",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Thành phố Lào Cai: 100.000.000.000 đồng"
+        },
+        {
+          "number": "2",
+          "text": "Huyện Bảo Thắng: 6.000.000.000 đồng"
+        },
+        {
+          "number": "3",
+          "text": "Huyện Bảo Yên: 5.000.000.000 đồng"
+        },
+        {
+          "number": "4",
+          "text": "Huyện Bát Xát: 6.500.000.000 đồng"
+        },
+        {
+          "number": "5",
+          "text": "Huyện Bắc Hà: 4.500.000.000 đồng"
+        },
+        {
+          "number": "6",
+          "text": "Huyện Si Ma Cai: 3.000.000.000 đồng"
+        },
+        {
+          "number": "7",
+          "text": "Huyện Văn Bàn: 5.000.000.000 đồng"
+        },
+        {
+          "number": "8",
+          "text": "Huyện Mường Khương: 4.000.000.000 đồng"
+        },
+        {
+          "number": "9",
+          "text": "Huyện Sa Pa: 16.000.000.000 đồng. Tổng số: 150.000.000.000 đồng (một trăm năm mươi tỷ đồng chẵn)."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Cơ chế chính sách thưởng vượt thu đối với ngân sách các cấp:",
+      "clauses": [
+        {
+          "number": "-",
+          "text": "Đối với ngân sách huyện: Số vượt thu so với số thu do UBND tỉnh giao được đế lại 100% cho ngân sách huyện chi đầu tư các công trình hạ tầng trên địa bàn huyện theo quy định."
+        },
+        {
+          "number": "-",
+          "text": "Đối với ngân sách thành phố Lào Cai: Ngoài số vượt thu được điều tiết cho ngân sách thành phố theo quy định, còn được ngân sách tỉnh đầu tư trở lại 50% số vượt thu thực nộp ngân sách tỉnh so với số UBND tỉnh giao để đầu tư các công trình theo đề nghị của UBND thành phố."
+        },
+        {
+          "number": "-",
+          "text": "Đối với các xã, phường, thị trấn: UBND tỉnh khuyến khích các xã, phường, thị trấn tích cực tham gia quản lý, khai thác các quỹ đất trên địa bàn có đủ điều kiện để đưa vào định giá, đấu giá thu tiền sử dụng đất. Số tiền thu được từ định giá, đấu giá các quỹ đất (ngoài quỹ đất nằm trong kế hoạch định giá, đấu giá chung của huyện, thành phố) sẽ được ngân sách huyện, thành phố đầu tư trở lại một phần để xây dựng, sửa chữa trụ sở, trạm xá, đường giao thông, công trình thủy lợi, nước sinh hoạt, các công trình phúc lợi công cộng trên địa bàn xã, phường, thị trấn. Mức đầu tư tối đa không quá 1.000.000.000 đồng (một tỷ đồng)/01 xã, phường thị trấn/năm."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Chánh Văn phòng UBND tỉnh, Giám đốc các Sở: Tài chính, Kế hoạch đầu tư, Tài nguyên và Môi trường; Thủ trưởng các ngành có liên quan; và Chủ tịch UBND các huyện, thành phố căn cứ quyết định thực hiện.",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Quyết định này thay thế dự toán thu tiền sử dụng đất quy định tại biểu số 03/DTNS và biểu số 09/DTNS ban hành kèm theo Quyết định số 777/2004/QĐ-UB ngày 14/12/2004 của UBND tỉnh Lào Cai và có hiệu lực thi hành kể từ ngày ký."
+        }
+      ],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Nguyễn Ngọc Kim"
+  },
+  "legal_effect": {
+    "effective_from": "2005-05-25",
+    "supersedes": [],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 25 tháng 05 năm 2005",
+        "normalized_text": "2005-05-25",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "được đế lại 100%",
+        "note": "Nghi lỗi gõ 'đế lại' (để lại); giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "Huyện Sa Pa: 16.000.000.000 đồng. Tổng số: 150.000.000.000 đồng",
+        "note": "Dòng tổng số nằm chung với khoản 9; giữ nguyên theo nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Quyết định chỉ thay thế phần dự toán trong biểu kèm Quyết định số 777/2004/QĐ-UB (không thay thế toàn bộ) nên không ghi vào supersedes.",
+      "Nguồn có lỗi gõ nghi ngờ 'đế lại'."
+    ]
+  }
+}

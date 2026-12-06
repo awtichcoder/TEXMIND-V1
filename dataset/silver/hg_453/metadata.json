@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_453",
+  "source_id": "183057",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1153,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": true,
+    "nested": false,
+    "dashes": true,
+    "issuer": "UBND Tỉnh Gia Lai"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 36/2025/QĐ-UBND Quy định về sử dụng xe mô tô, xe gắn máy, xe thô sơ để kinh doanh vận chuyển hành khách, hàng hóa trên địa bàn tỉnh Gia Lai",
+    "document_number": "36/2025/QĐ-UBND",
+    "issuing_date": "23/10/2025",
+    "issuer": "UBND Tỉnh Gia Lai"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_453.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 3023
+}

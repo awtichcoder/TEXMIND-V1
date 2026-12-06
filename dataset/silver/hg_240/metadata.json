@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_240",
+  "source_id": "61686",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 635,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND tỉnh Bình Phước"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 54/2009/QĐ-UBND Ban hành Quy định về quản lý sử dụng xe thô sơ, xe gắn máy, xe mô tô hai bánh, xe mô tô ba bánh và các loại xe tương tự hoạt động vận chuyển hành khách, hàng hóa trên địa bàn tỉnh Bình Phước",
+    "document_number": "54/2009/QĐ-UBND",
+    "issuing_date": "20/11/2009",
+    "issuer": "UBND tỉnh Bình Phước"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_240.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 1980
+}

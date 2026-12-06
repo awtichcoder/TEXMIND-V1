@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_021",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "143666",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH QUẢNG TRỊ",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "19/2020/QĐ-UBND",
+    "issue_place": "Quảng Trị",
+    "issue_date": "2020-08-21",
+    "issue_date_text": "Quảng Trị, ngày 21 tháng 8 năm 2020"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc bãi bỏ Quyết định số 23/2005/QĐ-UBND ngày 05/01/2005 của Úy ban nhân dân tỉnh Quảng Trị về việc ban hành quy chế tổ chức và hoạt động của Trường Cao đẳng sư phạm Quảng Trị"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tô chức chỉnh quyển địa phương ngày 19 thảng 6 năm 2015;",
+    "Căn cứ Luật sửa đôi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015;",
+    "Căn cứ Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật;",
+    "Theo đề nghị của Giám đốc Sở Tư pháp tại Tờ trình số 213/TTr-STP ngày 30 tháng 7 năm 2020."
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Bài bỏ Quyết định số 23/2005/QĐ-UBND ngày 05/01/2005 của ủy ban nhân dân tỉnh Quảng Trị về việc ban hành Quy chế tố chức và hoạt động của Trường Cao đẵng sư phạm Quảng Trị.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày 02 tháng 9 năm 2020;",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Chánh Vãn phòng Ủy ban nhân dân tỉnh, Giám đốc các Sở: Nội vụ, Tư pháp, Giáo dục và Đào tạo, Hiệu trưởng trường Cao Đẳng sư phạm Quảng Trị và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./."
+        }
+      ],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Võ Văn Hưng"
+  },
+  "legal_effect": {
+    "effective_from": "2020-09-02",
+    "supersedes": [
+      "Quyết định số 23/2005/QĐ-UBND ngày 05/01/2005 của ủy ban nhân dân tỉnh Quảng Trị"
+    ],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 21 tháng 8 năm 2020",
+        "normalized_text": "2020-08-21",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      },
+      {
+        "source_text": "ngày 02 tháng 9 năm 2020",
+        "normalized_text": "2020-09-02",
+        "reason": "Chuẩn hóa ngày có hiệu lực sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "Úy ban nhân dân tỉnh Quảng Trị",
+        "note": "Nghi lỗi gõ 'Úy ban' (Ủy ban); giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "Luật Tô chức chỉnh quyển địa phương ngày 19 thảng 6 năm 2015",
+        "note": "Nghi lỗi OCR ('Tô chức chỉnh quyển', 'thảng'); giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "Luật sửa đôi, bổ sung",
+        "note": "Nghi lỗi OCR 'sửa đôi' (sửa đổi); giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "Bài bỏ Quyết định số 23/2005/QĐ-UBND",
+        "note": "Nghi lỗi OCR 'Bài bỏ' (Bãi bỏ); giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "Quy chế tố chức và hoạt động của Trường Cao đẵng sư phạm Quảng Trị",
+        "note": "Nghi lỗi OCR ('tố chức', 'Cao đẵng'); giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "Chánh Vãn phòng",
+        "note": "Nghi lỗi OCR 'Vãn phòng' (Văn phòng); giữ nguyên theo nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn có nhiều lỗi nghi OCR (Úy ban, Tô chức chỉnh quyển, thảng, sửa đôi, Bài bỏ, tố chức, Cao đẵng, Vãn phòng); đã giữ nguyên.",
+      "Điều 2 gộp hiệu lực và trách nhiệm thi hành; đoạn trách nhiệm thi hành không có số."
+    ]
+  }
+}

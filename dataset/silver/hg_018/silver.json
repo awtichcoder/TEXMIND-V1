@@ -1,0 +1,115 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Quyết định này có hiệu lực sau 10 ngày kể từ ngày ký."
+        }
+      ],
+      "heading": "Ban hành kèm theo Quyết định này Quy chế phối hợp trong công tác tổ chức tiếp công dân, giải quyết khiếu nại, tố cáo trên địa bàn tỉnh Hậu Giang.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Giao Chánh Văn phòng Ủy ban nhân dân tỉnh, Chánh Thanh tra tỉnh có trách nhiệm phối hợp với các đơn vị liên quan tổ chức triển khai và thực hiện đúng các nội dung của Quy chế này.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng UBND tỉnh, Chánh Văn phòng Đoàn đại biểu Quốc hội và Hội đồng nhân dân tỉnh, Chánh Thanh tra tỉnh, Giám đốc sở, Thủ trưởng cơ quan ban, ngành tỉnh, Chủ tịch UBND huyện, thị xã, thành phố chịu trách nhiệm thi hành Quyết định này kể từ ngày ký./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "attachment_01",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "Quy chế phối hợp trong công tác tổ chức tiếp công dân, giải quyết khiếu nại, tố cáo trên địa bàn tỉnh Hậu Giang"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "23/2013/QĐ-UBND",
+    "issue_date": "2013-09-09",
+    "issue_date_text": "Vị Thanh, ngày 09 tháng 9 năm 2013",
+    "issue_place": "Vị Thanh",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH HẬU GIANG",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Hội đồng nhân dân và Ủy ban nhân dân ngày 26 tháng 11 năm 2003;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật của Hội đồng nhân dân, Ủy ban nhân dân ngày 03 tháng 12 năm 2004;",
+    "Căn cứ Luật Khiếu nại ngày 11 tháng 11 năm 2011 ;",
+    "Căn cứ Luật Tố cáo ngày 11 tháng 11 năm 2011;",
+    "Căn cứ Nghị định số 75/2012/NĐ-CP ngày 03 tháng 10 năm 2012 của Chính phủ quy định chi tiết một số điều của Luật Khiếu nại;",
+    "Căn cứ Nghị định số 76/2012/NĐ-CP ngày 03 tháng 10 năm 2012 của Chính phủ quy định chi tiết một số điều của Luật Tố cáo;",
+    "Theo đề nghị của Chánh Thanh tra tỉnh Hậu Giang,"
+  ],
+  "legal_effect": {
+    "effective_from": "2013-09-19",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý. Ngày hiệu lực được tính theo quy định tại Điều 1; Điều 3 có nội dung thi hành kể từ ngày ký cần được đối chiếu.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2013-09-09",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601.",
+        "source_text": "ngày 09 tháng 9 năm 2013"
+      },
+      {
+        "normalized_text": "2013-09-19",
+        "reason": "Tính ngày hiệu lực sau 10 ngày kể từ ngày ký 2013-09-09 theo Điều 1.",
+        "source_text": "Quyết định này có hiệu lực sau 10 ngày kể từ ngày ký."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Có sự không thống nhất về thời điểm: Điều 1 quy định hiệu lực sau 10 ngày kể từ ngày ký, còn Điều 3 quy định trách nhiệm thi hành kể từ ngày ký.",
+        "source_text": "chịu trách nhiệm thi hành Quyết định này kể từ ngày ký./."
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Điều 1 quy định hiệu lực sau 10 ngày kể từ ngày ký; Điều 3 quy định trách nhiệm thi hành kể từ ngày ký.",
+      "Quy chế được ban hành kèm theo nhưng không có nội dung trong nguồn được cung cấp."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_018",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Trần Công Chánh"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "33682"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Ban hành Quy chế phối hợp trong công tác tổ chức tiếp công dân, giải quyết khiếu nại, tố cáo trên địa bàn tỉnh Hậu Giang"
+  }
+}

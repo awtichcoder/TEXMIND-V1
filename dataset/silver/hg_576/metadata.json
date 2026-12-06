@@ -1,0 +1,37 @@
+{
+  "sample_id": "hg_576",
+  "source_id": "be0be770-630a-11f1-8316-dd737faedff8",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "rejected_quality",
+  "source_tokens": 1830,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": true,
+    "nested": false,
+    "dashes": true,
+    "issuer": "UBND Tỉnh Thái Nguyên"
+  },
+  "source_metadata": {
+    "title": "Quyết định Quy định chính sách ưu đãi (miễn, giảm) tiền thuê nhà cho các đối tượng ưu tiên trên địa bàn tỉnh Thái Nguyên",
+    "document_number": "39/2026/QĐ-UBND",
+    "issuing_date": "31/05/2026",
+    "issuer": "UBND Tỉnh Thái Nguyên"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_576.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 4474,
+  "rejected_reason": "sót dòng nguồn: \"Sonnk.T5.QĐ09\""
+}

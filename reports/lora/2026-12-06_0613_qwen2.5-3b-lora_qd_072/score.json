@@ -1,0 +1,146 @@
+{
+  "schema_valid": true,
+  "schema_errors": [],
+  "scoring_version": "2.1",
+  "scalar_accuracy": 1,
+  "article_headings": {
+    "expected": 5,
+    "actual": 5,
+    "matches": 5,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1
+  },
+  "legal_bases": {
+    "expected": 4,
+    "actual": 4,
+    "matches": 4,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1
+  },
+  "clauses": {
+    "expected": 8,
+    "actual": 8,
+    "matches": 8,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1
+  },
+  "recipients": {
+    "expected": 11,
+    "actual": 11,
+    "matches": 11,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1
+  },
+  "attachments": {
+    "expected": 1,
+    "actual": 1,
+    "matches": 1,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1
+  },
+  "overall_score": 1,
+  "strict_evaluation": {
+    "scalar_accuracy": 1,
+    "article_headings": {
+      "expected": 5,
+      "actual": 5,
+      "matches": 5,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "legal_bases": {
+      "expected": 4,
+      "actual": 4,
+      "matches": 4,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "clauses": {
+      "expected": 8,
+      "actual": 8,
+      "matches": 8,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "recipients": {
+      "expected": 11,
+      "actual": 11,
+      "matches": 11,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "attachments": {
+      "expected": 1,
+      "actual": 1,
+      "matches": 1,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "overall_score": 1
+  },
+  "tolerant_evaluation": {
+    "scalar_accuracy": 1,
+    "article_headings": {
+      "expected": 5,
+      "actual": 5,
+      "matches": 5,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "legal_bases": {
+      "expected": 4,
+      "actual": 4,
+      "matches": 4,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "clauses": {
+      "expected": 8,
+      "actual": 8,
+      "matches": 8,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "recipients": {
+      "expected": 11,
+      "actual": 11,
+      "matches": 11,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "attachments": {
+      "expected": 1,
+      "actual": 1,
+      "matches": 1,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "overall_score": 1
+  },
+  "diagnostics": {
+    "clause_count": {
+      "expected": 8,
+      "actual": 8,
+      "difference": 0
+    },
+    "heading_duplicated_as_clause": [],
+    "clause_number_mismatches": [],
+    "legal_basis_issues": []
+  },
+  "warnings": []
+}

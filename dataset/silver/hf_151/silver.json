@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_151",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "58949",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH NGHỆ AN",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "103/2003/QĐ.UB",
+    "issue_place": "Nghệ An",
+    "issue_date": "2003-12-08",
+    "issue_date_text": "Nghệ An, ngày 8 tháng 12 năm 2003"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH CỦA UBND TỈNH NGHỆ AN",
+    "subject": "V/v ban hành bảng giá các loại đất trên địa hàn huyện Diễn Châu"
+  },
+  "legal_bases": [
+    "- Căn cứ Luật tổ chức HĐND và UBND (sửa đổi) được Quốc hội thông qua ngày 21 tháng 6 năm 1994;",
+    "- Căn cứ Luật Đất đai ban hành ngày 14/7/1993; Luật sửa đổi, bổ sung một số điều của Luật Đất đai ngày 02/12/1998; Luật sửa đổi, bổ sung một số điều của Luật Đất đai ngày 29/6/2001;",
+    "- Căn cứ Nghị định số: 87/NĐ-CP ngày 17/8/1994 của Chính phủ về Quy định khung giá các loại đất;Quyết định số: 302/TTg ngày 13/5/1996 của Thủ tướng Chính phủ Về điều chỉnh Hệ số (K) trong khung giá đất ban hành theo Nghị định số 87/CP và Nghị định số: 17/1998/NĐ.CP ngày 21/3/1998 của Chính phủ V/v sửa đổi, bổ sung khoản 2, điều 4 của Nghị định 87/CP;",
+    "- Căn cứ Thông tư số: 94 TT/LB ngày 11/ 11/1994 của Liên bộ Tài chính, Bộ Xây dựng, Tổng cục Địa chính, Ban Vật giá Chính phủ;",
+    "- Căn cứ mức thuế nông nghiệp hiện hành;",
+    "- Xét Tờ trình số: 4015/TT-TC. VG ngày 19/11/2003 V/v Xin phê duyệt bảng giá các loại đất trên địa bàn huyện Diễn Châu;"
+  ],
+  "enactment": "QUYẾT ĐỊNH",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Ban hành kèm theo Quyết định này bảng giá chi tiết các loại đất của 39 xã, thị trấn trên địa bàn huyện Diễn Châu (Thị trấn Diễn Châu, các xã: Diễn Lâm, Diễn Đoài, Diễn Trường, Diễn Hoàng, Diễn Hùng, Diễn Yên, Diễn Mỹ, Diễn Hải, Diễn Phong, Diễn Hồng, Diễn Tháp, Diễn Kỷ, Diễn Vạn, Diễn Kim, Diễn Bích, Diễn Ngọc, Diễn Hoa, Diễn Hạnh, Diễn Xuân, Diễn Liên, Diễn Đồng, Diễn Thái, Diễn Nguyên, Diễn Quảng, Diễn Phúc, Diễn Thành, Diễn Thịnh, Diễn Tân, Diễn Cát, Diễn Bình, Diễn Minh, Diễn Thắng, Diễn Lợi, Diễn Thọ, Diễn Lộc, Diễn An, Diễn Trung, Diễn Phú), bao gồm: Bảng giá đất đô thị; Đất ven đô thị và trục đường giao thông chính, khu thương mại; Đất khu dân cư ỏ nông thôn; Đất trồng cây hàng năm và đất có mặt nước nuôi trồng thủy sản; đất trồng cây lâu năm và đất lâm nghiệp.",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Bảng giá đất này dùng để:"
+        },
+        {
+          "number": "1",
+          "text": "Tính thuế chuyển quyền sử dụng đất."
+        },
+        {
+          "number": "2",
+          "text": "Thu tiền sử đụng đất khi Nhà nước giao đất."
+        },
+        {
+          "number": "3",
+          "text": "Tính tiền sử dụng đất khi Nhà nước cho thuê đất."
+        },
+        {
+          "number": "4",
+          "text": "Tính giá trị tài sản khi Nhà nước giao đất."
+        },
+        {
+          "number": "5",
+          "text": "Bồi thường thiệt hại về đất khi Nhà nước thu hồi đất."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": null,
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Việc áp giá theo bảng giá các loại đất: Căn cứ loại đường, vị trí, loại đất, hạng đất, tờ bản đồ, số thửa theo địa bàn của từng xã để xác định. Nếu lô thửa nào mới quy hoạch hoặc chưa có giá thì trình UBND Tỉnh phê duyệt."
+        },
+        {
+          "number": "2",
+          "text": "Phạm vi và điều kiện áp dụng bảng giá đất: - Đất được chuyển quyền phải cùng mục đích sử dụng nhưng trước khi chuyển quyền chưa có đầu tư xây dựng làm thay đổi kết cấu hạ tầng; không thuộc khu đất giao theo hình thức đấu giá; không nằm trong vùng thương mại, khu du lịch, khu công nghiệp mới hình thành sau thời gian ban hành bảng giá."
+        },
+        {
+          "number": "3",
+          "text": "Trong quá trình thực hiện nếu giá đất trên thị trường biến động trên 20% hoặc thay đổi do có khu công nghiệp, khu thương mại, khu du lịch, có đầu tư xây dựng mới cơ sở hạ tầng hoặc lô thửa được quy hoạch chi tiết để xây dựng khu dân cư, UBND huyện Diễn Châu kiểm tra, đề xuất để sở Tài chính chủ trì cùng với các ngành liên quan thẩm định trình UBND tỉnh quyết định điều chỉnh lại bảng giá cho phù hợp."
+        },
+        {
+          "number": "4",
+          "text": "Đối với các lô đất thực hiện giao đất theo hình thức đấu giá không áp dụng bảng giá này."
+        },
+        {
+          "number": "5",
+          "text": "Giao Sở Tài chính phối hợp với sở Địa chính và các Sở, Ban, Ngành có liên quan hướng dẫn và triển khai thực hiện Quyết định này."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Quyết định có hiệu lực thi hành sau 15 ngày kể từ ngày ký.",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Các ông: Chánh Văn phòng HĐND và UBND tỉnh; Giám đốc các sở: Tài Chính, Tài nguyên và Môi trường, Xây dựng; Cục trưởng Cục Thuế; Giám đốc Kho bạc Nghệ An; Thủ trưởng các Sở, Ban, Ngành có liên quan; Chủ tịch UBDN huyện Diễn Châu; Chủ tịch UBND các xã, thị trấn trên địa bàn huyện Diễn Châu chịu trách nhiệm thi hành quyết định này."
+        }
+      ],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [
+    {
+      "id": "attachment_1",
+      "title": "bảng giá chi tiết các loại đất của 39 xã, thị trấn trên địa bàn huyện Diễn Châu",
+      "source_reference": "Điều 1",
+      "included_in_source": false
+    }
+  ],
+  "recipients": [],
+  "signature": {
+    "authority": "TM/UBND TỈNH NGHỆ AN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "NGUYỄN ĐÌNH CHI"
+  },
+  "legal_effect": {
+    "effective_from": "2003-12-23",
+    "supersedes": [],
+    "review_note": "Kết quả trích xuất chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 8 tháng 12 năm 2003",
+        "normalized_text": "2003-12-08",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601."
+      },
+      {
+        "source_text": "Quyết định có hiệu lực thi hành sau 15 ngày kể từ ngày ký.",
+        "normalized_text": "2003-12-23",
+        "reason": "Tính ngày hiệu lực bằng cách cộng 15 ngày vào ngày ký 2003-12-08."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "địa hàn",
+        "note": "Nghi lỗi gõ hoặc OCR trong trích yếu; giữ nguyên nguồn."
+      },
+      {
+        "source_text": "Đất khu dân cư ỏ nông thôn",
+        "note": "Nghi lỗi gõ hoặc OCR ở chữ 'ỏ'; giữ nguyên nguồn."
+      },
+      {
+        "source_text": "Thu tiền sử đụng đất khi Nhà nước giao đất.",
+        "note": "Nghi lỗi gõ hoặc OCR ở chữ 'đụng'; giữ nguyên nguồn."
+      },
+      {
+        "source_text": "Chủ tịch UBDN huyện Diễn Châu",
+        "note": "Nghi lỗi đảo ký tự trong 'UBDN'; giữ nguyên nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn có các chỗ nghi lỗi gõ hoặc OCR: 'địa hàn', 'Đất khu dân cư ỏ nông thôn', 'sử đụng' và 'UBDN'; đã giữ nguyên văn và ghi nhận trong provenance.source_anomalies.",
+      "Bảng giá được ban hành kèm theo tại Điều 1 không có nội dung trong nguồn được cung cấp.",
+      "Ngày hiệu lực 2003-12-23 được tính từ ngày ký và thời hạn 15 ngày tại Điều 3, không phải ngày được ghi trực tiếp trong nguồn."
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_121",
+  "source_id": "7254",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1262,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": true,
+    "issuer": "Bộ Công nghiệp"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 15/1999/QĐ-BCN Về việc chuyển Khách sạn Kỳ Đồng thuộc Công ty Kim khí Hải Phòng thành Công ty cổ phần Thương mại Hải Phòng",
+    "document_number": "15/1999/QĐ-BCN",
+    "issuing_date": "06/04/1999",
+    "issuer": "Bộ Công nghiệp"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_121.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 3349
+}

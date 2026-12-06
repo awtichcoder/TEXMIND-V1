@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_059",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "83203",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH VĨNH PHÚC",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "03/2006/QĐ-UBND",
+    "issue_place": "Vĩnh Phúc",
+    "issue_date": "2006-01-12",
+    "issue_date_text": "Vĩnh Phúc, ngày 12 tháng 01 năm 2006"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Thành lập Trung tâm pháp y tỉnh Vĩnh Phúc"
+  },
+  "legal_bases": [
+    "Căn cứ Luật tổ chức HĐND và UBND ngày 26/11/2003;",
+    "Căn cứ Pháp lệnh giám định tư pháp năm 2004;",
+    "Căn cứ Nghị định số 67/2005/NĐ-CP ngày 19/5/2005 của Chính phủ quy định chi tiết thi hành một số điều của Pháp lệnh giám định tư pháp;",
+    "Xét đề nghị của Giám đốc Sở Nội vụ tại Tờ trình số 253/TTr-SNV ngày 29/12/2005,"
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Thành lập Trung tâm pháp y tỉnh Vĩnh Phúc.",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Trung tâm pháp y Vĩnh Phúc là đơn vị sự nghiệp có thu, trực thuộc Sở Y tế tỉnh Vĩnh Phúc. Trung tâm có tư cách pháp nhân, có con dấu riêng và được mở tài khoản tại Kho bạc Nhà nước;"
+        },
+        {
+          "number": null,
+          "text": "Trụ sở của Trung tâm đặt trong khuôn viên Bệnh viện Đa khoa tỉnh Vĩnh Phúc."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Chức năng, nhiệm vụ của Trung tâm:",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Thực hiện giám định pháp y theo quy định của pháp lệnh giám định tư pháp năm 2004, Nghị định số 67/2005/NĐ-CP ngày 19/5/2005 của Chính phủ quy định chi tiết thi hành một số điều của Pháp lệnh giám định tư pháp và pháp luật tố tụng có liên quan;"
+        },
+        {
+          "number": "2",
+          "text": "Nghiên cứu khoa học về giám định pháp y."
+        },
+        {
+          "number": "3",
+          "text": "Quản lý cán bộ, viên chức, nhân viên và cơ sở vật chất của Trung tâm theo quy định;"
+        },
+        {
+          "number": "4",
+          "text": "Báo cáo Sở Y tế, Sở Tư pháp về tổ chức, hoạt động giám định pháp y của Trung tâm."
+        },
+        {
+          "number": "5",
+          "text": "Thực hiện các nhiệm vụ khác theo quy định của pháp luật."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Cơ cấu tổ chức của Trung tâm:",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Lãnh đạo Trung tâm gồm: Giám đốc, từ 01 đến 02 Phó Giám đốc, Giám đốc Trung tâm phụ trách chung và chịu trách nhiệm về toàn bộ hoạt đông của Trung tâm trước Giám đốc Sở Y tế và trước pháp luật, Phó Giám đốc là người giúp việc Giám đốc, Phụ trách một hoặc một số lĩnh vực công tác do Giám đốc Trung tâm phân công và chịu trách nhiệm trước Giám đốc, trước pháp luật về lĩnh vực công tác được giao.",
+          "children": [
+            {
+              "number": null,
+              "text": "Việc bổ nhiệm, miễn nhiệm, từ chức, khen thưởng, kỷ luật Giám đốc và Phó Giám đốc trung tâm thực hiện theo quy định hiện hành,"
+            }
+          ]
+        },
+        {
+          "number": "2",
+          "text": "Bộ phận giúp việc, gồm:",
+          "children": [
+            {
+              "number": "-",
+              "text": "Phòng Kế hoạch - Tài chính."
+            },
+            {
+              "number": "-",
+              "text": "Phòng Tổ chức - hành chính."
+            },
+            {
+              "number": "-",
+              "text": "Khoa giám định pháp y tổng hợp."
+            },
+            {
+              "number": "-",
+              "text": "Khoa xét nghiệm và phương tiện cận lâm sàng để phục vụ công việc giám định."
+            }
+          ]
+        },
+        {
+          "number": "3",
+          "text": "Biên chế của Trung tâm trong tổng biên chế được Chủ tịch UBND tỉnh giao cho Sở Y tế theo kế hoạch chung."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 4,
+      "heading": "Kinh phí, cơ sở vật chất và trang thiết bị, phương tiện phục vụ hoạt động của Trung tâm được lấy từ ngân sách hàng năm của Sở Y tế và các nguồn thu hợp pháp từ hoạt động giám định pháp y theo quy định của pháp luật.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 5,
+      "heading": "Quyết định này có hiệu lực sau 10 ngày kể từ ngày ký và thay thế khoản 1, điều 1 Quyết định số 315/QĐ-CT ngày 04/4/1997 của Chủ tịch UBND tỉnh về thành lập tổ chức giám định pháp y.",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Chánh Văn phòng UBND tỉnh, Giám đốc các sở: Y tế, Tư pháp, Nội vụ, Tài chính; thủ trưởng các cơ quan có liên quan căn cứ Quyết định thi hành./."
+        }
+      ],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Nguyễn Ngọc Phi"
+  },
+  "legal_effect": {
+    "effective_from": "2006-01-22",
+    "supersedes": [],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 12 tháng 01 năm 2006",
+        "normalized_text": "2006-01-12",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      },
+      {
+        "source_text": "sau 10 ngày kể từ ngày ký",
+        "normalized_text": "2006-01-22",
+        "reason": "Chuẩn hóa ngày có hiệu lực sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "toàn bộ hoạt đông của Trung tâm",
+        "note": "Nghi lỗi gõ 'hoạt đông' (hoạt động); giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "thực hiện theo quy định hiện hành,",
+        "note": "Đoạn kết thúc bằng dấu phẩy; giữ nguyên theo nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn có lỗi gõ nghi ngờ 'hoạt đông'.",
+      "Quyết định chỉ thay thế khoản 1, điều 1 của Quyết định số 315/QĐ-CT (không thay thế toàn bộ) nên không ghi vào supersedes.",
+      "Ngày có hiệu lực tính bằng ngày ký cộng 10 ngày."
+    ]
+  }
+}

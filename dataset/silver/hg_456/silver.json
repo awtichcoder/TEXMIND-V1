@@ -1,0 +1,117 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Ban hành kèm theo Quyết định này quy định định mức kinh tế - kỹ thuật điều tra, đánh giá đất đai trên địa bàn tỉnh Khánh Hòa.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày 25 tháng 6 năm 2025.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc các sở, ban, ngành cấp tỉnh; các tổ chức, cá nhân, đơn vị, địa phương có liên chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "attachment_1",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "quy định định mức kinh tế - kỹ thuật điều tra, đánh giá đất đai trên địa bàn tỉnh Khánh Hòa"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "Ủy ban nhân dân ban hành Quyết định quy định về định mức kinh tế - kỹ thuật điều tra, đánh giá đất đai trên địa bàn tỉnh Khánh Hoà.",
+  "header": {
+    "document_number": "36/2025/QĐ-UBND",
+    "issue_date": "2025-06-25",
+    "issue_date_text": "Khánh Hòa, ngày 25 tháng 6 năm 2025",
+    "issue_place": "Khánh Hòa",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH KHÁNH HOÀ",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 16 tháng 6 năm 2025;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 19 tháng 02 năm 2025;",
+    "Căn cứ Luật Đất đai ngày 18 tháng 01 năm 2024;",
+    "Căn cứ Luật sửa đổi, bổ sung một số điều của Luật Đất đai số 31/2024/QH15, Luật Nhà ở số 27/2023/QH15, Luật Kinh doanh bất động sản số 29/2023/QH15 và Luật Các tổ chức tín dụng số 32/2024/QH15 ngày 29 tháng 6 năm 2024;",
+    "Căn cứ Nghị định số 32/2019/NĐ-CP ngày 10 tháng 4 năm 2019 của Chính phủ quy định giao nhiệm vụ, đặt hàng hoặc đấu thầu cung cấp sản phẩm, dịch vụ công sử dụng ngân sách nhà nước từ nguồn kinh phí chi thường xuyên;",
+    "Căn cứ Nghị định số 101/2024/NĐ-CP ngày 29 tháng 7 năm 2024 của Chính phủ quy định về điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất và Hệ thống thông tin đất đai;",
+    "Căn cứ Nghị định số 78/2025/NĐ-CP ngày 01 tháng 4 năm 2021 của Chính phủ Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Ban hành văn bản quy phạm pháp luật;",
+    "Thông tư số 16/2021/TT-BTNMT ngày 27 tháng 9 năm 2021 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định xây dựng định mức kinh tế - kỹ thuật thuộc phạm vi quản lý nhà nước của Bộ Tài nguyên và Môi trường;",
+    "Căn cứ Thông tư số 11/2024/TT-BTNMT ngày 31 tháng 7 năm 2024 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định kỹ thuật điều tra, đánh giá đất đai; kỹ thuật bảo vệ, cải tạo, phục hồi đất;",
+    "Theo đề nghị của Giám đốc Sở Nông nghiệp và Môi trường tại Tờ trình số 291/TTr-SNNMT ngày 13 tháng 6 năm 2025 và Công văn số 4563/SNNMT-KHTC ngày 19/6/2025;"
+  ],
+  "legal_effect": {
+    "effective_from": "2025-06-25",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2025-06-25",
+        "reason": "Chuyển ngày ban hành và ngày có hiệu lực sang định dạng ISO 8601.",
+        "source_text": "ngày 25 tháng 6 năm 2025"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Năm trong số hiệu là 2025 nhưng ngày được ghi thuộc năm 2021; giữ nguyên nguồn.",
+        "source_text": "Nghị định số 78/2025/NĐ-CP ngày 01 tháng 4 năm 2021"
+      },
+      {
+        "note": "Cụm từ có dấu hiệu thiếu chữ; giữ nguyên nguồn.",
+        "source_text": "các tổ chức, cá nhân, đơn vị, địa phương có liên chịu trách nhiệm"
+      },
+      {
+        "note": "Căn cứ này không mở đầu bằng cụm 'Căn cứ'; giữ nguyên nguồn.",
+        "source_text": "Thông tư số 16/2021/TT-BTNMT ngày 27 tháng 9 năm 2021"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nghị định số 78/2025/NĐ-CP được ghi ngày 01 tháng 4 năm 2021; có dấu hiệu không nhất quán về năm.",
+      "Điều 3 có cụm 'có liên chịu trách nhiệm' nghi thiếu chữ; đã giữ nguyên.",
+      "Dòng căn cứ Thông tư số 16/2021/TT-BTNMT không có cụm mở đầu 'Căn cứ'.",
+      "Quy định ban hành kèm theo được nhắc tại Điều 1 nhưng không có nội dung trong nguồn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_456",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Lê Hữu Hoàng"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "179176"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Ban hành quy định về định mức kinh tế - kỹ thuật điều tra, đánh giá đất đai trên địa bàn tỉnh Khánh Hoà"
+  }
+}

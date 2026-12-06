@@ -1,0 +1,117 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Bãi bỏ toàn bộ Quyết định số 24/2023/QĐ-UBND ngày 27/11/2023 của UBND tỉnh về việc ban hành Quy chế tổ chức và hoạt động của Trung tâm Văn hóa - Thể thao cấp xã; Nhà văn hóa - Khu thể thao thôn, làng, khu phố trên địa bàn tỉnh Bắc Ninh.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Quyết định này có hiệu lực kể từ ngày 07 tháng 4 năm 2025."
+        },
+        {
+          "children": [],
+          "number": null,
+          "text": "Thủ trưởng các cơ quan: Văn phòng UBND tỉnh; các Sở, ban, ngành cấp tỉnh; Chủ tịch UBND các huyện, thị xã, thành phố; Thủ trưởng các cơ quan liên quan chịu trách nhiệm thi hành Quyết định này./."
+        }
+      ],
+      "heading": "Điều khoản thi hành",
+      "number": 2,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "23/2025/QĐ-UBND",
+    "issue_date": "2025-03-27",
+    "issue_date_text": "Bắc Ninh, ngày 27 tháng 3 năm 2025",
+    "issue_place": "Bắc Ninh",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH BẮC NINH",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương năm 2025;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật năm 2015;",
+    "Căn cứ Luật sửa đổi, bổ sung một số điều của Luật ban hành văn bản quy phạm pháp luật năm 2020;",
+    "Căn cứ Nghị định số 34/2016/NĐ-CP ngày 14/5/2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật (Nghị định số 34/2016/NĐ-CP );",
+    "Căn cứ Nghị định số 154/2020/NĐ-CP ngày 31/12/2020 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 34/2015/NĐ- CP;",
+    "Căn cứ Thông tư số 09/2024/TT-BVHTTDL ngày 22/10/2024 của Bộ Văn hoá, Thể thao và Du lịch về việc bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch ban hành, liên tịch ban hành;",
+    "Xét đề nghị của Giám đốc Sở Văn hoá, Thể thao và Du lịch tại Tờ trình số 332/TTr-SVHTTDL ngày 24/02/2025."
+  ],
+  "legal_effect": {
+    "effective_from": "2025-04-07",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 24/2023/QĐ-UBND ngày 27/11/2023 của UBND tỉnh về việc ban hành Quy chế tổ chức và hoạt động của Trung tâm Văn hóa - Thể thao cấp xã; Nhà văn hóa - Khu thể thao thôn, làng, khu phố trên địa bàn tỉnh Bắc Ninh"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2025-03-27",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "Bắc Ninh, ngày 27 tháng 3 năm 2025"
+      },
+      {
+        "normalized_text": "2025-04-07",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "ngày 07 tháng 4 năm 2025"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Nghi lỗi khoảng trắng trong tên loại văn bản; giữ nguyên nguồn.",
+        "source_text": "QUY ẾT ĐỊNH"
+      },
+      {
+        "note": "Nghi lỗi khoảng trắng trong từ; giữ nguyên nguồn.",
+        "source_text": "l àng, khu phố trên địa bàn tỉnh Bắc Ninh"
+      },
+      {
+        "note": "Số hiệu 34/2015/NĐ- CP không thống nhất với số hiệu 34/2016/NĐ-CP tại căn cứ trước; giữ nguyên nguồn, chưa xác minh.",
+        "source_text": "Căn cứ Nghị định số 154/2020/NĐ-CP ngày 31/12/2020 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 34/2015/NĐ- CP;"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nghi lỗi khoảng trắng tại 'QUY ẾT ĐỊNH' và 'l àng'; đã giữ nguyên nguồn.",
+      "Số hiệu '34/2015/NĐ- CP' không thống nhất với '34/2016/NĐ-CP' tại căn cứ trước; đã giữ nguyên nguồn, chưa xác minh."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_161",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Lê Xuân Lợi"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "176551"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUY ẾT ĐỊNH",
+    "subject": "Bãi bỏ Quyết định số 24/2023/QĐ-UBND ngày 27/11/2023 của UBND tỉnh về việc ban hành Quy chế tổ chức và hoạt động của Trung tâm Văn hóa - Thể thao cấp xã; Nhà văn hóa - Khu thể thao thôn, l àng, khu phố trên địa bàn tỉnh Bắc Ninh"
+  }
+}

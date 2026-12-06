@@ -1,0 +1,178 @@
+{
+  "schema_valid": false,
+  "schema_errors": [
+    "$.articles[4].clauses[0].text: thiếu trường bắt buộc",
+    "$.articles[4].clauses[1].text: thiếu trường bắt buộc"
+  ],
+  "scoring_version": "2.1",
+  "scalar_accuracy": 1,
+  "article_headings": {
+    "expected": 6,
+    "actual": 6,
+    "matches": 6,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1
+  },
+  "legal_bases": {
+    "expected": 3,
+    "actual": 3,
+    "matches": 3,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1
+  },
+  "clauses": {
+    "expected": 19,
+    "actual": 6,
+    "matches": 1,
+    "precision": 0.16666666666666666,
+    "recall": 0.05263157894736842,
+    "f1": 0.08
+  },
+  "recipients": {
+    "expected": 0,
+    "actual": 0,
+    "matches": 0,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1
+  },
+  "attachments": {
+    "expected": 0,
+    "actual": 0,
+    "matches": 0,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1
+  },
+  "overall_score": 0.8466666666666667,
+  "strict_evaluation": {
+    "scalar_accuracy": 1,
+    "article_headings": {
+      "expected": 6,
+      "actual": 6,
+      "matches": 6,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "legal_bases": {
+      "expected": 3,
+      "actual": 3,
+      "matches": 3,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "clauses": {
+      "expected": 19,
+      "actual": 6,
+      "matches": 1,
+      "precision": 0.16666666666666666,
+      "recall": 0.05263157894736842,
+      "f1": 0.08
+    },
+    "recipients": {
+      "expected": 0,
+      "actual": 0,
+      "matches": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "attachments": {
+      "expected": 0,
+      "actual": 0,
+      "matches": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "overall_score": 0.8466666666666667
+  },
+  "tolerant_evaluation": {
+    "scalar_accuracy": 1,
+    "article_headings": {
+      "expected": 6,
+      "actual": 6,
+      "matches": 6,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "legal_bases": {
+      "expected": 3,
+      "actual": 3,
+      "matches": 3,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "clauses": {
+      "expected": 19,
+      "actual": 6,
+      "matches": 1,
+      "precision": 0.16666666666666666,
+      "recall": 0.05263157894736842,
+      "f1": 0.08
+    },
+    "recipients": {
+      "expected": 0,
+      "actual": 0,
+      "matches": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "attachments": {
+      "expected": 0,
+      "actual": 0,
+      "matches": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "overall_score": 0.8466666666666667
+  },
+  "diagnostics": {
+    "clause_count": {
+      "expected": 19,
+      "actual": 6,
+      "difference": -13
+    },
+    "heading_duplicated_as_clause": [],
+    "clause_number_mismatches": [
+      {
+        "path": "Điều 1 / #2",
+        "expected_number": "2",
+        "actual_number": "-"
+      },
+      {
+        "path": "Điều 1 / #3",
+        "expected_number": "3",
+        "actual_number": "-"
+      },
+      {
+        "path": "Điều 4 / #1",
+        "expected_number": "-",
+        "actual_number": null
+      }
+    ],
+    "legal_basis_issues": []
+  },
+  "warnings": [
+    {
+      "code": "clause_number_mismatch",
+      "count": 3,
+      "message": "Có khoản/điểm được gán số khác với nguồn."
+    },
+    {
+      "code": "clause_count_mismatch",
+      "count": 13,
+      "expected": 19,
+      "actual": 6,
+      "message": "Số khoản/điểm dự đoán khác dữ liệu chuẩn."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Bãi bỏ Quyết định số 03/2013/QĐ-UBND ngày 16 tháng 9 năm 2013 của Ủy ban nhân dân huyện về ban hành Quy chế tổ chức và hoạt động của Trung tâm Văn hóa huyện Cần Giờ.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực kể từ ngày 16 tháng 02 năm 2018.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng Hội đồng nhân dân và Ủy ban nhân dân huyện, Trưởng phòng Tư pháp, Trưởng phòng Nội vụ, Giám đốc Trung tâm Văn hóa huyện, Thủ trưởng các phòng, ban chuyên môn, Chủ tịch Ủy ban nhân dân các xã, thị trấn và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "02/2018/QĐ-UBND",
+    "issue_date": "2018-02-09",
+    "issue_date_text": "Cần Giờ, ngày 9 tháng 2 năm 2018",
+    "issue_place": "Cần Giờ",
+    "issuer": "ỦY BAN NHÂN DÂN HUYỆN CẦN GIỜ",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015;",
+    "Căn cứ Luật Ban hành văn bản qu y phạm pháp luật ngày 22 tháng 6 năm 2015;",
+    "Căn cứ Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật;",
+    "Theo đề nghị của Trưởng phòng Tư pháp tại Tờ trình số 86/TTr-TP ngày 24 tháng 01 năm 2018."
+  ],
+  "legal_effect": {
+    "effective_from": "2018-02-16",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 03/2013/QĐ-UBND ngày 16 tháng 9 năm 2013 của Ủy ban nhân dân huyện về ban hành Quy chế tổ chức và hoạt động của Trung tâm Văn hóa huyện Cần Giờ"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2018-02-09",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "ngày 9 tháng 2 năm 2018"
+      },
+      {
+        "normalized_text": "2018-02-16",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601.",
+        "source_text": "ngày 16 tháng 02 năm 2018"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Nghi lỗi gõ hoặc OCR ở cụm 'qu y'; giữ nguyên văn nguồn.",
+        "source_text": "Căn cứ Luật Ban hành văn bản qu y phạm pháp luật ngày 22 tháng 6 năm 2015;"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn có cụm 'qu y' nghi lỗi gõ hoặc OCR; đã giữ nguyên."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_169",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Lê Minh Dũng"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "141313"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc bãi bỏ văn bản"
+  }
+}

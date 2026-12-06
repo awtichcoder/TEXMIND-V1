@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_091",
+  "source_id": "184472",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1926,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": true,
+    "dashes": false,
+    "issuer": "UBND Tỉnh Phú Thọ"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 118/2025/QĐ-UBND Quy định các tiêu chí xác định công trình, dự án trên địa bàn tỉnh Phú Thọ theo điểm d khoản 1 Điều 2 Nghị quyết số 66.4/2025/NQ-CP được áp dụng cơ chế, chính sách đặc thù nhằm tháo gỡ khó khăn trong triển khai Luật Địa chất và Khoáng sản",
+    "document_number": "118/2025/QĐ-UBND",
+    "issuing_date": "02/12/2025",
+    "issuer": "UBND Tỉnh Phú Thọ"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_091.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 4666
+}

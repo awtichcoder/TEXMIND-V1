@@ -1,0 +1,38 @@
+{
+  "sample_id": "hf_240",
+  "source_id": "c2b724b0-6b89-11f1-9fe2-39de0fd69996",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 911,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": true,
+    "nested": false,
+    "dashes": true,
+    "issuer": "UBND Tỉnh An Giang"
+  },
+  "source_metadata": {
+    "title": "Bãi bỏ các Quyết định ban hành Quy chế hoạt động của Hệ thống thông tin giải quyết thủ tục hành chính tỉnh An Giang",
+    "document_number": "32/2026/QĐ-UBND",
+    "issuing_date": "21/05/2026",
+    "issuer": "UBND Tỉnh An Giang"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_2/clean_text/hf_240.txt"
+  },
+  "extracted_by": "claude-opus-5-5 (Claude Code)",
+  "extracted_on": "2026-11-24",
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2585
+}

@@ -34,7 +34,7 @@ export function buildNotebook() {
 - Test = 5 văn bản mới (qd_042, qd_096, qd_035, qd_022, qd_072). Gold của chúng do **Claude (AI) duyệt, chưa có người duyệt** → điểm chỉ mang tính tham khảo.
 - Gold test được làm từ output của gpt-6.1-sol, nên điểm của LoRA đo "giống gpt-6.1-sol đã sửa đến đâu", không phải đo đúng/sai tuyệt đối.
 
-**Thời gian dự kiến trên T4:** cài thư viện ~5 phút, train ~10–30 phút (tùy số mẫu), sinh 5 dự đoán ~15–25 phút.
+**Thời gian dự kiến trên T4:** cài thư viện ~5 phút, train 259 mẫu: 1.5B ~19 phút, 3B ~40 phút (đo 06/12/2026); sinh 5 dự đoán: 3B ~5 phút.
 
 Chạy lần lượt từng ô từ trên xuống (Shift + Enter).`),
     md(String.raw`## Bước 1 – Bật GPU và kiểm tra
@@ -99,12 +99,12 @@ print("Mẫu test (chỉ văn bản nguồn):", [t["sample_id"] for t in test_in
 assert all(len(t["messages"]) == 2 for t in test_inputs), "test_inputs không được chứa đáp án"`),
     md(String.raw`## Bước 5 – Nạp mô hình 4-bit
 
-- ` + "`MODEL_NAME`" + `: mặc định Qwen2.5 **1.5B** (an toàn cho T4). Muốn thử **3B** thì đổi sang dòng có chữ 3B (chậm hơn, dễ hết bộ nhớ hơn).
+- ` + "`MODEL_NAME`" + `: mặc định Qwen2.5 **3B** (06/12/2026: vừa T4, điểm test TB 0,91). Bản **1.5B** nhanh hơn nhưng hay lặp vô hạn ở văn bản dài (TB 0,52).
 - ` + "`MAX_SEQ_LEN`" + `: độ dài tối đa (tính bằng token) của một mẫu = văn bản nguồn + JSON đáp án. JSON TexMind khá dài nên đặt 8192.`),
     code(String.raw`from unsloth import FastLanguageModel
 
-MODEL_NAME = "unsloth/Qwen2.5-1.5B-Instruct-bnb-4bit"
-# MODEL_NAME = "unsloth/Qwen2.5-3B-Instruct-bnb-4bit"   # thử 3B: bỏ dấu # ở đầu dòng này
+# MODEL_NAME = "unsloth/Qwen2.5-1.5B-Instruct-bnb-4bit"   # thử 1.5B: bỏ dấu # ở đầu dòng này, thêm # vào dòng 3B
+MODEL_NAME = "unsloth/Qwen2.5-3B-Instruct-bnb-4bit"
 MAX_SEQ_LEN = 8192
 
 model, tokenizer = FastLanguageModel.from_pretrained(
@@ -238,10 +238,20 @@ tokenizer.save_pretrained("lora_adapter")
 !zip -q -r texmind_lora_results.zip runs_colab predictions_*.jsonl lora_adapter
 from google.colab import files
 files.download("texmind_lora_results.zip")`),
+    md(String.raw`### Bước 12b – Nếu chạy notebook trong VS Code (extension Colab)
+
+` + "`files.download`" + ` không tải được file về máy khi chạy trong VS Code. Ô dưới in đuôi từng dự đoán (để xem có bị cắt cụt/lặp không) và in kết quả nhỏ (` + "`runs_colab/`" + ` + ` + "`predictions_lora.jsonl`" + `, **không gồm adapter**) thành một dòng base64 giữa ` + "`B64START`…`B64END`" + `. Lưu notebook (Ctrl+S) rồi giải mã dòng đó trên máy để lấy kết quả.`),
+    code(String.raw`import base64, subprocess
+for r in read_jsonl("predictions_lora.jsonl"):
+    n = len(tokenizer(r["output"]).input_ids)
+    print(r["sample_id"], "| số token:", n, "| đuôi:", repr(r["output"][-300:]))
+subprocess.run("zip -q -r small_results.zip runs_colab predictions_lora.jsonl", shell=True, check=True)
+print("B64START" + base64.b64encode(open("small_results.zip", "rb").read()).decode() + "B64END")`),
     md(String.raw`## Đọc kết quả thế nào?
 
 - **strict**: so chặt từng chữ; **tolerant**: bỏ qua khác biệt định dạng nhỏ. Thang 0–1.
-- Mô hình 1.5B sau ít mẫu train thường **chưa** đạt như gpt-6.1-sol. Mục tiêu đợt này là **học quy trình** train → sinh → chấm, không phải thay thế gpt-6.1-sol.
+- Kết quả 06/12/2026 (259 mẫu train): 1.5B TB 0,52 (2 mẫu dài lặp vô hạn → JSON hỏng); 3B TB 0,91, điểm yếu là chia khoản/điểm trong điều.
+- Mô hình nhỏ sau ít mẫu train thường **chưa** đạt như gpt-6.1-sol. Mục tiêu đợt này là **học quy trình** train → sinh → chấm, không phải thay thế gpt-6.1-sol.
 - Lỗi hay gặp: JSON bị cắt cụt (tăng ` + "`MAX_NEW_TOKENS`" + `), thiếu khoản/điểm, sai cấp lồng nhau, tự sửa câu chữ nguồn.
 - Silver chưa ai duyệt nên có thể dạy mô hình cả lỗi của gpt-6.1-sol; gold test do AI duyệt nên điểm chỉ để tham khảo.`),
   ];

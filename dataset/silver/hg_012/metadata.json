@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_012",
+  "source_id": "187648",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 975,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND Thành phố Huế"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 19/2026/QĐ-UBND Phân cấp thẩm quyền cho Sở Nội vụ thực hiện việc cấp, cấp lại, gia hạn, thu hồi giấy phép lao động và giấy xác nhận không thuộc diện cấp giấy phép lao động đối với người lao động nước ngoài làm việc trên địa bàn thành phố Huế",
+    "document_number": "19/2026/QĐ-UBND",
+    "issuing_date": "31/03/2026",
+    "issuer": "UBND Thành phố Huế"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_012.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2741
+}

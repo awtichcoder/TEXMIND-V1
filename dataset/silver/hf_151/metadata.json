@@ -1,0 +1,37 @@
+{
+  "sample_id": "hf_151",
+  "source_id": "58949",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "rejected_quality",
+  "source_tokens": 1346,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": true,
+    "issuer": "UBND Tỉnh Nghệ An"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 103/2003/QĐ.UB V/v ban hành bảng giá các loại đất trên địa hàn huyện Diễn Châu",
+    "document_number": "103/2003/QĐ.UB",
+    "issuing_date": "08/12/2003",
+    "issuer": "UBND Tỉnh Nghệ An"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_2/clean_text/hf_151.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 3622,
+  "rejected_reason": "sót dòng nguồn: \"Điều 2\" | số điều 3 ≠ nguồn 2"
+}

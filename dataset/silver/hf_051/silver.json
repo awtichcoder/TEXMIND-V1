@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_051",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "161773",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH AN GIANG",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "29/2023/QĐ-UBND",
+    "issue_place": "An Giang",
+    "issue_date": "2023-07-12",
+    "issue_date_text": "An Giang, ngày 12 tháng 7 năm 2023"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Bãi bỏ Quyết định số 76/2017 /QĐ-UBND ngày 02 tháng 1 1 năm 201 7 của Ủy ban nhân dân tỉnh ban hành Quy chế xây dựng và ban hành văn bản quy phạm pháp luật trên địa bàn tỉnh An Giang"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015; Luật Sửa đổi, bổ sung một số điều của Luật Tổ chức chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015; Luật Sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật ngày 18 tháng 6 năm 2020;",
+    "Căn cứ Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật ; Nghị định số 154/2020/NĐ-CP ngày 31 tháng 12 năm 2020 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật;",
+    "Theo đề nghị của Giám đốc Sở Tư pháp tại Tờ trình số 90 /TTr-ST P ngày 14 tháng 6 năm 20 23 ."
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Bãi bỏ toàn bộ Quyết định số 76/2017/QĐ-UBND ngày 02 tháng 11 năm 2017 của Ủy ban nhân dân tỉnh ban hành Quy chế xây dựng và ban hành văn bản quy phạm pháp luật trên địa bàn tỉnh An Giang.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Điều khoản thi hành",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Quyết định này có hiệu lực từ ngày 24 tháng 7 năm 2023."
+        },
+        {
+          "number": "2",
+          "text": "Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc Sở Tư pháp; Thủ trưởng các Sở, ban, ngành tỉnh; Chủ tịch Ủy ban nhân dân các huyện, thị xã, thành phố; Chủ tịch Ủy ban nhân dân xã, phường, thị trấn chịu trách nhiệm thi hành Quyết định này./ ."
+        }
+      ],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Nguyễn Thanh Bình"
+  },
+  "legal_effect": {
+    "effective_from": "2023-07-24",
+    "supersedes": [
+      "Quyết định số 76/2017/QĐ-UBND ngày 02 tháng 11 năm 2017 của Ủy ban nhân dân tỉnh"
+    ],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 12 tháng 7 năm 2023",
+        "normalized_text": "2023-07-12",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      },
+      {
+        "source_text": "ngày 24 tháng 7 năm 2023",
+        "normalized_text": "2023-07-24",
+        "reason": "Chuẩn hóa ngày có hiệu lực sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "Quyết định số 76/2017 /QĐ-UBND ngày 02 tháng 1 1 năm 201 7",
+        "note": "Trích yếu có khoảng trắng thừa trong số hiệu và ngày (Điều 1 ghi 'ngày 02 tháng 11 năm 2017'); giữ nguyên theo nguồn."
+      },
+      {
+        "source_text": "Tờ trình số 90 /TTr-ST P ngày 14 tháng 6 năm 20 23 .",
+        "note": "Có khoảng trắng thừa trong số tờ trình và năm; giữ nguyên theo nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn có khoảng trắng thừa trong số hiệu/ngày ở trích yếu và căn cứ; đã giữ nguyên."
+    ]
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [
+            {
+              "children": [],
+              "number": "+",
+              "text": "Kinh phí Trung Ương: 800 triệu đồng, (kinh phí phát triển CNTT theo Quyết định số 20/1998/QĐ-UB ngày 27/02/1998 của UBND tỉnh Bình Phước, v/v giao chỉ tiêu kế hoạch phát triển KT - XH năm 1998)"
+            },
+            {
+              "children": [],
+              "number": "+",
+              "text": "Kinh phí từ ngân sách địa phương: 80,5 triệu đồng."
+            }
+          ],
+          "number": "-",
+          "text": "Tổng kinh phí thực hiện là 880,5 triệu đồng. Nguồn vốn từ:"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "number": "+",
+                  "text": "Thiết bị: 300 triệu đồng."
+                },
+                {
+                  "children": [],
+                  "number": "+",
+                  "text": "Phần mềm ứng dụng: 115 triệu đồng."
+                },
+                {
+                  "children": [],
+                  "number": "+",
+                  "text": "Quản lý, điều hành dự án: 25 triệu đồng,"
+                }
+              ],
+              "number": "a/",
+              "text": "Dự án tin học hoá quản lý Nhà nước tại Văn phòng UBND Tỉnh (tiếp theo năm 1997). Kinh phí 440 triệu đồng, nguồn từ Trung Ương. Các hạng mục sử dụng gồm:"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "number": "+",
+                  "text": "Thiết bị: 120 triệu đồng."
+                },
+                {
+                  "children": [],
+                  "number": "+",
+                  "text": "Phần mềm ứng dụng, cơ sở dữ liệu: 50 triệu đồng."
+                },
+                {
+                  "children": [],
+                  "number": "+",
+                  "text": "Xây dựng và quản lý dự án: 10 triệu đồng,"
+                }
+              ],
+              "number": "b/",
+              "text": "Dự án tin học hóa tại Văn phòng Tỉnh Ủy . Kinh phí 180 triệu đồng, nguồn từ Trung ương. Các hạng mục sử dụng gồm:"
+            },
+            {
+              "children": [],
+              "number": "c/",
+              "text": "Dự án tin học hóa tại sở Khoa học - Công nghệ và Môi trường. Kinh phí 100 triệu đồng, nguồn từ Trung ương."
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "number": "+",
+                  "text": "Từ kinh phí Trung Ương: 80 triệu đồng."
+                },
+                {
+                  "children": [],
+                  "number": "+",
+                  "text": "Từ ngân sách địa phương: 80,5 triệu đồng."
+                }
+              ],
+              "number": "d/",
+              "text": "Chương trình đào tạo CNTT của Tỉnh. Kinh phí 160,5 triệu đồng, trong đó:"
+            }
+          ],
+          "number": "-",
+          "text": "Kinh phí trên sử dụng cho các dự án và chương trình đào tạo về CNTT của Tỉnh như sau:"
+        },
+        {
+          "children": [],
+          "number": "-",
+          "text": "Giao Thường trực Ban Chỉ đạo Chương trình CNTT (Sở Khoa học - Công nghệ và Môi trường) phần kinh phí chương trình đào tạo CNTT của Tỉnh để trực tiếp quản lý và tổ chức thực hiện."
+        }
+      ],
+      "heading": "Nay phê duyệt kế hoạch triển khai chương trình CNTT tỉnh Bình Phước năm 1998 như sau:",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Các chủ dự án có trách nhiệm thực hiện đầy đủ các nội dung dự án, định kỳ báo cáo kết quả về UBND Tỉnh và Thường trực Ban Chỉ đạo để tổng hợp báo cáo về Ban Chỉ đạo Quốc gia về Chương trình CNTT.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Ông Chánh Văn phòng UBND Tỉnh, Thường trực Ban Chỉ đạo Chương trình CNTT Tỉnh, các chủ dự án, các ngành và các đơn vị có liên quan chịu trách nhiệm thi hành Quyết định này. Quyết định có hiệu lực kể từ ngày ký.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH",
+  "header": {
+    "document_number": "66/1998/QĐ-UB",
+    "issue_date": "1998-05-26",
+    "issue_date_text": "Bình Phước, ngày 26 tháng 05 năm 1998",
+    "issue_place": "Bình Phước",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH BÌNH PHƯỚC",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "- Căn cứ Luật Tổ chức HĐND và UBND (sửa đổi) ngày 21 tháng 06 năm 1994.",
+    "- Căn cứ Quyết định số 307/QĐ-UB ngày 12/03/1997 của U BND tỉnh Bình phước về việc thành lập Ban Chỉ đạo Chương trình Công nghệ thông tin (CNTT) tỉnh Bình Phư ớ c.",
+    "- Căn cứ kết quả cuộc họp ngày 24/04/1998 của Ban Chỉ đạo Chương trình CNTT Tỉnh về việc thông qua kế hoạch triển khai chương trình CNTT năm 1998.",
+    "- Căn cứ đề nghị của Thường trực Ban Chỉ đạo Chương trình CNTT Tỉnh."
+  ],
+  "legal_effect": {
+    "effective_from": "1998-05-26",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "1998-05-26",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601; ngày hiệu lực được xác định theo quy định có hiệu lực kể từ ngày ký tại Điều 3.",
+        "source_text": "ngày 26 tháng 05 năm 1998"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Nghi lỗi khoảng trắng trong nguồn; giữ nguyên văn.",
+        "source_text": "U BND"
+      },
+      {
+        "note": "Nghi lỗi khoảng trắng trong nguồn; giữ nguyên văn.",
+        "source_text": "Bình Phư ớ c"
+      },
+      {
+        "note": "Khoảng trắng trước dấu chấm trong nguồn; giữ nguyên văn.",
+        "source_text": "Văn phòng Tỉnh Ủy ."
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nghi lỗi khoảng trắng tại 'U BND', 'Bình Phư ớ c' và 'Văn phòng Tỉnh Ủy .'; đã giữ nguyên văn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_258",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN tỉnh",
+    "delegation": "KT. CHỦ TỊCH",
+    "position": "PHÓ CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Nguyễn Tấn Hưng"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "71003"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH CỦA ỦY BAN NHÂN DÂN TỈNH",
+    "subject": "V/v: Phê duyệt kế hoạch triển khai Chương trình Công nghệ thông tin tỉnh Bình phước năm 1998."
+  }
+}

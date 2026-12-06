@@ -1,0 +1,113 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": "1",
+          "text": "Quyết định số 579/2010/QĐ-UBND ngày 02 tháng 3 năm 2010 về việc quy định mức thu học phí đào tạo lái xe ô tô hạng B1, B2, C trên địa bàn tỉnh Hà Giang."
+        },
+        {
+          "children": [],
+          "number": "2",
+          "text": "Quyết định số 1666/2011/QĐ-UBND ngày 11 tháng 8 năm 2011 về việc phân cấp thẩm quyền xử lý tài sản của các dự án sử dụng vốn nhà nước khi dự án kết thúc thuộc tỉnh Hà Giang quản lý."
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "number": null,
+              "text": "Lý do: Các căn cứ để ban hành các Quyết định nêu trên đã hết hiệu lực, nội dung không còn phù hợp với văn bản quy phạm pháp luật hiện hành."
+            }
+          ],
+          "number": "3",
+          "text": "Quyết định số 2434/2013/QĐ-UBND ngày 30 tháng 10 năm 2013 về việc quy định giá tính lệ phí trước bạ đối với một số loại tài sản đã qua sử dụng trên địa bàn tỉnh Hà Giang."
+        }
+      ],
+      "heading": "Bãi bỏ các Quyết định của Ủy ban nhân dân tỉnh ban hành về lĩnh vực Tài chính sau đây:",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực từ ngày 10 tháng 6 năm 2020.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng Đoàn Đại biểu quốc hội, Hội đồng nhân dân và Ủy ban nhân dân tỉnh; Giám đốc Sở Tài chính; Thủ trưởng các sở, ban, ngành; Chủ tịch Ủy ban nhân dân các huyện, thành phố và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "16 /2020/QĐ-UBND",
+    "issue_date": "2020-05-25",
+    "issue_date_text": "Hà Giang, ngày 25 tháng 5 năm 2020",
+    "issue_place": "Hà Giang",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH HÀ GIANG",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2016;",
+    "Căn cứ Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật;",
+    "Theo đề nghị của Giám đốc Sở Tài chính."
+  ],
+  "legal_effect": {
+    "effective_from": "2020-06-10",
+    "review_note": "Kết quả trích xuất chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "579/2010/QĐ-UBND",
+      "1666/2011/QĐ-UBND",
+      "2434/2013/QĐ-UBND"
+    ]
+  },
+  "provenance": {
+    "normalizations": [],
+    "source_anomalies": [
+      {
+        "note": "Ngày của Luật được dẫn sau ngày của Nghị định quy định chi tiết thi hành Luật trong căn cứ kế tiếp; giữ nguyên văn nguồn.",
+        "source_text": "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2016;"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn ghi ngày 22 tháng 6 năm 2016 cho Luật Ban hành văn bản quy phạm pháp luật, sau ngày 14 tháng 5 năm 2016 của Nghị định quy định chi tiết thi hành Luật được dẫn ngay sau đó; giữ nguyên văn nguồn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hf_013",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Nguyễn Văn Sơn"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "142215"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Bãi bỏ 03 Quyết định của Ủy ban nhân dân tỉnh Hà Giang về lĩnh vực Tài chính"
+  }
+}

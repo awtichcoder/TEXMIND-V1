@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_104",
+  "source_id": "127094",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1018,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": true,
+    "nested": false,
+    "dashes": true,
+    "issuer": "UBND tỉnh Long An"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 64/2017/QĐ-UBND Về việc bãi bỏ Quyết định số 28/2011/QĐ-UBND ngày 05/8/2011 của UBND tỉnh ban hành quy chế vận động đóng góp Quỹ quốc phòng-an ninh trên địa bàn tỉnh Long An; Quyết định số 23/2012/QĐ-UBND ngày 29/5/2012 và Quyết định số 13/2014/QĐ-UBND ngày 28/02/2014 của UBND tỉnh về việc bổ sung Quyết định số 28/2011/QĐ-UBND",
+    "document_number": "64/2017/QĐ-UBND",
+    "issuing_date": "04/12/2017",
+    "issuer": "UBND tỉnh Long An"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_104.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2948
+}

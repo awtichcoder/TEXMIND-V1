@@ -1,0 +1,92 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Sửa đổi cụm từ \"Bằng tốt nghiệp trung cấp trở lên\" thành \"Bằng tốt nghiệp đại học trở lên\" trong gạch đầu dòng thứ nhất của điểm a, khoản 3, Điều 5 Quyết định 51/2006/QĐ-BNN ngày 16 tháng 06 năm 2006 Quy định về điều kiện nhập khẩu, kinh doanh và phân phối, cung ứng vắc xin Lở mồm long móng.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày ký.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Các ông Chánh Văn phòng, Vụ trưởng Vụ Pháp chế, Thủ trưởng các đơn vị thuộc Bộ chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH",
+  "header": {
+    "document_number": "1968/QĐ-BNN-PC",
+    "issue_date": "2006-07-06",
+    "issue_date_text": "Hà Nội, ngày 06 tháng 07 năm 2006",
+    "issue_place": "Hà Nội",
+    "issuer": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 12 tháng 11 năm 1996; Luật Sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật ngày 16 tháng 12 năm 2002;",
+    "Căn cứ Nghị định số 86/2003/NĐ-CP ngày 18 tháng 07 năm 2003 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nông nghiệp và Phát triển nông thôn;",
+    "Căn cứ Nghị định số 104/2004/NĐ-CP về Công báo nước Cộng hoà xã hội chủ nghĩa Việt Nam;",
+    "Căn cứ Thông tư số 04/2005/TT-VPCP ngày 21 tháng 3 năm 2005 về việc hướng dẫn thực hiện Nghị định số 104/2004/NĐ-CP ngày 23 tháng 3 năm 2004 của Chính phủ về Công báo nước Cộng hoà xã hội chủ nghĩa Việt Nam đối với hoạt động Công báo ở Trung ương;",
+    "Theo đề nghị của Vụ trưởng Vụ Pháp chế, Chánh Văn phòng."
+  ],
+  "legal_effect": {
+    "effective_from": "2006-07-06",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2006-07-06",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601 cho trường issue_date.",
+        "source_text": "ngày 06 tháng 07 năm 2006"
+      },
+      {
+        "normalized_text": "2006-07-06",
+        "reason": "Xác định effective_from theo ngày ký được thể hiện tại ngày ban hành và quy định tại Điều 2.",
+        "source_text": "Quyết định này có hiệu lực thi hành kể từ ngày ký."
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": []
+  },
+  "recipients": [],
+  "sample_id": "hg_130",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "delegation": "KT. BỘ TRƯỞNG",
+    "position": "THỨ TRƯỞNG",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Diệp Kỉnh Tần"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "15623"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Đính chính Quyết định số 51/2006/QĐ-BNN ngày 16/06/2006 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hg_051",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "88618",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN QUẬN 5",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "04/2011/QĐ-UBND",
+    "issue_place": "Quận 5",
+    "issue_date": "2011-09-28",
+    "issue_date_text": "Quận 5, ngày 28 tháng 9 năm 2011"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về bãi bỏ văn bản"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Hội đồng nhân dân và Ủy ban nhân dân ngày 26 tháng 11 năm 2003;",
+    "Căn cứ Nghị quyết số 725/2009/UBTVQH12 ngày 16 tháng 01 năm 2009 của Ủy ban Thường vụ Quốc hội về điều chỉnh nhiệm vụ, quyền hạn của Hội đồng nhân dân, Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và quy định nhiệm vụ, quyền hạn, tổ chức bộ máy của Ủy ban nhân dân huyện, quận, phương nơi không tổ chức Hội đồng nhân dân huyện, quận, phường;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật của Hội đồng nhân dân, Ủy ban nhân dân ngày 03 tháng 12 năm 2004;",
+    "Xét đề nghị của Trưởng Phòng Tư pháp quận 5 tại Tờ trình số 786/TTr-TP ngày 15 tháng 9 năm 2011,"
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Nay bãi bỏ 20 văn bản do Ủy ban nhân dân quận 5 ban hành (theo Danh mục đính kèm) không còn phù hợp quy định pháp luật hiện hành.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Quyết định này có hiệu lực sau 07 ngày, kể từ ngày ký.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Chánh Văn phòng Ủy ban nhân dân quận 5, Thủ trưởng các phòng, ban, đơn vị liên quan, Chủ tịch Ủy ban nhân dân 15 phường và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+      "clauses": [],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [
+    {
+      "id": "attachment_1",
+      "title": "Danh mục đính kèm",
+      "source_reference": "Điều 1",
+      "included_in_source": false
+    }
+  ],
+  "recipients": [],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": null,
+    "signer_name": "Huỳnh Thị Thảo"
+  },
+  "legal_effect": {
+    "effective_from": "2011-10-05",
+    "supersedes": [],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "Quận 5, ngày 28 tháng 9 năm 2011",
+        "normalized_text": "2011-09-28",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601 cho trường issue_date; giữ nguyên dòng nguồn trong issue_date_text."
+      },
+      {
+        "source_text": "Quyết định này có hiệu lực sau 07 ngày, kể từ ngày ký.",
+        "normalized_text": "2011-10-05",
+        "reason": "Tính ngày có hiệu lực bằng cách cộng 07 ngày vào ngày ký 28 tháng 9 năm 2011."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "Ủy ban nhân dân huyện, quận, phương nơi không tổ chức Hội đồng nhân dân huyện, quận, phường;",
+        "note": "Từ 'phương' có dấu hiệu lỗi gõ hoặc OCR; giữ nguyên văn nguồn."
+      },
+      {
+        "source_text": "theo Danh mục đính kèm",
+        "note": "Nguồn tham chiếu Danh mục đính kèm nhưng không cung cấp nội dung; không xác định được từng văn bản trong 20 văn bản bị bãi bỏ."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Từ 'phương' trong căn cứ Nghị quyết số 725/2009/UBTVQH12 có dấu hiệu lỗi gõ hoặc OCR và được giữ nguyên.",
+      "Danh mục đính kèm không có nội dung trong nguồn; chưa xác định được từng văn bản bị bãi bỏ để đưa vào supersedes.",
+      "Nguồn không có dòng ký (kiểu \"(Đã ký)\"); signature.signed_status = null."
+    ]
+  }
+}

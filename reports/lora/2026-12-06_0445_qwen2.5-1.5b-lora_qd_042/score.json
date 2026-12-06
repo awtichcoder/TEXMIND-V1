@@ -1,0 +1,10 @@
+{
+  "schema_valid": false,
+  "strict_evaluation": {
+    "overall_score": 0
+  },
+  "tolerant_evaluation": {
+    "overall_score": 0
+  },
+  "parse_error": "JSON bị cắt cụt (thiếu dấu đóng) – có thể do max_new_tokens quá nhỏ"
+}

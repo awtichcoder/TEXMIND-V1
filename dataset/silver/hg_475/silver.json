@@ -1,0 +1,100 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "number": null,
+          "text": "Quyết định số 16/2005/QĐ-UBND ngày 16 tháng 3 năm 2005 của Ủy ban nhân dân thành phố Cần Thơ về việc ban hành Quy chế thành lập và hoạt động của Quỹ phòng, chống lụt, bão thành phố Cần Thơ."
+        }
+      ],
+      "heading": "Bãi bỏ văn bản quy phạm pháp luật",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "number": null,
+          "text": "Quyết định này có hiệu lực thi hành kể từ ngày 25 tháng 7 năm 2018."
+        }
+      ],
+      "heading": "Hiệu lực thi hành",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "number": null,
+          "text": "Chánh Văn phòng Ủy ban nhân dân thành phố, Giám đốc Sở, Thủ trưởng cơ quan ban, ngành thành phố; Chủ tịch Ủy ban nhân dân quận, huyện, xã phường, thị trấn và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./."
+        }
+      ],
+      "heading": "Trách nhiệm thi hành",
+      "number": 3,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "13/2018/QĐ-UBND",
+    "issue_date": "2018-07-06",
+    "issue_date_text": "Cần Thơ, ngày 06 tháng 7 năm 2018",
+    "issue_place": "Cần Thơ",
+    "issuer": "ỦY BAN NHÂN DÂN THÀNH PHỐ CẦN THƠ",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015;",
+    "Căn cứ Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật;",
+    "Theo đề nghị của Giám đốc Sở Nông nghiệp và Phát triển nông thôn."
+  ],
+  "legal_effect": {
+    "effective_from": "2018-07-25",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 16/2005/QĐ-UBND"
+    ]
+  },
+  "provenance": {
+    "normalizations": [],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "passed",
+    "warnings": [
+      "Nguồn không có dòng ký xác nhận '(Đã ký)' hoặc tương đương.",
+      "Nguồn không có dòng ký (kiểu \"(Đã ký)\"); signature.signed_status = null."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_475",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": null,
+    "signer_name": "Võ Thành Thống"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "129966"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Bãi bỏ văn bản quy phạm pháp luật"
+  }
+}

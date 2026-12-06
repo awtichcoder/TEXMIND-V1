@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hg_160",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "169403",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH QUẢNG NINH",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "document_number": "28/2024/QĐ-UBND",
+    "issue_place": "Quảng Ninh",
+    "issue_date": "2024-08-13",
+    "issue_date_text": "Quảng Ninh, ngày 13 tháng 8 năm 2024"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Bãi bỏ các quyết định của Ủy ban nhân dân tỉnh Quảng Ninh ban hành trong lĩnh vực thi đua, khen thưởng"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật ngày 18 tháng 6 năm 2020;",
+    "Căn cứ Luật Thi đua, khen thưởng ngày 15 tháng 6 năm 2022;",
+    "Căn cứ Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật ban hành văn bản quy phạm pháp luật; Nghị định số 154/2020/NĐ-CP ngày 31 tháng 12 năm 2020 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật; Nghị định số 59/2024/NĐ-CP ngày 25 tháng 5 năm 2024 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật đã được sửa đổi, bổ sung một số điều theo Nghị định số 154/2020/NĐ-CP ngày 31 tháng 12 năm 2020 của Chính phủ;",
+    "Căn cứ Nghị định số 98/2023/NĐ-CP ngày 31 tháng 12 năm 2023 của Chính phủ quy định chi tiết thi hành Luật Thi đua, khen thưởng;",
+    "Theo đề nghị của Giám đốc Sở Nội vụ tại Tờ trình số 148/TTr-SNV ngày 02 tháng 7 năm 2024 và Báo cáo thẩm định số 188/STP-BC ngày 28 tháng 6 năm 2024 của Sở Tư pháp."
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Bãi bỏ toàn bộ các quyết định của Ủy ban nhân dân tỉnh Quảng Ninh sau đây:",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Quyết định số 05/2021/QĐ-UBND ngày 03 tháng 02 năm 2021 của Ủy ban nhân dân tỉnh Quảng Ninh ban hành Quy định khen thưởng phong trào thi đua “Doanh nghiệp giỏi”, “Doanh nhân tiêu biểu” trên địa bàn tỉnh Quảng Ninh."
+        },
+        {
+          "number": "2",
+          "text": "Quyết định số 06/2021/QĐ-UBND ngày 03 tháng 02 năm 2021 của Ủy ban nhân dân tỉnh Quảng Ninh ban hành Quy định khen thưởng phong trào thi đua “Dân vận khéo” trên địa bàn tỉnh Quảng Ninh."
+        },
+        {
+          "number": "3",
+          "text": "Quyết định số 07/2021/QĐ-UBND ngày 03 tháng 02 năm 2021 của Ủy ban nhân dân tỉnh Quảng Ninh ban hành Quy định khen thưởng phong trào thi đua “Công nhân tiên tiến tiêu biểu” trên địa bàn tỉnh Quảng Ninh."
+        },
+        {
+          "number": "4",
+          "text": "Quyết định số 08/2021/QĐ-UBND ngày 03 tháng 02 năm 2021 của Ủy ban nhân dân tỉnh Quảng Ninh ban hành Quy định khen thưởng phong trào thi đua “Hộ nông dân sản xuất kinh doanh giỏi” trên địa bàn tỉnh Quảng Ninh."
+        },
+        {
+          "number": "5",
+          "text": "Quyết định số 09/2021/QĐ-UBND ngày 03 tháng 02 năm 2021 của Ủy ban nhân dân tỉnh Quảng Ninh ban hành Quy định khen thưởng phong trào thi đua “Toàn dân bảo vệ an ninh Tổ quốc” trên địa bàn tỉnh Quảng Ninh."
+        },
+        {
+          "number": "6",
+          "text": "Quyết định số 10/2021/QĐ-UBND ngày 03 tháng 02 năm 2021 của Ủy ban nhân dân tỉnh Quảng Ninh ban hành Quy định khen thưởng phong trào thi đua “Sản xuất giỏi, sẵn sàng chiến đấu cao” trong lực lượng dân quân tự vệ trên địa bàn tỉnh Quảng Ninh."
+        },
+        {
+          "number": "7",
+          "text": "Quyết định số 11/2021/QĐ-UBND ngày 03 tháng 02 năm 2021 của Ủy ban nhân dân tỉnh Quảng Ninh ban hành Quy định khen thưởng phong trào thi đua “Toàn dân tham gia bảo vệ chủ quyền lãnh thổ, an ninh biên biên giới quốc gia” trên địa bàn tỉnh Quảng Ninh."
+        },
+        {
+          "number": "8",
+          "text": "Quyết định số 12/2021/QĐ-UBND ngày 03 tháng 02 năm 2021 của Ủy ban nhân dân tỉnh Quảng Ninh ban hành Quy định khen thưởng phong trào thi đua “Xã, phường, thị trấn văn minh” trên địa bàn tỉnh Quảng Ninh."
+        },
+        {
+          "number": "9",
+          "text": "Quyết định số 19/2022/QĐ-UBND ngày 15 tháng 6 năm 2022 của Ủy ban nhân dân tỉnh Quảng Ninh ban hành quy định khen thưởng phong trào thi đua “Học và làm theo Bác” trên địa bàn tỉnh Quảng Ninh.",
+          "children": [
+            {
+              "number": null,
+              "text": "Lý do bãi bỏ: Luật Thi đua, khen thưởng ngày 26 tháng 11 năm 2003 và Luật sửa đổi, bổ sung một số điều của Luật Thi đua, khen thưởng ngày 16 tháng 11 năm 2013 hết hiệu lực thi hành và được thay thế bởi Luật Thi đua, khen thưởng ngày 15 tháng 6 năm 2022."
+            },
+            {
+              "number": null,
+              "text": "Nghị định số 91/2017/NĐ-CP ngày 31 tháng 7 năm 2017 của Chính phủ quy định chi tiết thi hành một số điều của Luật Thi đua, khen thưởng hết hiệu lực thi hành và được thay thế bởi Nghị định số 98/2023/NĐ-CP ngày 31 tháng 12 năm 2023 của Chính phủ quy định chi tiết thi hành Luật Thi đua, khen thưởng."
+            }
+          ]
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Điều khoản thi hành",
+      "clauses": [
+        {
+          "number": null,
+          "text": "Quyết định này có hiệu lực thi hành từ ngày 23 tháng 8 năm 2024."
+        },
+        {
+          "number": null,
+          "text": "Chánh Văn phòng Ủy ban nhân dân tỉnh; Giám đốc Sở Nội vụ; Thủ trưởng các sở, ban, ngành, Ủy ban Mặt trận Tổ quốc Việt Nam và các đoàn thể, đơn vị trực thuộc tỉnh; Chủ tịch Ủy ban nhân dân các huyện, thị xã, thành phố; các cụm, khối thi đua thuộc tỉnh; các đơn vị, tập thể, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./."
+        }
+      ],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [
+    "- Như Điều 2;",
+    "- Văn phòng Chính phủ;",
+    "- Bộ Nội vụ;",
+    "- Bộ Tư pháp;",
+    "- HĐND tỉnh;",
+    "- Ban Thi đua-Khen thưởng Trung ương;",
+    "- CT, PCT UBND tỉnh;",
+    "- V0, V1-4, TH4;",
+    "- Trung tâm Thông tin (Công báo);",
+    "- Lưu: VT, TH1."
+  ],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Cao Tường Huy"
+  },
+  "legal_effect": {
+    "effective_from": "2024-08-23",
+    "supersedes": [
+      "Quyết định số 05/2021/QĐ-UBND",
+      "Quyết định số 06/2021/QĐ-UBND",
+      "Quyết định số 07/2021/QĐ-UBND",
+      "Quyết định số 08/2021/QĐ-UBND",
+      "Quyết định số 09/2021/QĐ-UBND",
+      "Quyết định số 10/2021/QĐ-UBND",
+      "Quyết định số 11/2021/QĐ-UBND",
+      "Quyết định số 12/2021/QĐ-UBND",
+      "Quyết định số 19/2022/QĐ-UBND"
+    ],
+    "review_note": "Kết quả trích xuất chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 13 tháng 8 năm 2024",
+        "normalized_text": "2024-08-13",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601."
+      },
+      {
+        "source_text": "ngày 23 tháng 8 năm 2024",
+        "normalized_text": "2024-08-23",
+        "reason": "Biểu diễn ngày có hiệu lực theo định dạng ISO 8601."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "an ninh biên biên giới quốc gia",
+        "note": "Nghi lặp từ “biên” tại Điều 1, khoản 7; giữ nguyên văn nguồn."
+      },
+      {
+        "source_text": "4b_QĐ222",
+        "note": "Dòng mã xuất hiện sau phần nơi nhận, không rõ chức năng; giữ nguyên tại đây vì schema không có trường riêng tương ứng."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Điều 1, khoản 7 có cụm “an ninh biên biên giới quốc gia” nghi lặp từ; đã giữ nguyên văn.",
+      "Dòng “4b_QĐ222” sau phần nơi nhận không rõ chức năng; đã lưu nguyên văn trong provenance.source_anomalies."
+    ]
+  }
+}

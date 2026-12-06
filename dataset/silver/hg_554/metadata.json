@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_554",
+  "source_id": "97253",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 885,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND Tỉnh Quảng Ngãi"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 06/2016/QĐ-UBND Ban hành Định mức chi tiết kinh tế - kỹ thuật - lao động áp dụng cho vận tải hành khách công cộng bằng xe buýt trên địa bàn tỉnh Quảng Ngãi",
+    "document_number": "06/2016/QĐ-UBND",
+    "issuing_date": "16/02/2016",
+    "issuer": "UBND Tỉnh Quảng Ngãi"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_554.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2485
+}

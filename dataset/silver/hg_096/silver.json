@@ -1,0 +1,119 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Phê duyệt Phương án tổng thể sắp xếp, đổi mới doanh nghiệp nhà nước trực thuộc Ủy ban nhân dân tỉnh Hải Dương giai đoạn 2003 - 2005 như Phụ lục kèm theo.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chủ tịch Ủy ban nhân dân tỉnh Hải Dương có trách nhiệm chỉ đạo thực hiện việc sắp xếp, đổi mới doanh nghiệp nhà nước trực thuộc theo đúng nội dung và tiến độ đã được duyệt. Trường hợp điều chỉnh, bổ sung phải được sự chấp thuận của Thủ tướng Chính phủ.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Ban Chỉ đạo Đổi mới và Phát triển doanh nghiệp chịu trách nhiệm đôn đốc, hướng dẫn và theo dõi việc thực hiện Quyết định này, đồng thời kiến nghị với"
+        }
+      ],
+      "heading": "Bộ Tài chính, Bộ Kế hoạch và Đầu tư, Bộ Nội vụ, Bộ Lao động - Thương binh và Xã hội và các Bộ, địa phương liên quan theo chức năng của mình có trách nhiệm phối hợp với Ủy ban nhân dân tỉnh Hải Dương trong việc thực hiện Quyết định này.",
+      "number": 3,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Chủ tịch Ủy ban nhân dân tỉnh Hải Dương và Thủ trưởng các cơ quan liên quan chịu trách nhiệm thi hành Quyết định này./."
+        }
+      ],
+      "heading": "Quyết định này có hiệu lực kể từ ngày ký.",
+      "number": 4,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "phu_luc_1",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "Phụ lục"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "268/QĐ-TTg",
+    "issue_date": "2003-03-12",
+    "issue_date_text": "Hà Nội, ngày 12 tháng 03 năm 2003",
+    "issue_place": "Hà Nội",
+    "issuer": "THỦ TƯỚNG CHÍNH PHỦ",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+    "Căn cứ Quyết định số 58/2002/QĐ-TTg ngày 26 tháng 4 năm 2002 của Thủ tướng Chính phủ về ban hành tiêu chí, danh mục phân loại doanh nghiệp nhà nước và Tổng công ty nhà nước;",
+    "Căn cứ Chỉ thị số 01/2003/CT-TTg ngày 16 tháng 01 năm 2003 của Thủ tướng Chính phủ về việc tiếp tục đẩy mạnh sắp xếp, đổi mới và nâng cao hiệu quả doanh nghiệp nhà nước;",
+    "Xét đề nghị của Ủy ban nhân dân tỉnh Hải Dương; ý kiến của các Bộ : Kế hoạch và Đầu tư, Tài chính , Lao động - Thương binh và Xã hội, Nội vụ."
+  ],
+  "legal_effect": {
+    "effective_from": "2003-03-12",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2003-03-12",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO; ngày hiệu lực được xác định theo Điều 4.",
+        "source_text": "ngày 12 tháng 03 năm 2003"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Đoạn cuối Điều 3 bị ngắt giữa câu; giữ nguyên nội dung nguồn.",
+        "source_text": "Ban Chỉ đạo Đổi mới và Phát triển doanh nghiệp chịu trách nhiệm đôn đốc, hướng dẫn và theo dõi việc thực hiện Quyết định này, đồng thời kiến nghị với"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Đoạn cuối Điều 3 kết thúc dang dở tại cụm 'đồng thời kiến nghị với'.",
+      "Phụ lục được nhắc tại Điều 1 nhưng không có nội dung trong nguồn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_096",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "THỦ TƯỚNG CHÍNH PHỦ",
+    "delegation": "KT. THỦ TƯỚNG CHÍNH PHỦ",
+    "position": "PHÓ THỦ TƯỚNG",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Nguyễn Tấn Dũng"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "21664"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc phê duyệt Phương án tổng thể sắp xếp, đổi mới doanh nghiệp nhà  nước trực thuộc Ủy ban nhân dân tỉnh Hải Dương giai đoạn 2003 - 2005"
+  }
+}

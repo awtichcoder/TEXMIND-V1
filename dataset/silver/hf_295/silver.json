@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hf_295",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "c3176c70-78d7-11f1-b591-1313a8f49e58",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "ỦY BAN NHÂN DÂN THÀNH PHỐ HUẾ",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "document_number": "57/2026/QĐ-UBND",
+    "issue_place": "Huế",
+    "issue_date": "2026-06-30",
+    "issue_date_text": "Huế, ngày 30 tháng 6 năm 2026"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Quy định mật độ chăn nuôi trên địa bàn thành phố Huế giai đoạn 2026 -2030"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;",
+    "Căn cứ Luật Chăn nuôi số 32/2018/QH14;",
+    "Căn cứ Luật Sửa đổi, bổ sung một số điều của 15 Luật trong lĩnh vực nông nghiệp và môi trường số 146/2025/QH15;",
+    "Căn cứ Nghị định số 13/2020/NĐ-CP của Chính phủ hướng dẫn chi tiết Luật Chăn nuôi;",
+    "Căn cứ Nghị định số 46/2022/NĐ-CP của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 13/2020/NĐ-CP ngày 21 tháng 01 năm 2020 của Chính phủ hướng dẫn chi tiết Luật Chăn nuôi ;",
+    "Căn cứ Nghị định số 32/2026/NĐ-CP của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực chăn nuôi và thú y ;",
+    "Căn cứ Thông tư số 94/2025/TT-BNNMT của Bộ trưởng Bộ Nông nghiệp và Môi trường hướng dẫn chi tiết một số điều của Luật Chăn nuôi;",
+    "Theo đề nghị của Giám đốc Sở Nông nghiệp và Môi trường;"
+  ],
+  "enactment": "Ủy ban nhân dân ban hành Quyết định Quy định mật độ chăn nuôi trên địa bàn thành phố Huế giai đoạn 2026 - 2030.",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Phạm vi điều chỉnh và đối tượng áp dụng",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Phạm vi điều chỉnh",
+          "children": [
+            {
+              "number": null,
+              "text": "Quyết định này quy định mật độ chăn nuôi trên địa bàn thành phố Huế giai đoạn 2026-2030 theo quy định tại khoản 5 Điều 53 Luật Chăn nuôi số 32/2018/QH14, được sửa đổi, bổ sung tại khoản 15 Điều 3 Luật sửa đổi, bổ sung một số điều của 15 Luật trong lĩnh vực nông nghiệp và môi trường số 146/2025/QH15."
+            }
+          ]
+        },
+        {
+          "number": "2",
+          "text": "Đối tượng áp dụng",
+          "children": [
+            {
+              "number": "a",
+              "text": "Các cơ quan quản lý nhà nước về chăn nuôi."
+            },
+            {
+              "number": "b",
+              "text": "Tổ chức, cá nhân trong nước và ngoài nước có liên quan đến hoạt động chăn nuôi trên địa bàn thành phố Huế."
+            }
+          ]
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Mật độ chăn nuôi",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Mật độ chăn nuôi không vượt quá 1,2 đơn vị vật nuôi trên 01 ha đất nông nghiệp."
+        },
+        {
+          "number": "2",
+          "text": "Mật độ chăn nuôi quy định tại Quyết định này áp dụng đối với khu vực được phép chăn nuôi trên địa bàn thành phố Huế."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Tổ chức thực hiện",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Sở Nông nghiệp và Môi trường chủ trì, phối hợp với các Sở, ban, ngành và Ủy ban nhân dân các xã, phường tổ chức triển khai thực hiện Quyết định này. Theo dõi, kiểm tra, tổng hợp tình hình thực hiện và báo cáo Ủy ban nhân dân thành phố theo quy định."
+        },
+        {
+          "number": "2",
+          "text": "Ủy ban nhân dân các xã, phường tuyên truyền, phổ biến Quyết định này đến các tổ chức, cá nhân có liên quan đến hoạt động chăn nuôi tại địa phương. Tổ chức quản lý, phát triển chăn nuôi tại địa phương phù hợp với mật độ chăn nuôi được quy định tại Điều 2 Quyết định này. Định kỳ trước ngày 15 tháng 11 hằng năm hoặc báo cáo đột xuất khi có yêu cầu, báo cáo tình hình triển khai thực hiện Quyết định này gửi Sở Nông nghiệp và Môi trường để tổng hợp, báo cáo Ủy ban nhân dân thành phố."
+        },
+        {
+          "number": "3",
+          "text": "Các cá nhân, tổ chức có liên quan đến hoạt động chăn nuôi trên địa bàn thành phố Huế phải đáp ứng yêu cầu về mật độ chăn nuôi quy định tại Điều 2 Quyết định này và tuân thủ các quy định của pháp luật về hoạt động chăn nuôi ."
+        }
+      ],
+      "related_table_ids": []
+    },
+    {
+      "number": 4,
+      "heading": "Điều khoản thi hành",
+      "clauses": [
+        {
+          "number": "1",
+          "text": "Quyết định này có hiệu lực thi hành từ ngày 10 tháng 7 năm 2026 đến hết ngày 31 tháng 12 năm 2030."
+        },
+        {
+          "number": "2",
+          "text": "Chánh Văn phòng Ủy ban nhân dân thành phố; Giám đốc các Sở: Nông nghiệp và Môi trường, Tài chính; Thủ trưởng các Sở, ban, ngành liên quan; Chủ tịch Ủy ban nhân dân các xã, phường và các đơn vị, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./."
+        }
+      ],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [
+    "Như Điều 4;",
+    "Cục Chăn nuôi và Thú y (để b/c);",
+    "Thành ủy (để b/c);",
+    "Thường trực Hội đồng nhân dân thành phố;",
+    "Đoàn Đại biểu Quốc hội thành phố;",
+    "Ủy ban Mặt trận Tổ quốc Việt Nam thành phố;",
+    "Các Ban của Hội đồng nhân dân thành phố;",
+    "Các Sở, ban, ngành thành phố;",
+    "Công báo thành phố;",
+    "Ủy ban nhân dân các xã, phường;",
+    "Báo và Phát thanh, Truyền hình Huế;",
+    "Cổng thông tin điện tử thành phố;",
+    "Trung tâm PVHCC thành phố;",
+    "VP: LĐ và các CV: ĐC, TC;",
+    "Lưu: VT, NN ."
+  ],
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": null,
+    "signer_name": "Nguyễn Khắc Toàn"
+  },
+  "legal_effect": {
+    "effective_from": "2026-07-10",
+    "supersedes": [],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 30 tháng 6 năm 2026",
+        "normalized_text": "2026-06-30",
+        "reason": "Chuẩn hóa ngày ban hành sang định dạng ISO."
+      },
+      {
+        "source_text": "ngày 10 tháng 7 năm 2026",
+        "normalized_text": "2026-07-10",
+        "reason": "Chuẩn hóa ngày có hiệu lực sang định dạng ISO."
+      }
+    ],
+    "source_anomalies": [
+      {
+        "source_text": "Ủy ban nhân dân ban hành Quyết định Quy định mật độ chăn nuôi",
+        "note": "Văn bản không có dòng 'QUYẾT ĐỊNH:' và không có dòng cơ quan ban hành trước căn cứ; câu ban hành viết thành một đoạn (thể thức mới)."
+      },
+      {
+        "source_text": "giai đoạn 2026 -2030",
+        "note": "Trích yếu viết '2026 -2030', câu ban hành viết '2026 - 2030', Điều 1 viết '2026-2030'; giữ nguyên theo nguồn."
+      }
+    ]
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Quyết định có thời hạn hiệu lực đến hết ngày 31 tháng 12 năm 2030.",
+      "Nguồn không có dòng ký (kiểu \"(Đã ký)\"); signature.signed_status = null."
+    ]
+  }
+}

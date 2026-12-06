@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_307",
+  "source_id": "159497",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1290,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": false,
+    "issuer": "UBND Thành phố Hồ Chí Minh"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 09/2023/QĐ-UBND Ban hành Quy chế hoạt động của Bộ phận Tiếp nhận và Trả kết quả giải quyết thủ tục hành chính theo cơ chế một cửa, một cửa liên thông trên địa bàn Thành phố Hồ Chí Minh",
+    "document_number": "09/2023/QĐ-UBND",
+    "issuing_date": "15/02/2023",
+    "issuer": "UBND Thành phố Hồ Chí Minh"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_307.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 3513
+}

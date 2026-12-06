@@ -1,0 +1,135 @@
+{
+  "articles": [
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Trung tâm Khuyến nông là đơn vị sự nghiệp có thu, tự bảo đảm một phần kinh phí hoạt động thường xuyên; có tư cách pháp nhân, có con dấu và tài khoản riêng để giao dịch theo quy định của Nhà nước."
+        }
+      ],
+      "heading": "Thành lập Trung tâm Khuyến nông trực thuộc Sở Nông nghiệp và Phát triển nông thôn.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Việc bổ nhiệm, bổ nhiệm lại và miễn nhiệm Giám đốc, Phó Giám đốc Trung tâm Khuyến nông thực hiện theo sự phân cấp của Ủy ban nhân dân tỉnh."
+        },
+        {
+          "children": [],
+          "number": null,
+          "text": "Về biên chế thực hiện theo Nghị định số 41/2012/NĐ-CP ngày 08/5/2012 của Chính phủ Quy định về vị trí việc làm trong đơn vị sự nghiệp công lập và cơ chế tài chính thực hiện theo Nghị định số 16/2015/NĐ-CP ngày 14/02/2015 của Chính phủ quy định cơ chế tự chủ của đơn vị sự nghiệp công lập."
+        },
+        {
+          "children": [],
+          "number": null,
+          "text": "Việc bố trí, sử dụng công chức, viên chức phải phù hợp với chức danh, tiêu chuẩn ngạch công chức, viên chức nhà nước theo quy định của pháp luật."
+        }
+      ],
+      "heading": "Giao trách nhiệm Giám đốc Sở Nông nghiệp và Phát triển nông thôn căn cứ các văn bản hướng dẫn của Trung ương và của tỉnh để quy định chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy của Trung tâm Khuyến nông sau khi có ý kiến bằng văn bản của Sở Nội vụ.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực thi hành sau 10 ngày, kể từ ngày ký và thay thế Quyết định số1958/QĐ-UBND ngày 30/8/2008 của Ủy ban nhân dân tỉnh về việc thành lập Trung tâm Khuyến nông - lâm - ngư.",
+      "number": 3,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Chánh Văn phòng Ủy ban nhân dân tỉnh, Giám đốc Sở Nội vụ, Giám đốc Sở Nông nghiệp và Phát triển nông thôn, Thủ trưởng các cơ quan liên quan và Giám đốc Trung tâm Khuyến nông chịu trách nhiệm thi hành Quyết định này./.",
+      "number": 4,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "53/2015/QĐ-UBND",
+    "issue_date": "2015-10-28",
+    "issue_date_text": "Thừa Thiên Huế, ngày 28 tháng 10 năm 2015",
+    "issue_place": "Thừa Thiên Huế",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH THỪA THIÊN HUẾ",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Hội đồng nhân dân và Ủy ban nhân dân ngày 26 tháng 11 năm 2003;",
+    "Căn cứ Nghị định số 41/2012/NĐ-CP ngày 08 tháng 5 năm 2012 của Chính phủ quy định về vị trí việc làm trong đơn vị sự nghiệp công lập;",
+    "Căn cứ Nghị định số 55/2012/NĐ-CP ngày 28 tháng 6 năm 2012 của Chính phủ quy định về thành lập, tổ chức lại, giải thể đơn vị sự nghiệp công lập;",
+    "Căn cứ Quyết định số 30/2015/QĐ-UBND ngày 03 tháng 8 năm 2015 của UBND tỉnh Thừa Thiên Huế về việc Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Sở Nông nghiệp và Phát triển nông thôn;",
+    "Theo đề nghị của Giám đốc Sở Nội vụ,"
+  ],
+  "legal_effect": {
+    "effective_from": "2015-11-07",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số1958/QĐ-UBND ngày 30/8/2008 của Ủy ban nhân dân tỉnh về việc thành lập Trung tâm Khuyến nông - lâm - ngư"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2015-10-28",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601.",
+        "source_text": "ngày 28 tháng 10 năm 2015"
+      },
+      {
+        "normalized_text": "2015-11-07",
+        "reason": "Tính ngày có hiệu lực sau 10 ngày kể từ ngày ký 2015-10-28 theo Điều 3.",
+        "source_text": "có hiệu lực thi hành sau 10 ngày, kể từ ngày ký"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Dòng ký có dấu hiệu lỗi gõ; giữ nguyên văn nguồn.",
+        "source_text": "(dã ký)"
+      },
+      {
+        "note": "Thiếu khoảng trắng giữa 'số' và số hiệu văn bản; giữ nguyên văn nguồn.",
+        "source_text": "số1958/QĐ-UBND"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Dòng ký '(dã ký)' có dấu hiệu lỗi gõ và được giữ nguyên.",
+      "Cụm 'số1958/QĐ-UBND' thiếu khoảng trắng và được giữ nguyên.",
+      "Nguồn không có dòng ký (kiểu \"(Đã ký)\"); signature.signed_status = null."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_043",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. ỦY BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "CHỦ TỊCH",
+    "signed_status": null,
+    "signer_name": "Nguyễn Văn Cao"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "94723"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc thành lập Trung tâm khuyến nông"
+  }
+}

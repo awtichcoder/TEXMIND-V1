@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_433",
+  "source_id": "134645",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1386,
+  "source_features": {
+    "table": true,
+    "appendix": true,
+    "recipients": true,
+    "nested": false,
+    "dashes": true,
+    "issuer": "UBND Tỉnh Quảng Ninh"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 12/2019/QĐ-UBND Bổ sung một số điều tại Quyết định số 1568/2017/QĐ-UBND ngày 18/5/2017 của Ủy ban nhân dân tỉnh về việc ban hành quy định mức hỗ trợ để khôi phục sản xuất nông nghiệp vùng bị thiệt hại do thiên tai, dịch bệnh trên địa bàn tỉnh Quảng Ninh theo Nghị định số 02/2017/NĐ-CP ngày 09/01/2017 của Chính phủ",
+    "document_number": "12/2019/QĐ-UBND",
+    "issuing_date": "20/03/2019",
+    "issuer": "UBND Tỉnh Quảng Ninh"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_433.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 3447
+}

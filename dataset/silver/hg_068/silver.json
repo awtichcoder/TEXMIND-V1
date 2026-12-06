@@ -1,0 +1,105 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Bãi bỏ toàn bộ Quyết định số 10/2017/QĐ-UBND ngày 21/7/2017 của UBND tỉnh Quảng Trị ban hành Quy chế quản lý và sử dụng chữ ký số, chứng thư số chuyên dùng trên địa bàn tỉnh Quảng Trị.",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [
+        {
+          "children": [],
+          "number": null,
+          "text": "Chánh Văn phòng UBND tỉnh; Giám đốc Sở Thông tin và Truyền thông (nay là Sở Khoa học và Công nghệ), Thủ trưởng các Sở, ban, ngành cấp tỉnh; Chủ tịch UBND các huyện, thị xã, thành phố; Chủ tịch UBND các xã, phường, thị trấn và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./."
+        }
+      ],
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày 17 tháng 3 năm 2025.",
+      "number": 2,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "18/2025/QĐ-UBND",
+    "issue_date": "2025-03-07",
+    "issue_date_text": "Quảng Trị, ngày 07 tháng 3 năm 2025",
+    "issue_place": "Quảng Trị",
+    "issuer": "ỦY BAN NHÂN DÂN TỈNH QUẢNG TRỊ",
+    "motto": "Độc lập - Tự do - Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức chính quyền địa phương ngày 19 tháng 02 năm 2025;",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật ngày 18 tháng 6 năm 2020;",
+    "Căn cứ Luật Công nghệ thông tin ngày 29 tháng 6 năm 2006;",
+    "Căn cứ Luật Giao dịch điện tử ngày 22 tháng 6 năm 2023;",
+    "Căn cứ Nghị định số 130/2018/NĐ-CP ngày 27 tháng 9 năm 2018 của Chính phủ quy định chi tiết thi hành Luật Giao dịch điện tử về chữ ký số và dịch vụ chứng thực chữ ký số;",
+    "Căn cứ Nghị định số 48/2024/NĐ-CP ngày 09 tháng 5 năm 2024 của Chính phủ về sửa đổi, bổ sung một số điều của Nghị định số 130/2018/NĐ-CP ngày 27 tháng 9 năm 2018 của Chính phủ quy định chi tiết thi hành Luật Giao dịch điện tử về chữ ký số và dịch vụ chứng thực chữ ký số;",
+    "Căn cứ Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật; Nghị định số 154/2020/NĐ-CP ngày 31 tháng 12 năm 2020 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 34/2016/NĐ-CP ngày ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật; Nghị định số 59/2024/NĐ-CP ngày 25 tháng 5 năm 2024 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật đã được sửa đổi, bổ sung một số điều theo Nghị định số 154/2020/NĐ-CP ngày 31 tháng 12 năm 2020 của Chính phủ;",
+    "Căn cứ Nghị định số 68/2024/NĐ-CP ngày 25 tháng 6 năm 2024 của Chính phủ Quy định về chữ ký số chuyên dùng công vụ;",
+    "Theo đề nghị của Giám đốc Sở Thông tin và Truyền thông tại Tờ trình số 12/TTr-STTTT ngày 21 tháng 02 năm 2025."
+  ],
+  "legal_effect": {
+    "effective_from": "2025-03-17",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý.",
+    "supersedes": [
+      "Quyết định số 10/2017/QĐ-UBND ngày 21/7/2017 của UBND tỉnh Quảng Trị ban hành Quy chế quản lý và sử dụng chữ ký số, chứng thư số chuyên dùng trên địa bàn tỉnh Quảng Trị"
+    ]
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2025-03-07",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601 cho trường issue_date.",
+        "source_text": "ngày 07 tháng 3 năm 2025"
+      },
+      {
+        "normalized_text": "2025-03-17",
+        "reason": "Chuyển ngày có hiệu lực sang định dạng ISO 8601 cho trường effective_from.",
+        "source_text": "ngày 17 tháng 3 năm 2025"
+      }
+    ],
+    "source_anomalies": [
+      {
+        "note": "Nguồn lặp từ 'ngày'; giữ nguyên văn.",
+        "source_text": "ngày ngày 14 tháng 5 năm 2016"
+      }
+    ]
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn có cụm 'ngày ngày 14 tháng 5 năm 2016' nghi lỗi gõ; đã giữ nguyên văn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_068",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "TM. UỶ BAN NHÂN DÂN",
+    "delegation": null,
+    "position": "Q. CHỦ TỊCH",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Hà Sỹ Đồng"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "175917"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Bãi bỏ Quyết định số 10/2017/QĐ-UBND ngày 21/7/2017 của UBND tỉnh ban hành Quy chế quản lý và sử dụng chữ ký số, chứng thư số chuyên dùng trên địa bàn tỉnh Quảng Trị"
+  }
+}

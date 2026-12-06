@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "hg_384",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "template": null,
+  "source": {
+    "source_id": "87233",
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "license": "CC BY 4.0",
+    "input_file": "source.txt",
+    "preserve_original_content": true
+  },
+  "header": {
+    "issuer": "THỦ TƯỚNG CHÍNH PHỦ",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "document_number": "196/QĐ-TTg",
+    "issue_place": "Hà Nội",
+    "issue_date": "2008-02-18",
+    "issue_date_text": "Hà Nội, ngày 18 tháng 02 năm 2008"
+  },
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc thành lập Trường Đại học Võ Trường Toản"
+  },
+  "legal_bases": [
+    "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+    "Căn cứ Luật Giáo dục ngày 14 tháng 6 năm 2005;",
+    "Căn cứ Quyết định số 121/2007/QĐ-TTg ngày 27 tháng 7 năm 2007 của Thủ tướng Chính phủ phê duyệt Quy hoạch mạng lưới trường đại học, cao đẳng giai đoạn 2006-2020;",
+    "Xét đề nghị của Bộ trưởng Bộ Giáo dục và Đào tạo tại tờ trình số 959/TTr-BGDĐT ngày 04 tháng 02 năm 2008 về việc thành lập Trường Đại học Võ Trường Toản,"
+  ],
+  "enactment": "QUYẾT ĐỊNH:",
+  "articles": [
+    {
+      "number": 1,
+      "heading": "Cho phép thành lập Trường Đại học Võ Trường Toản tại tỉnh Hậu Giang.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 2,
+      "heading": "Trường Đại học Võ Trường Toản là cơ sở giáo dục đại học có tư cách pháp nhân, có con dấu và tài khoản riêng.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 3,
+      "heading": "Trường Đại học Võ Trường Toản hoạt động theo Quy chế tổ chức và hoạt động của trường đại học tư thục ban hành kèm theo Quyết định số 14/2005/QĐ-TTg ngày 17 tháng 01 năm 2005 của Thủ tướng Chính phủ.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 4,
+      "heading": "Quyết định này có hiệu lực thi hành kể từ ngày ký.",
+      "clauses": [],
+      "related_table_ids": []
+    },
+    {
+      "number": 5,
+      "heading": "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Quyết định này./.",
+      "clauses": [],
+      "related_table_ids": []
+    }
+  ],
+  "data_tables": [],
+  "attachments": [],
+  "recipients": [],
+  "signature": {
+    "authority": "THỦ TƯỚNG CHÍNH PHỦ",
+    "delegation": "KT. THỦ TƯỚNG",
+    "position": "PHÓ THỦ TƯỚNG",
+    "signed_status": null,
+    "signer_name": "Nguyễn Thiện Nhân"
+  },
+  "legal_effect": {
+    "effective_from": "2008-02-18",
+    "supersedes": [],
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý."
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "source_text": "ngày 18 tháng 02 năm 2008",
+        "normalized_text": "2008-02-18",
+        "reason": "Chuyển ngày ban hành sang định dạng ISO 8601 cho trường issue_date."
+      },
+      {
+        "source_text": "Quyết định này có hiệu lực thi hành kể từ ngày ký.",
+        "normalized_text": "2008-02-18",
+        "reason": "Xác định effective_from theo quy định tại Điều 4 và ngày ban hành được ghi trong nguồn."
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "extraction_status": "verified",
+    "content_status": "source_preserved",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Nguồn không có dòng ký (kiểu \"(Đã ký)\"); signature.signed_status = null."
+    ]
+  }
+}

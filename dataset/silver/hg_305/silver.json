@@ -1,0 +1,106 @@
+{
+  "articles": [
+    {
+      "clauses": [],
+      "heading": "Nay công bố kèm theo quyết định này danh mục và số lượng các loại tàu biển đóng trong nước năm 2001. Các loại tàu biển nằm ngoài công bố này được phép nhập khẩu theo quy định hiện hành .",
+      "number": 1,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Khi có sự thay đổi về nhu cầu và sự tăng trưởng thực tế của việc phát triển đội tàu biển Việt Nam và khả năng đóng mới tàu biển của các cơ sở công nghiệp đóng tàu, Bộ Giao thông vận tải sẽ công bố bổ sung hoặc điều chỉnh danh mục và số lượng tàu biển đóng trong nước năm 2001.",
+      "number": 2,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Quyết định này có hiệu lực sau 15 ngày kể từ ngày ký.",
+      "number": 3,
+      "related_table_ids": []
+    },
+    {
+      "clauses": [],
+      "heading": "Các ông Chánh Văn phòng Bộ, thủ trưởng cơ quan đơn vị có liên quan chịu trách nhiệm thi hành quyết định này./.",
+      "number": 4,
+      "related_table_ids": []
+    }
+  ],
+  "attachments": [
+    {
+      "id": "attachment_1",
+      "included_in_source": false,
+      "source_reference": "Điều 1",
+      "title": "danh mục và số lượng các loại tàu biển đóng trong nước năm 2001"
+    }
+  ],
+  "data_tables": [],
+  "document_type": "quyet_dinh",
+  "enactment": "QUYẾT ĐỊNH:",
+  "header": {
+    "document_number": "906/2001/QĐ-BGTVT",
+    "issue_date": "2001-03-30",
+    "issue_date_text": "Hà Nội, ngày 30 tháng 3 năm 2001",
+    "issue_place": "Hà Nội",
+    "issuer": "BỘ GIAO THÔNG VẬN TẢI",
+    "motto": "Độc lập – Tự do – Hạnh phúc",
+    "national_heading": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+  },
+  "language": "vi",
+  "legal_bases": [
+    "Căn cứ Nghị định số 22/CP ngày 22 tháng 3 năm 1994 của Chính phủ về nhiệm vụ, quyền hạn, trách nhiệm quản lý Nhà nước và cơ cấu tổ chức bộ máy của Bộ Giao thông vận tải;",
+    "Căn cứ mục 3 điều 5 Nghị định số 99/1998/NĐ-CP ngày 28 tháng 11 năm 1998 của Chính phủ về quản lý mua bán tầu biển ;",
+    "Căn cứ quyết định số 117/2000/QĐ-TTg ngày 10/10/2000 của Thủ tướng Chính phủ về một số chính sách và cơ chế tài chính cho các dự án đóng tàu biển của ngành đóng tàu biển Việt Nam.",
+    "Theo đề nghị của Vụ trưởng Vụ Pháp chế - Vận tải và Vụ trưởng Vụ Khoa học công nghệ."
+  ],
+  "legal_effect": {
+    "effective_from": "2001-04-14",
+    "review_note": "Kết quả chưa được chuyên gia pháp lý kiểm duyệt và không thay thế tư vấn pháp lý. Ngày hiệu lực được tính từ ngày ký theo Điều 3.",
+    "supersedes": []
+  },
+  "provenance": {
+    "normalizations": [
+      {
+        "normalized_text": "2001-03-30",
+        "reason": "Biểu diễn ngày ban hành theo định dạng ISO 8601.",
+        "source_text": "ngày 30 tháng 3 năm 2001"
+      },
+      {
+        "normalized_text": "2001-04-14",
+        "reason": "Tính ngày hiệu lực bằng cách cộng 15 ngày vào ngày ký 2001-03-30.",
+        "source_text": "Quyết định này có hiệu lực sau 15 ngày kể từ ngày ký."
+      }
+    ],
+    "source_anomalies": []
+  },
+  "quality": {
+    "content_status": "source_preserved",
+    "extraction_status": "verified",
+    "legal_review_status": "not_expert_reviewed",
+    "source_consistency": "warning",
+    "warnings": [
+      "Danh mục ban hành kèm theo được nhắc tại Điều 1 nhưng không có nội dung trong nguồn."
+    ]
+  },
+  "recipients": [],
+  "sample_id": "hg_305",
+  "schema_version": "1.0",
+  "signature": {
+    "authority": "BỘ GIAO THÔNG VẬN TẢI",
+    "delegation": "KT. BỘ TRƯỞNG",
+    "position": "THỨ TRƯỞNG",
+    "signed_status": "(Đã ký)",
+    "signer_name": "Lã Ngọc Khuê"
+  },
+  "source": {
+    "dataset": "th1nhng0/vietnamese-legal-documents",
+    "input_file": "source.txt",
+    "license": "CC BY 4.0",
+    "preserve_original_content": true,
+    "source_id": "23487"
+  },
+  "template": null,
+  "title": {
+    "document_name": "QUYẾT ĐỊNH",
+    "subject": "Về việc công bố danh mục và số lượng tàu biển đóng trong nước năm 2001"
+  }
+}

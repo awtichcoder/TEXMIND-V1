@@ -1,0 +1,37 @@
+{
+  "sample_id": "hg_172",
+  "source_id": "181667",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "rejected_quality",
+  "source_tokens": 1177,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": true,
+    "dashes": false,
+    "issuer": "UBND Tỉnh Lạng Sơn"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 65/2025/QĐ-UBND Sửa đổi, bổ sung một số điều của Quyết định số 23/2022/QĐ-UBND ngày 19 tháng 8 năm 2022 của Ủy ban nhân dân tỉnh Quy định phân cấp phê duyệt hỗ trợ liên kết sản xuất và tiêu thụ sản phẩm nông nghiệp trên địa bàn tỉnh Lạng Sơn",
+    "document_number": "65/2025/QĐ-UBND",
+    "issuing_date": "28/08/2025",
+    "issuer": "UBND Tỉnh Lạng Sơn"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_172.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 3201,
+  "rejected_reason": "không nguyên văn: Điều 1, khoản 1, khoản 1 [1] = \"\"Chủ tịch Ủy ban nhân dân tỉnh quyết định hoặc ủy quyền cho Thủ trưởng\" | không nguyên văn: Điều 1, khoản 2, khoản 2 [2] = \"\"Chủ tịch Ủy ban nhân dân các xã, phường phê duyệt hỗ trợ liên kết sản\" | sót dòng nguồn: \"\"1. Chủ tịch Ủy ban nhân dân tỉnh quyết định hoặc ủy quyền cho Thủ trư\" | sót dòng nguồn: \"\"2. Chủ tịch Ủy ban nhân dân các xã, phường phê duyệt hỗ trợ liên kết \""
+}

@@ -1,0 +1,36 @@
+{
+  "sample_id": "hg_511",
+  "source_id": "ff0d7460-6f98-11f1-9a6f-3b22e1509630",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "accepted",
+  "source_tokens": 1020,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": true,
+    "nested": false,
+    "dashes": true,
+    "issuer": "UBND Thành phố Đồng Nai"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 1016/QĐ-UBND Về việc bãi bỏ Quyết định số 06/2016/QĐ-UBND ngày 04 tháng 02 năm 2016 của Ủy ban nhân dân tỉnh Đồng Nai về ban hành Quy chế phối hợp thực hiện dịch vụ công trực tuyến giải quyết một số thủ tục đầu tư theo quy định của Luật Đầu tư trên địa bàn tỉnh Đồng Nai",
+    "document_number": "1016/QĐ-UBND",
+    "issuing_date": "23/06/2026",
+    "issuer": "UBND Thành phố Đồng Nai"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_511.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 2740
+}

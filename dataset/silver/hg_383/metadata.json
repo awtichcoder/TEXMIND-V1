@@ -1,0 +1,37 @@
+{
+  "sample_id": "hg_383",
+  "source_id": "68995",
+  "document_type": "quyet_dinh",
+  "language": "vi",
+  "source_dataset": "th1nhng0/vietnamese-legal-documents",
+  "source_page": "https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents",
+  "license": "CC BY 4.0",
+  "input_file": "source.txt",
+  "silver_file": "silver.json",
+  "data_quality": "silver",
+  "note": "silver: AI tạo, chưa duyệt – chỉ dùng để train, không phải gold, không dùng để chấm điểm.",
+  "review_status": "unreviewed",
+  "usage": "train_only",
+  "silver_status": "rejected_quality",
+  "source_tokens": 1434,
+  "source_features": {
+    "table": false,
+    "appendix": false,
+    "recipients": false,
+    "nested": false,
+    "dashes": true,
+    "issuer": "UBND Tỉnh Gia Lai"
+  },
+  "source_metadata": {
+    "title": "Quyết định số 68/2006/QĐ-UBND Về việc chia tách, thành lập thôn thuộc xã Dun, Nhơn Hoà và HBông, huyện Chư Sê, tỉnh Gia Lai",
+    "document_number": "68/2006/QĐ-UBND",
+    "issuing_date": "07/09/2006",
+    "issuer": "UBND Tỉnh Gia Lai"
+  },
+  "hf_files": {
+    "clean_text": "dataset/hf_quyet_dinh_3/clean_text/hg_383.txt"
+  },
+  "quality_checked_on": "2026-12-05",
+  "total_tokens": 3694,
+  "rejected_reason": "sót dòng nguồn: \"Điều 1\" | số điều 3 ≠ nguồn 2"
+}
